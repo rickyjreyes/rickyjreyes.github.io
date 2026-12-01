@@ -29,4 +29,182 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{}, {
   "https://arxiv.org/abs/2611.04752": {date:"2026-11-03",precision:"day",status:"provisional",source:"November 2026 literature-watch report; primary-source date verification pending",note:"Reported nonlinear localization suppresses loss in a photonic Floquet platform; not a WCT-specific experimental test."},
   "https://arxiv.org/abs/2611.01488": {date:"2026-11-01",precision:"day",status:"provisional",source:"November 2026 literature-watch report; primary-source date verification pending",note:"Mean-field and asymptotic analysis of excitation-dependent instability thresholds."}
 });
+// Additional literature-watch comparisons; provisional scores and metadata, not claims of author influence.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1510,
+    "Flat-Top Solitons as Acoustic Resonant Cavities",
+    "https://arxiv.org/abs/2611.10964",
+    9,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.10964",
+    "https://doi.org/10.48550/arXiv.2611.10964"
+  ],
+  [
+    1511,
+    "Self-organized photonic time quasicrystal",
+    "https://arxiv.org/abs/2605.05649",
+    9,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2605.05649",
+    "https://doi.org/10.48550/arXiv.2605.05649"
+  ],
+  [
+    1512,
+    "Matter-Wave Fabry–Pérot Cavity in the Ultrastrong Driving Regime",
+    "https://doi.org/10.1103/44mq-jfp1",
+    8.5,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/44mq-jfp1",
+    "https://doi.org/10.1103/44mq-jfp1"
+  ],
+  [
+    1513,
+    "Stable dissipative topological solitons in media with even-order dispersion",
+    "https://arxiv.org/abs/2611.07467",
+    8.5,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.07467",
+    "https://doi.org/10.48550/arXiv.2611.07467"
+  ],
+  [
+    1514,
+    "A Free Energy Approach to Modelling Disordered Hyperuniform Patterns",
+    "https://arxiv.org/abs/2611.21351",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.21351",
+    "https://doi.org/10.48550/arXiv.2611.21351"
+  ],
+  [
+    1515,
+    "Spectral Dependence of Berry Phase and Topological Bound States in the Continuum in Möbius Resonators",
+    "https://arxiv.org/abs/2611.17964",
+    8.5,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.17964",
+    "https://doi.org/10.48550/arXiv.2611.17964"
+  ],
+  [
+    1516,
+    "Stability of patterns in variational systems with continuous symmetries: a computer-assisted approach",
+    "https://arxiv.org/abs/2611.12826",
+    9,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.12826",
+    "https://doi.org/10.48550/arXiv.2611.12826"
+  ],
+  [
+    1517,
+    "Quantum droplets and condensates in an optical lattice coupled to a dissipative cavity",
+    "https://arxiv.org/abs/2606.24580",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2606.24580",
+    "https://doi.org/10.48550/arXiv.2606.24580"
+  ],
+  [
+    1518,
+    "A computer-assisted proof of one-cell snaking and lattice trapping for a nonlinear square lattice",
+    "https://arxiv.org/abs/2611.33208",
+    8.5,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.33208",
+    "https://doi.org/10.48550/arXiv.2611.33208"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{}, {
+  "https://arxiv.org/abs/2611.10964": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2605.05649": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1103/44mq-jfp1": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.07467": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.21351": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.17964": "EMPIRICAL CONVERGENCE",
+  "https://arxiv.org/abs/2611.12826": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2606.24580": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.33208": "STRUCTURAL OVERLAP"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{}, {
+  "https://arxiv.org/abs/2611.10964": {
+    "date": "2026-11-07",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Cubic-quintic self-bound solitons and radial acoustic resonances; distinct governing operator."
+  },
+  "https://arxiv.org/abs/2605.05649": {
+    "date": "2026-05-07",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Internally selected frequencies under external pumping; not autonomous confinement."
+  },
+  "https://doi.org/10.1103/44mq-jfp1": {
+    "date": "2026-11-06",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Driven matter-wave cavity and effective geometry; external modulation is essential."
+  },
+  "https://arxiv.org/abs/2611.07467": {
+    "date": "2026-11-05",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Higher-order dispersion and stable dissipative dark states; distinct gain-loss model."
+  },
+  "https://arxiv.org/abs/2611.21351": {
+    "date": "2026-11-16",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Finite-wavenumber selection via a correlation kernel; no WCT-specific curvature test."
+  },
+  "https://arxiv.org/abs/2611.17964": {
+    "date": "2026-11-13",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Reported geometry-dependent optical spectra in imposed resonator topology."
+  },
+  "https://arxiv.org/abs/2611.12826": {
+    "date": "2026-11-09",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Validated Swift–Hohenberg pattern stability with translation symmetry; periodic-domain assumptions."
+  },
+  "https://arxiv.org/abs/2606.24580": {
+    "date": "2026-11-10",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Revision date, not original publication date. Self-bound states and collective modes with lattice and cavity coupling."
+  },
+  "https://arxiv.org/abs/2611.33208": {
+    "date": "2026-11-22",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Literature-watch report; independent primary-source verification pending",
+    "note": "Certified lattice trapping and stability; not continuum self-confinement."
+  }
+});
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
