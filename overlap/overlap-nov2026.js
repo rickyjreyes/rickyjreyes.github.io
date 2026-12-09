@@ -1209,4 +1209,125 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "note": "Engineered acoustic flat-band compact modes. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
   }
 });
+// Six additional December literature comparisons.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1650,
+    "Growth and coexistence of localized hexagonal patches in the planar Swift-Hohenberg equation",
+    "https://arxiv.org/abs/2612.04282",
+    8.5,
+    "physics",
+    "arXiv",
+    "Katherine Xie; Jie Wu; Xiaohui Xie",
+    "10.48550/arXiv.2612.04282",
+    "https://doi.org/10.48550/arXiv.2612.04282"
+  ],
+  [
+    1651,
+    "Coherent control of a polariton continuous time crystal",
+    "https://doi.org/10.1103/44jl-1b99",
+    7.5,
+    "physics",
+    "Journal",
+    "I. Carraro-Haddad; G. Usaj; A. Fainstein; K. Biermann; P. V. Santos; A. S. Kuznetsov",
+    "10.1103/44jl-1b99",
+    "https://doi.org/10.1103/44jl-1b99"
+  ],
+  [
+    1652,
+    "Optical solitons of conformable fractional higher-order nonlinear Schrödinger equations with derivative non-Kerr and dual-power nonlinearities",
+    "https://doi.org/10.1016/j.optcom.2026.133649",
+    7.5,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1016/j.optcom.2026.133649",
+    "https://doi.org/10.1016/j.optcom.2026.133649"
+  ],
+  [
+    1653,
+    "Collapse Threshold Analysis in Stabilizer-Free Bright Solitons with Attractive Cubic--Quintic Interactions",
+    "https://arxiv.org/abs/2612.11821",
+    8,
+    "physics",
+    "arXiv",
+    "Ikechukwu C. Okoro; Luke O. Joel; Mike O. Osiele; Godfrey E. Akpojotor",
+    "10.48550/arXiv.2612.11821",
+    "https://doi.org/10.48550/arXiv.2612.11821"
+  ],
+  [
+    1654,
+    "Stability of solitary waves in the generalized massive Thirring model",
+    "https://arxiv.org/abs/2612.03044",
+    7.5,
+    "physics",
+    "arXiv",
+    "Laurence A. Jacobs; Avinash Khare; Fred Cooper",
+    "10.48550/arXiv.2612.03044",
+    "https://doi.org/10.48550/arXiv.2612.03044"
+  ],
+  [
+    1655,
+    "An Infinite-Order Ablowitz-Ladik Soliton",
+    "https://arxiv.org/abs/2612.08515",
+    7,
+    "physics",
+    "arXiv",
+    "Jimmie Adriazola; Panayotis G. Kevrekidis",
+    "10.48550/arXiv.2612.08515",
+    "https://doi.org/10.48550/arXiv.2612.08515"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
+  "https://arxiv.org/abs/2612.04282": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/44jl-1b99": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1016/j.optcom.2026.133649": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.11821": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.03044": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.08515": "STRUCTURAL OVERLAP"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
+  "https://arxiv.org/abs/2612.04282": {
+    "date": "2026-12-02",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Indexed publisher or preprint metadata; direct resolution pending",
+    "note": "Computer-assisted stationary branch construction through two folds, with certified coexistence and peak locations; existence rather than dynamical stability. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  },
+  "https://doi.org/10.1103/44jl-1b99": {
+    "date": "2026-11-19",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Indexed publisher or preprint metadata; direct resolution pending",
+    "note": "Accepted date; driven microcavity experiment with injection locking, phonon-mediated locking and correlation measurements. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  },
+  "https://doi.org/10.1016/j.optcom.2026.133649": {
+    "date": "2026-12",
+    "precision": "month",
+    "status": "provisional",
+    "source": "Indexed publisher or preprint metadata; direct resolution pending",
+    "note": "Coordinate pullback, cubic-quintic solutions and numerical verification; fourth-order dispersion changes polynomial balance, not proof of fourth-order soliton stability. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  },
+  "https://arxiv.org/abs/2612.11821": {
+    "date": "2026-12-03",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Exact rational-sech branch and split-step simulations; critical norm 1.987 for this model; above-threshold radiation can preserve a localized remnant. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  },
+  "https://arxiv.org/abs/2612.03044": {
+    "date": "2026-12-02",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Closed-form charge and energy plus numerical linear spectra for nonlinear Dirac solitary waves; binding alone does not guarantee stability. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  },
+  "https://arxiv.org/abs/2612.08515": {
+    "date": "2026-12-05",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Inverse scattering and exact synchronized soliton focusing with a fixed logarithmic mass; transient extreme focusing, not persistent confinement. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  }
+});
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
