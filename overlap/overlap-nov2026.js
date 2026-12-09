@@ -252,4 +252,961 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "note": "Active granular experiment varying packing bidispersity demonstrates temporal translational order with spatial disorder and rigidity. Mechanism analogy to persistence and pattern selection; not a WCT-specific test or attribution. Qualitative overlap score."
   }
 });
+// Expanded December literature audit: candidate convergence, qualitative scores, no attribution claim.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1600,
+    "Nonlinear localized states on a pyrochlore lattice",
+    "https://arxiv.org/abs/2606.15855",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2606.15855",
+    "https://doi.org/10.48550/arXiv.2606.15855"
+  ],
+  [
+    1601,
+    "Multipeaked vector-soliton families in defocusing Kerr resonators",
+    "https://arxiv.org/abs/2512.03603",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2512.03603",
+    "https://doi.org/10.48550/arXiv.2512.03603"
+  ],
+  [
+    1602,
+    "Slow-moving pattern interfaces in a two-dimensional Swift–Hohenberg-type equation",
+    "https://arxiv.org/abs/2604.09530",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2604.09530",
+    "https://doi.org/10.48550/arXiv.2604.09530"
+  ],
+  [
+    1603,
+    "Dissipative Kerr solitons in an active microcavity",
+    "https://doi.org/10.1002/lpor.202502552",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1002/lpor.202502552",
+    "https://doi.org/10.1002/lpor.202502552"
+  ],
+  [
+    1604,
+    "Strain-controlled localization and stabilization of solitons",
+    "https://doi.org/10.1364/OL.622454",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1364/OL.622454",
+    "https://doi.org/10.1364/OL.622454"
+  ],
+  [
+    1605,
+    "Self-bound states in one-dimensional atomic-molecular condensates",
+    "https://doi.org/10.1103/3fd5-nkxc",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/3fd5-nkxc",
+    "https://doi.org/10.1103/3fd5-nkxc"
+  ],
+  [
+    1606,
+    "Composite gap solitons in spin-orbit-coupled condensates",
+    "https://doi.org/10.1103/ttnx-3lyr",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/ttnx-3lyr",
+    "https://doi.org/10.1103/ttnx-3lyr"
+  ],
+  [
+    1607,
+    "Solitons and vortex solitons in cavity-induced moiré lattices",
+    "https://arxiv.org/abs/2612.05411",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2612.05411",
+    "https://doi.org/10.48550/arXiv.2612.05411"
+  ],
+  [
+    1608,
+    "Stability theory of flat-band solitons",
+    "https://doi.org/10.1103/pfw7-xc4t",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/pfw7-xc4t",
+    "https://doi.org/10.1103/pfw7-xc4t"
+  ],
+  [
+    1609,
+    "Global bifurcation of localized 2D patterns",
+    "https://arxiv.org/abs/2510.02867",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2510.02867",
+    "https://doi.org/10.48550/arXiv.2510.02867"
+  ],
+  [
+    1610,
+    "Higher-codimension points in nonreciprocal pattern-forming systems",
+    "https://arxiv.org/abs/2602.04325",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2602.04325",
+    "https://doi.org/10.48550/arXiv.2602.04325"
+  ],
+  [
+    1611,
+    "Transverse stability of cubic–quintic NLS solitary waves",
+    "https://doi.org/10.1111/sapm.70222",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1111/sapm.70222",
+    "https://doi.org/10.1111/sapm.70222"
+  ],
+  [
+    1612,
+    "Ground states and periodic-to-localized convergence",
+    "https://arxiv.org/abs/2608.14174",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2608.14174",
+    "https://doi.org/10.48550/arXiv.2608.14174"
+  ],
+  [
+    1613,
+    "Monotonicity conjectures and sharp stability for cubic–quintic NLS",
+    "https://arxiv.org/abs/2511.00471",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2511.00471",
+    "https://doi.org/10.48550/arXiv.2511.00471"
+  ],
+  [
+    1614,
+    "Stable high-order solitons in spiral potentials",
+    "https://arxiv.org/abs/2604.00446",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2604.00446",
+    "https://doi.org/10.48550/arXiv.2604.00446"
+  ],
+  [
+    1615,
+    "Metastable soliton necklaces",
+    "https://arxiv.org/abs/2608.11885",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2608.11885",
+    "https://doi.org/10.48550/arXiv.2608.11885"
+  ],
+  [
+    1616,
+    "Phase-controlled collisions of 2D flat-top solitons",
+    "https://arxiv.org/abs/2602.07762",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2602.07762",
+    "https://doi.org/10.48550/arXiv.2602.07762"
+  ],
+  [
+    1617,
+    "Stabilization of topological edge solitons",
+    "https://arxiv.org/abs/2606.15567",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2606.15567",
+    "https://doi.org/10.48550/arXiv.2606.15567"
+  ],
+  [
+    1618,
+    "Dissipative surface solitons in 2D truncated lattices",
+    "https://arxiv.org/abs/2606.31972",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2606.31972",
+    "https://doi.org/10.48550/arXiv.2606.31972"
+  ],
+  [
+    1619,
+    "Stable high-charge vortex dissipative solitons",
+    "https://arxiv.org/abs/2511.16444",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2511.16444",
+    "https://doi.org/10.48550/arXiv.2511.16444"
+  ],
+  [
+    1620,
+    "Inverse reconstruction of dissipative Kerr soliton interactions",
+    "https://arxiv.org/abs/2609.12269",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2609.12269",
+    "https://doi.org/10.48550/arXiv.2609.12269"
+  ],
+  [
+    1621,
+    "Dissipative Kerr soliton self-balancing",
+    "https://doi.org/10.1103/921d-nf7h",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/921d-nf7h",
+    "https://doi.org/10.1103/921d-nf7h"
+  ],
+  [
+    1622,
+    "Vortex light bullets guided by disclination defects",
+    "https://doi.org/10.1002/nap2.70206",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1002/nap2.70206",
+    "https://doi.org/10.1002/nap2.70206"
+  ],
+  [
+    1623,
+    "Three-dimensional vortex structures in nonlinear media",
+    "https://doi.org/10.1016/j.chaos.2026.118831",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1016/j.chaos.2026.118831",
+    "https://doi.org/10.1016/j.chaos.2026.118831"
+  ],
+  [
+    1624,
+    "Observation of linear and nonlinear light trapping on topological dislocations",
+    "https://arxiv.org/abs/2512.00735",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2512.00735",
+    "https://doi.org/10.48550/arXiv.2512.00735"
+  ],
+  [
+    1625,
+    "Observation of edge solitons in a trimer circuit lattice",
+    "https://doi.org/10.1038/s42005-025-02272-1",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1038/s42005-025-02272-1",
+    "https://doi.org/10.1038/s42005-025-02272-1"
+  ],
+  [
+    1626,
+    "Localization reversal in nonlinear non-Hermitian systems",
+    "https://doi.org/10.1038/s41467-026-74610-y",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1038/s41467-026-74610-y",
+    "https://doi.org/10.1038/s41467-026-74610-y"
+  ],
+  [
+    1627,
+    "Experimental observation of single- and multisite matter-wave solitons",
+    "https://doi.org/10.1103/sh72-wnmv",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/sh72-wnmv",
+    "https://doi.org/10.1103/sh72-wnmv"
+  ],
+  [
+    1628,
+    "Observation of lump solitons",
+    "https://doi.org/10.1103/ggbs-y21w",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/ggbs-y21w",
+    "https://doi.org/10.1103/ggbs-y21w"
+  ],
+  [
+    1629,
+    "Tunable dissipative solitons in an atomic parametric oscillator",
+    "https://doi.org/10.1063/5.0343035",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1063/5.0343035",
+    "https://doi.org/10.1063/5.0343035"
+  ],
+  [
+    1630,
+    "Curvature as a control field in helicoidal two-body systems",
+    "https://arxiv.org/abs/2608.02659",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2608.02659",
+    "https://doi.org/10.48550/arXiv.2608.02659"
+  ],
+  [
+    1631,
+    "Quantum dynamics of curves on curved surfaces",
+    "https://doi.org/10.1016/j.aop.2025.170144",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1016/j.aop.2025.170144",
+    "https://doi.org/10.1016/j.aop.2025.170144"
+  ],
+  [
+    1632,
+    "An upper bound for the second conformal eigenvalue on 2-tori",
+    "https://arxiv.org/abs/2612.02700",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2612.02700",
+    "https://doi.org/10.48550/arXiv.2612.02700"
+  ],
+  [
+    1633,
+    "Rotationally symmetric critical metrics for Laplace eigenvalues on tori",
+    "https://arxiv.org/abs/2601.19196",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2601.19196",
+    "https://doi.org/10.48550/arXiv.2601.19196"
+  ],
+  [
+    1634,
+    "The Kao–Lai–Osting conjecture for Riemannian two-tori",
+    "https://arxiv.org/abs/2611.31024",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.31024",
+    "https://doi.org/10.48550/arXiv.2611.31024"
+  ],
+  [
+    1635,
+    "Discrete scale invariance of Ising mesons",
+    "https://arxiv.org/abs/2609.35940",
+    8,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2609.35940",
+    "https://doi.org/10.48550/arXiv.2609.35940"
+  ],
+  [
+    1636,
+    "Spontaneous breaking of scale invariance in a driven-dissipative system",
+    "https://arxiv.org/abs/2609.34926",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2609.34926",
+    "https://doi.org/10.48550/arXiv.2609.34926"
+  ],
+  [
+    1637,
+    "Wave collapse proliferation and anomalous dissipation",
+    "https://doi.org/10.1103/ms7s-4mw3",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/ms7s-4mw3",
+    "https://doi.org/10.1103/ms7s-4mw3"
+  ],
+  [
+    1638,
+    "Observation of full momentum bandgap in photonic time crystals",
+    "https://arxiv.org/abs/2604.17408",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2604.17408",
+    "https://doi.org/10.48550/arXiv.2604.17408"
+  ],
+  [
+    1639,
+    "Photonic time crystals assisted by quasi-bound states",
+    "https://arxiv.org/abs/2507.15644",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2507.15644",
+    "https://doi.org/10.48550/arXiv.2507.15644"
+  ],
+  [
+    1640,
+    "Kinetic continuous spectrum in toroidal plasmas",
+    "https://arxiv.org/abs/2611.40557",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.40557",
+    "https://doi.org/10.48550/arXiv.2611.40557"
+  ],
+  [
+    1641,
+    "Zonal magnetic fields regulate nonlinear edge-localized modes",
+    "https://doi.org/10.1103/txpw-j2xx",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/txpw-j2xx",
+    "https://doi.org/10.1103/txpw-j2xx"
+  ],
+  [
+    1642,
+    "Evidence of nonlinear coupling sustaining high plasma confinement",
+    "https://doi.org/10.1103/z7j9-1t1m",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1103/z7j9-1t1m",
+    "https://doi.org/10.1103/z7j9-1t1m"
+  ],
+  [
+    1643,
+    "Error-propagation modeling for failure attribution",
+    "https://arxiv.org/abs/2610.11600",
+    7,
+    "ai",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2610.11600",
+    "https://doi.org/10.48550/arXiv.2610.11600"
+  ],
+  [
+    1644,
+    "From local errors to system failures",
+    "https://arxiv.org/abs/2611.31063",
+    8,
+    "ai",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2611.31063",
+    "https://doi.org/10.48550/arXiv.2611.31063"
+  ],
+  [
+    1645,
+    "Estimation of propagated risk in LLM-based multi-agent systems",
+    "https://arxiv.org/abs/2610.33282",
+    7,
+    "ai",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2610.33282",
+    "https://doi.org/10.48550/arXiv.2610.33282"
+  ],
+  [
+    1646,
+    "A texture of leptons for the Koide and Alikhanov relations",
+    "https://arxiv.org/abs/2610.10696",
+    7,
+    "physics",
+    "arXiv",
+    "See linked primary source",
+    "10.48550/arXiv.2610.10696",
+    "https://doi.org/10.48550/arXiv.2610.10696"
+  ],
+  [
+    1647,
+    "Multistability in parametrically driven cavity solitons",
+    "https://doi.org/10.1016/j.chaos.2026.119334",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1016/j.chaos.2026.119334",
+    "https://doi.org/10.1016/j.chaos.2026.119334"
+  ],
+  [
+    1648,
+    "Spatiotemporally synchronized pure high-even-order dispersion solitons",
+    "https://doi.org/10.1038/s41467-026-78194-5",
+    8,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1038/s41467-026-78194-5",
+    "https://doi.org/10.1038/s41467-026-78194-5"
+  ],
+  [
+    1649,
+    "Compact localized modes for robust sound transport",
+    "https://doi.org/10.1038/s42005-025-02158-2",
+    7,
+    "physics",
+    "Journal",
+    "See linked primary source",
+    "10.1038/s42005-025-02158-2",
+    "https://doi.org/10.1038/s42005-025-02158-2"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
+  "https://arxiv.org/abs/2606.15855": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2512.03603": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2604.09530": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1002/lpor.202502552": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1364/OL.622454": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/3fd5-nkxc": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/ttnx-3lyr": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.05411": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/pfw7-xc4t": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2510.02867": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2602.04325": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1111/sapm.70222": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2608.14174": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2511.00471": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2604.00446": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2608.11885": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2602.07762": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2606.15567": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2606.31972": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2511.16444": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2609.12269": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/921d-nf7h": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1002/nap2.70206": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1016/j.chaos.2026.118831": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2512.00735": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1038/s42005-025-02272-1": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1038/s41467-026-74610-y": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1103/sh72-wnmv": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1103/ggbs-y21w": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1063/5.0343035": "EMPIRICAL CONVERGENCE",
+  "https://arxiv.org/abs/2608.02659": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1016/j.aop.2025.170144": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.02700": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2601.19196": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.31024": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2609.35940": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2609.34926": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/ms7s-4mw3": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2604.17408": "EMPIRICAL CONVERGENCE",
+  "https://arxiv.org/abs/2507.15644": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.40557": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/txpw-j2xx": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1103/z7j9-1t1m": "EMPIRICAL CONVERGENCE",
+  "https://arxiv.org/abs/2610.11600": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2611.31063": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2610.33282": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2610.10696": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1016/j.chaos.2026.119334": "STRUCTURAL OVERLAP",
+  "https://doi.org/10.1038/s41467-026-78194-5": "EMPIRICAL CONVERGENCE",
+  "https://doi.org/10.1038/s42005-025-02158-2": "EMPIRICAL CONVERGENCE"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
+  "https://arxiv.org/abs/2606.15855": {
+    "date": "2026-06-14",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Discrete NLS compact modes and stability; lattice model. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2512.03603": {
+    "date": "2025-12",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Coupled Kerr equations and multipeaked vector solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2604.09530": {
+    "date": "2026-04",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Fourth-order pattern interfaces and center-manifold reduction. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1002/lpor.202502552": {
+    "date": "2026-03-19",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Active microcavity generation of dissipative solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1364/OL.622454": {
+    "date": "2026-11-30",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Strain-dependent lattice localization and stability. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/3fd5-nkxc": {
+    "date": "2026-11-04",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Self-bound atomic-molecular condensate states. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/ttnx-3lyr": {
+    "date": "2026-11-03",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Spin-orbit condensate gap solitons in imposed superlattice. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2612.05411": {
+    "date": "2026-12-03",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Cavity feedback supports localized BEC vortex states. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/pfw7-xc4t": {
+    "date": "2026-06-22",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Flat-band stability criterion via spectral projection. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2510.02867": {
+    "date": "2025-10",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Existence of localized patterns induced by heterogeneity. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2602.04325": {
+    "date": "2026-02-04",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Coupled Swift–Hohenberg bifurcation and symmetry. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1111/sapm.70222": {
+    "date": "2026-04-24",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Transverse stability on periodic cylinder; numerical study. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2608.14174": {
+    "date": "2026-08-14",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Variational discrete NLS ground states and localization. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2511.00471": {
+    "date": "2025-11-01",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Cubic–quintic NLS stability and minimizer claims. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2604.00446": {
+    "date": "2026-04-01",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Spiral-potential nonlinear modes and spectral stability. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2608.11885": {
+    "date": "2026-08-12",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Ring-like necklaces confined by another component. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2602.07762": {
+    "date": "2026-02-08",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Phase-dependent collision dynamics of flat-top solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2606.15567": {
+    "date": "2026-06-14",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Driven-damped SSH edge soliton branches. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2606.31972": {
+    "date": "2026-06-30",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Gain-loss balance and boundary localization. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2511.16444": {
+    "date": "2025-11-21",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Localized gain stabilizes vortex states. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2609.12269": {
+    "date": "2026-09-10",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Inverse soliton interaction reconstruction from spectra. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/921d-nf7h": {
+    "date": "2026-02-06",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Kerr synchronization and energy redistribution. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1002/nap2.70206": {
+    "date": "2026-07-14",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Defect-guided vortex light bullets. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1016/j.chaos.2026.118831": {
+    "date": "2026-10",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Exact toroidal and hollow vortices in imposed potentials. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2512.00735": {
+    "date": "2025-12",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Experimental light trapping at topological dislocations. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1038/s42005-025-02272-1": {
+    "date": "2025-08-21",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Circuit-lattice edge solitons; preprint arXiv:2412.09932 predates WCT public disclosure, so not post-date priority evidence. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1038/s41467-026-74610-y": {
+    "date": "2026-06-26",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Microwave nonlinear localization reversal. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/sh72-wnmv": {
+    "date": "2025-12-23",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Matter-wave solitons in optical accordion lattice. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/ggbs-y21w": {
+    "date": "2026-02-06",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Experimental multidimensional lump solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1063/5.0343035": {
+    "date": "2026-10-15",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Atomic four-wave-mixing dissipative solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2608.02659": {
+    "date": "2026-08-01",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Curvature-dependent reduced two-body Hamiltonian. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1016/j.aop.2025.170144": {
+    "date": "2025-10",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Geodesic curvature and torsion in effective Hamiltonian. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2612.02700": {
+    "date": "2026-12-01",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Conformal eigenvalue bounds on tori. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2601.19196": {
+    "date": "2026-01-27",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Laplace–Beltrami critical metrics on tori. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2611.31024": {
+    "date": "2026-11-23",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Claimed sharp torus spectral bound; preprint. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2609.35940": {
+    "date": "2026-09-28",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Discrete-scale binding-energy ratios. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2609.34926": {
+    "date": "2026-09-28",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Driven oscillator discrete-scale dynamics. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/ms7s-4mw3": {
+    "date": "2026-11-13",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Wave collapse and anomalous dissipation; accepted date. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2604.17408": {
+    "date": "2026-04-19",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Full momentum gap in time-modulated photonic medium. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2507.15644": {
+    "date": "2025-07",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Quasi-bound resonances reduce modulation requirements. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2611.40557": {
+    "date": "2026-11-30",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Gyrokinetic continuous spectra in toroidal plasma. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/txpw-j2xx": {
+    "date": "2026-06-08",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Self-consistent zonal magnetic force balance; simulations. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1103/z7j9-1t1m": {
+    "date": "2026-05-06",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Measured nonlinear coupling in tokamak confinement. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2610.11600": {
+    "date": "2026-10-08",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Multi-agent error propagation and failure attribution. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2611.31063": {
+    "date": "2026-11-23",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Multi-agent error propagation model and benchmark. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2610.33282": {
+    "date": "2026-10-23",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Quantitative upstream risk transmission. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://arxiv.org/abs/2610.10696": {
+    "date": "2026-10-07",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Lepton mass textures reproducing empirical relations. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1016/j.chaos.2026.119334": {
+    "date": "2026-12",
+    "precision": "month",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Reduced Kerr cavity homoclinic and multistable dynamics. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1038/s41467-026-78194-5": {
+    "date": "2026-10-03",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Experimental high-even-order dispersion solitons. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  },
+  "https://doi.org/10.1038/s42005-025-02158-2": {
+    "date": "2025-06-13",
+    "precision": "day",
+    "status": "provisional",
+    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
+    "note": "Engineered acoustic flat-band compact modes. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+  }
+});
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
