@@ -156,11 +156,13 @@
         <p class="eyebrow">Evidence relationship</p>
         <h2 id="relationship-title">Filter by relationship</h2>
       </div>
+      <p><strong>Potential adoption shortlist:</strong> <span id="potential-total">—</span> records across both tracks. Screening rule: overlap score 9.5+ and after the relevant Reyes reference month; excludes existing direct-adoption labels and methodological resources. This is an author-defined audit priority, not evidence of transmission or a probability of adoption.</p>
       <div class="relationship-key" id="relationship-key" aria-label="Relationship filters">
         <div class="rel-card structural" data-relation="STRUCTURAL OVERLAP" role="button" tabindex="0" aria-pressed="false" title="Filter records by Structural Overlap"><div class="rel-card-head"><span class="pill rel-structural">STRUCTURAL OVERLAP</span><strong class="rel-count" data-rel-count="STRUCTURAL OVERLAP">0</strong></div><p>Technically related work with meaningful structural correspondence to the research program.</p></div>
         <div class="rel-card independent" data-relation="POST-DATE CONVERGENCE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Post-Date Convergence"><div class="rel-card-head"><span class="pill rel-independent">POST-DATE CONVERGENCE</span><strong class="rel-count" data-rel-count="POST-DATE CONVERGENCE">0</strong></div><p>A later external work develops a closely corresponding concept, mechanism, or systems model.</p></div>
         <div class="rel-card empirical" data-relation="EMPIRICAL CONVERGENCE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Empirical Convergence"><div class="rel-card-head"><span class="pill rel-empirical">EMPIRICAL CONVERGENCE</span><strong class="rel-count" data-rel-count="EMPIRICAL CONVERGENCE">0</strong></div><p>Experiments, evaluations, datasets, disclosures, or incidents directly observe the same class of behavior.</p></div>
         <div class="rel-card institutional" data-relation="INSTITUTIONAL RESPONSE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Institutional Response"><div class="rel-card-head"><span class="pill rel-institutional">INSTITUTIONAL RESPONSE</span><strong class="rel-count" data-rel-count="INSTITUTIONAL RESPONSE">0</strong></div><p>A lab, university, company, government, standards body, or funded program establishes sustained research, monitoring, containment, or engineering around the same problem class.</p></div>
+        <div class="rel-card independent" data-relation="POTENTIAL ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Show high-overlap adoption candidates"><div class="rel-card-head"><span class="pill rel-independent">POTENTIAL ADOPTION</span><strong class="rel-count" data-rel-count="POTENTIAL ADOPTION">0</strong></div><p>High-overlap shortlist for equation-level and provenance review. Original relationship labels are preserved.</p></div>
         <div class="rel-card direct" data-relation="DIRECT ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Filter records by Direct Adoption"><div class="rel-card-head"><span class="pill rel-direct">DIRECT ADOPTION</span><strong class="rel-count" data-rel-count="DIRECT ADOPTION">0</strong></div><p>Direct mathematical presence of WCT-formalized operators, stability or spectral mechanisms in subsequent research, as well as explicit citation, implementation, testing, use, or discussion. </p></div>
       </div>
     </section>
@@ -230,7 +232,7 @@
           </div>
           <div class="relationship-chips" id="relationship-chips" aria-label="Relationship filters"></div>
           <div class="chronology-chips" id="chronology-chips" aria-label="Chronology filters"></div>
-          <div class="controls"><input id="q-track" type="search" placeholder="Filter by title, author, DOI, source, or relationship…" aria-label="Filter selected research records"><select id="min-track" aria-label="Minimum overlap score"><option value="0">All scores</option><option value="9">9.0+</option><option value="8">8.0+</option><option value="7">7.0+</option><option value="6">6.0+</option></select><select id="sort-track" aria-label="Sort selected research records"><option value="score">Sort: overlap score</option><option value="date">Sort: newest dated first</option></select></div>
+          <div class="controls"><input id="q-track" type="search" placeholder="Filter by title, author, DOI, source, or relationship…" aria-label="Filter selected research records"><select id="min-track" aria-label="Minimum overlap score"><option value="0">All scores</option><option value="9.5">9.5+</option><option value="9">9.0+</option><option value="8">8.0+</option><option value="7">7.0+</option><option value="6">6.0+</option></select><select id="sort-track" aria-label="Sort selected research records"><option value="score">Sort: overlap score</option><option value="date">Sort: newest dated first</option></select></div>
           <div class="table-wrap"><table><thead><tr><th>#</th><th>External work</th><th>Authors</th><th>DOI / permanent ID</th><th>Date</th><th>Overlap Score</th><th>Relationship</th></tr></thead><tbody id="track-body"></tbody></table></div>
         </section>
 
@@ -700,9 +702,14 @@
       })[label]||'rel-structural';
     }
 
+    function potentialAdoption(r){
+      return Number(r[3])>=9.5 && chronologyOf(r)==='after' && ['STRUCTURAL OVERLAP','POST-DATE CONVERGENCE','EMPIRICAL CONVERGENCE','INSTITUTIONAL RESPONSE'].includes(relationship(r));
+    }
+    function matchesRelationship(r,label){return !label || (label==='POTENTIAL ADOPTION'?potentialAdoption(r):relationship(r)===label);}
+
     function relationshipHtml(r){
       const label=relationship(r);
-      return `<span class="pill ${relationClass(label)}">${esc(label)}</span>`;
+      return `<span class="pill ${relationClass(label)}">${esc(label)}</span>${potentialAdoption(r)?' <span class="pill rel-independent" title="High-overlap audit candidate; influence unresolved">POTENTIAL ADOPTION</span>':''}`;
     }
 
     function allDomainRecords(kind){
@@ -797,7 +804,7 @@
 
     function relationshipFilteredRecords(kind){
       const all=domainRecords(kind);
-      return all.filter(r=>(!activeRelationship||relationship(r)===activeRelationship)&&(!activeChronology||chronologyOf(r)===activeChronology));
+      return all.filter(r=>matchesRelationship(r,activeRelationship)&&(!activeChronology||chronologyOf(r)===activeChronology));
     }
 
     function renderSummaryCounts(){
@@ -806,6 +813,7 @@
       document.querySelector('.stat-total strong').textContent=physics.length+ai.length;
       document.querySelector('.stat-wct strong').textContent=physics.length;
       document.querySelector('.stat-ai strong').textContent=ai.length;
+      document.getElementById('potential-total').textContent=[...physics,...ai].filter(potentialAdoption).length;
       const physics9=physics.filter(r=>Number(r[3])>=9).length;
       const physicsSmall=document.querySelector('.stat-wct small');
       if(physicsSmall) physicsSmall.textContent=`${physics9} score 9.0+`;
@@ -825,6 +833,7 @@
         const label=relationship(r);
         counts[label]=(counts[label]||0)+1;
       });
+      counts['POTENTIAL ADOPTION']=domainRecords(activeTrack).filter(potentialAdoption).length;
       document.querySelectorAll('[data-rel-count]').forEach(el=>{
         el.textContent=counts[el.dataset.relCount]||0;
       });
@@ -839,9 +848,10 @@
     }
 
     function renderFilterChips(){
-      const relOrder=['DIRECT ADOPTION','POST-DATE CONVERGENCE','EMPIRICAL CONVERGENCE','INSTITUTIONAL RESPONSE','STRUCTURAL OVERLAP'];
+      const relOrder=['DIRECT ADOPTION','POTENTIAL ADOPTION','METHODOLOGICAL RESOURCE','POST-DATE CONVERGENCE','EMPIRICAL CONVERGENCE','INSTITUTIONAL RESPONSE','STRUCTURAL OVERLAP'];
       const relCounts={};
       domainRecords(activeTrack).forEach(r=>{const label=relationship(r);relCounts[label]=(relCounts[label]||0)+1;});
+      relCounts['POTENTIAL ADOPTION']=domainRecords(activeTrack).filter(potentialAdoption).length;
       document.getElementById('relationship-chips').innerHTML=
         `<button type="button" class="filter-chip ${!activeRelationship?'is-active':''}" data-relation-all aria-pressed="${!activeRelationship}">All relationships <strong>${domainRecords(activeTrack).length}</strong></button>`+
         relOrder.map(label=>`<button type="button" class="filter-chip ${relationClass(label)} ${activeRelationship===label?'is-active':''}" data-relation="${esc(label)}" aria-pressed="${activeRelationship===label}">${esc(label)} <strong>${relCounts[label]||0}</strong></button>`).join('');
@@ -987,7 +997,7 @@
       const min=Number(document.getElementById('min-track').value);
       const sort=document.getElementById('sort-track').value;
       const all=domainRecords(activeTrack);
-      let filtered=all.filter(r=>(!activeRelationship||relationship(r)===activeRelationship)&&(!activeChronology||chronologyOf(r)===activeChronology));
+      let filtered=all.filter(r=>matchesRelationship(r,activeRelationship)&&(!activeChronology||chronologyOf(r)===activeChronology));
       filtered=filtered.filter(r=>r[3]>=min && (!q || [r[1],r[5],r[6],r[7],relationship(r),recordDateLabel(r),monthLabel(recordYm(r))].join(' ').toLowerCase().includes(q)));
       if(sort==='date') filtered=[...filtered].sort((a,b)=>(recordDateMeta(b)?.date||recordYm(b)||'0000-00').localeCompare(recordDateMeta(a)?.date||recordYm(a)||'0000-00')||b[3]-a[3]);
       const body=document.getElementById('track-body');
