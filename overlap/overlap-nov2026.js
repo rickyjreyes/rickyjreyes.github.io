@@ -207,4 +207,49 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{}, {
     "note": "Certified lattice trapping and stability; not continuum self-confinement."
   }
 });
+// December 2026 literature watch: qualitative comparison, not demonstrated adoption.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1520,
+    "Revisiting \"Edge States\" in Photonic Time Crystals: The Role of Dispersion",
+    "https://arxiv.org/abs/2612.01973",
+    6.5,
+    "physics",
+    "arXiv",
+    "Bryce Dixon; Calvin M. Hooper; Ian R. Hooper; Simon A. R. Horsley",
+    "10.48550/arXiv.2612.01973",
+    "https://doi.org/10.48550/arXiv.2612.01973"
+  ],
+  [
+    1521,
+    "Observation of a Space-Glass Time Crystal",
+    "https://arxiv.org/abs/2612.07639",
+    6,
+    "physics",
+    "arXiv",
+    "Guoqing Liu; Jimin Bai; Matteo Baggioli; Jie Zhang",
+    "10.48550/arXiv.2612.07639",
+    "https://doi.org/10.48550/arXiv.2612.07639"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
+  "https://arxiv.org/abs/2612.01973": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.07639": "STRUCTURAL OVERLAP"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
+  "https://arxiv.org/abs/2612.01973": {
+    "date": "2026-12-01",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv:2612.01973v1",
+    "note": "Analytical dispersive time-modulated electromagnetic model: temporal localization requires fine tuning or an incomplete gap with persistent oscillations. Conditional limitation on temporal confinement; not a direct WCT contradiction or adoption. Qualitative overlap score."
+  },
+  "https://arxiv.org/abs/2612.07639": {
+    "date": "2026-12-04",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv:2612.07639v1",
+    "note": "Active granular experiment varying packing bidispersity demonstrates temporal translational order with spatial disorder and rigidity. Mechanism analogy to persistence and pattern selection; not a WCT-specific test or attribution. Qualitative overlap score."
+  }
+});
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
