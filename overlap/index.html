@@ -16,7 +16,7 @@
   <link rel="author" href="https://orcid.org/0009-0005-5975-8718">
   <link rel="alternate" type="application/json" title="Full machine-readable overlap ledger" href="../priority/external-convergence.json">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="overlap.css?v=20261106-spotlight-compact">
+  <link rel="stylesheet" href="overlap.css?v=20261106-spotlight-compact-20261211-chronology">
   <script>
     /* MathJax 3: only process equations in this feature card. */
     window.MathJax = {
@@ -214,8 +214,9 @@
             <span><i class="legend-empirical"></i>Empirical convergence</span>
             <span><i class="legend-institutional"></i>Institutional response</span>
             <span><i class="legend-structural"></i>Structural overlap</span>
+            <span><i class="legend-method"></i>Methodological resource</span>
           </div>
-          <p class="timeline-method">Month is taken from the arXiv identifier when available. Journal DOI and web records without a date encoded in the ledger remain undated rather than inferred.</p>
+          <p class="timeline-method"><span id="timeline-range"></span> Months use recorded source dates where available and arXiv identifier dates otherwise. Undated records remain separate; prior-art controls and alternative explanations are excluded from these evidence charts.</p>
           <div class="chronology-stats" id="chronology-stats"></div>
         </section>
 
@@ -698,7 +699,8 @@
         'POST-DATE CONVERGENCE':'rel-independent',
         'EMPIRICAL CONVERGENCE':'rel-empirical',
         'INSTITUTIONAL RESPONSE':'rel-institutional',
-        'STRUCTURAL OVERLAP':'rel-structural'
+        'STRUCTURAL OVERLAP':'rel-structural',
+        'METHODOLOGICAL RESOURCE':'rel-method'
       })[label]||'rel-structural';
     }
 
@@ -726,8 +728,7 @@
     const anchorYm={physics:'2025-04',ai:'2025-06'};
     const anchorLabel={physics:'WCT public disclosure · Apr 22, 2025',ai:'RCA / Recursive AI Drift · Jun 11, 2025'};
     const monthNames=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    const timelineMonths=[];
-    for(let y=2025,m=1;y<2026||m<=10;m++){if(m>12){m=1;y++;} timelineMonths.push(`${y}-${String(m).padStart(2,'0')}`);if(y===2026&&m===10)break;}
+
 
     function recordDateMeta(r){
       for(const key of [r[2],r[7],r[8]]){
@@ -771,6 +772,22 @@
       const anchor=anchorYm[r[4]];
       return ym>anchor?'after':ym===anchor?'same':'before';
     }
+
+    // Share one continuous date axis across both tracks. Keep the 2025 baseline
+    // and extend automatically to every dated evidence record in the live ledger.
+    function buildTimelineMonths(){
+      const dates=['2025-01',...Object.values(anchorYm),
+        ...['physics','ai'].flatMap(kind=>domainRecords(kind).map(recordYm))]
+        .filter(ym=>typeof ym==='string'&&/^\d{4}-(0[1-9]|1[0-2])$/.test(ym)).sort();
+      const [firstYear,firstMonth]=dates[0].split('-').map(Number);
+      const [lastYear,lastMonth]=dates[dates.length-1].split('-').map(Number);
+      const months=[];
+      for(let n=firstYear*12+firstMonth-1,end=lastYear*12+lastMonth-1;n<=end;n++){
+        months.push(`${Math.floor(n/12)}-${String(n%12+1).padStart(2,'0')}`);
+      }
+      return months;
+    }
+    const timelineMonths=buildTimelineMonths();
 
     function rowHtml(r,displayRank){
       const dateMeta=recordDateMeta(r);
@@ -873,8 +890,14 @@
       const byMonth=new Map(timelineMonths.map(m=>[m,[]]));
       data.forEach(r=>{const ym=recordYm(r);if(byMonth.has(ym))byMonth.get(ym).push(r);});
       const max=Math.max(1,...[...byMonth.values()].map(v=>v.length));
-      const relOrder=['STRUCTURAL OVERLAP','INSTITUTIONAL RESPONSE','EMPIRICAL CONVERGENCE','POST-DATE CONVERGENCE','DIRECT ADOPTION'];
+      const relOrder=['METHODOLOGICAL RESOURCE','STRUCTURAL OVERLAP','INSTITUTIONAL RESPONSE','EMPIRICAL CONVERGENCE','POST-DATE CONVERGENCE','DIRECT ADOPTION'];
       const bars=document.getElementById('timeline-bars');
+      const axis=document.getElementById('timeline-axis');
+      const columns=`repeat(${timelineMonths.length},minmax(0,1fr))`;
+      bars.style.gridTemplateColumns=columns;
+      axis.style.gridTemplateColumns=columns;
+      document.getElementById('timeline-range').textContent=
+        `${monthLabel(timelineMonths[0])} – ${monthLabel(timelineMonths[timelineMonths.length-1])} · ${data.filter(r=>recordYm(r)).length} dated evidence records.`;
       bars.innerHTML=timelineMonths.map(ym=>{
         const items=byMonth.get(ym)||[];
         const counts={};items.forEach(r=>{const label=relationship(r);counts[label]=(counts[label]||0)+1;});
@@ -966,14 +989,22 @@
         const view=event.target.closest('[data-view-month]');
         if(view){
           const ym=view.dataset.viewMonth;
+          activeRelationship=null;
+          activeChronology=null;
+          document.getElementById('min-track').value='0';
           document.getElementById('q-track').value=monthLabel(ym);
+          renderRelationshipFilterState();
+          renderFilterChips();
+          renderTop();
           renderLedger();
           hideTooltip(true);
           document.getElementById('complete-ledger').scrollIntoView({behavior:'smooth',block:'start'});
         }
       };
 
-      document.getElementById('timeline-axis').innerHTML=timelineMonths.map((ym,i)=>i%3===0||i===timelineMonths.length-1?`<span style="grid-column:${i+1}">${esc(monthLabel(ym).replace(' 20',' ’'))}</span>`:'').join('');
+      const tickStep=Math.max(3,Math.ceil(timelineMonths.length/8));
+      const last=timelineMonths.length-1;
+      axis.innerHTML=timelineMonths.map((ym,i)=>i===last||(i%tickStep===0&&last-i>=2)?`<span style="grid-column:${i+1}">${esc(monthLabel(ym).replace(' 20',' ’'))}</span>`:'').join('');
       const anchorIndex=timelineMonths.indexOf(anchorYm[activeTrack]);
       const anchor=document.getElementById('timeline-anchor');
       anchor.style.left=`${((anchorIndex+.5)/timelineMonths.length)*100}%`;
