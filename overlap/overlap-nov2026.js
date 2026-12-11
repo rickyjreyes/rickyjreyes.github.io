@@ -1291,8 +1291,8 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "date": "2026-12-02",
     "precision": "day",
     "status": "provisional",
-    "source": "Indexed publisher or preprint metadata; direct resolution pending",
-    "note": "Computer-assisted stationary branch construction through two folds, with certified coexistence and peak locations; existence rather than dynamical stability. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+    "source": "Indexed arXiv v1 submission metadata; primary abstract direct resolution pending",
+    "note": "Computer-assisted continuation through two nondegenerate folds certifies distinct stationary hexagonal patches at the same parameter values. Shared fourth-order finite-wavenumber selection and localized-state coexistence; not a dynamical stability or curvature-locking theorem. Structural overlap only; no evidence of influence or prediction-specific validation."
   },
   "https://doi.org/10.1103/44jl-1b99": {
     "date": "2026-11-19",
@@ -1328,6 +1328,51 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "status": "verified",
     "source": "arXiv v1 submission metadata",
     "note": "Inverse scattering and exact synchronized soliton focusing with a fixed logarithmic mass; transient extreme focusing, not persistent confinement. Qualitative overlap; not evidence of author influence or WCT-specific validation."
+  }
+});
+// December 11 literature-watch audit: two unique works; earliest public preprint dates retained.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1656,
+    "Breathing k-Gap Events and Instability on Instability in Nonlinear Photonic Time Crystals",
+    "https://arxiv.org/abs/2607.06077",
+    8.2,
+    "physics",
+    "arXiv",
+    "Liang Zhang; Chenhao Pan; Yiming Pan",
+    "10.48550/arXiv.2607.06077",
+    "https://doi.org/10.48550/arXiv.2607.06077"
+  ],
+  [
+    1657,
+    "Symmetry-Protected Dissipative Kerr Solitons in Doubly Resonant Cavities via Third-Harmonic Coupling",
+    "https://arxiv.org/abs/2612.12454",
+    8.5,
+    "physics",
+    "arXiv",
+    "Zhibin Ren; Jun Ji; Benli Yu; Zhiqiang Wang",
+    "10.48550/arXiv.2612.12454",
+    "https://doi.org/10.48550/arXiv.2612.12454"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
+  "https://arxiv.org/abs/2607.06077": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.12454": "STRUCTURAL OVERLAP"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
+  "https://arxiv.org/abs/2607.06077": {
+    "date": "2026-07-07",
+    "precision": "day",
+    "status": "provisional",
+    "source": "Indexed arXiv v1 metadata and author-group publication list; primary abstract direct resolution pending",
+    "note": "Nonlinear photonic time-crystal model: Kerr saturation generates a soliton train, localized perturbations extract energy from neighboring solitons, and seed phase controls transient breathing events. Structural analogy to spectral selection and phase-dependent energy localization; not permanent curvature-locked confinement. Reported December 11 Photonics Research appearance (Optica document 609453) could not be verified, so the original preprint date is retained. No influence or WCT-specific validation established."
+  },
+  "https://arxiv.org/abs/2612.12454": {
+    "date": "2026-12-08",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Adiabatic reduction, modulation-instability analysis, variational balances and coupled simulations show third-harmonic feedback yields quintic nonlinearity and nonlinear loss, sustaining bright solitons across opposite dispersion and detuning regimes. Structural correspondence to higher-order nonlinear localization and cavity persistence; driven-dissipative dynamics do not establish WCT curvature coupling, conservative strict binding or author influence."
   }
 });
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
