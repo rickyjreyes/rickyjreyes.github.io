@@ -164,10 +164,10 @@
         <div class="rel-card empirical" data-relation="EMPIRICAL CONVERGENCE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Empirical Convergence"><div class="rel-card-head"><span class="pill rel-empirical">EMPIRICAL CONVERGENCE</span><strong class="rel-count" data-rel-count="EMPIRICAL CONVERGENCE">0</strong></div><p>Experiments, agent evaluations, data or incidents observe the related mechanism class. Not necessarily a test of a WCT- or RCA-specific prediction.</p></div>
         <div class="rel-card institutional" data-relation="INSTITUTIONAL RESPONSE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Institutional Response"><div class="rel-card-head"><span class="pill rel-institutional">INSTITUTIONAL RESPONSE</span><strong class="rel-count" data-rel-count="INSTITUTIONAL RESPONSE">0</strong></div><p>A lab, university, company, government, standards body, or funded program establishes sustained research, monitoring, containment, or engineering around the same problem class.</p></div>
         <div class="rel-card independent" data-relation="POTENTIAL ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Show high-overlap adoption candidates"><div class="rel-card-head"><span class="pill rel-independent">POTENTIAL ADOPTION</span><strong class="rel-count" data-rel-count="POTENTIAL ADOPTION">0</strong></div><p>High-overlap shortlist for equation-level and provenance review. Original relationship labels are preserved.</p></div>
-        <div class="rel-card direct" data-relation="DIRECT ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Filter records by Direct Adoption"><div class="rel-card-head"><span class="pill rel-direct">DIRECT ADOPTION</span><strong class="rel-count" data-rel-count="DIRECT ADOPTION">0</strong></div><p>Explicitly documented citation, use, implementation, or testing of the named Reyes/WCT/RCA work. Matching operators alone do not establish adoption.</p></div>
+        <div class="rel-card direct" data-relation="DIRECT ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Filter records by Direct Adoption"><div class="rel-card-head"><span class="pill rel-direct">DIRECT ADOPTION</span><strong class="rel-count" data-rel-count="DIRECT ADOPTION">0</strong></div><p>Original direct-adoption classifications retained as author-designated technical-adoption candidates. All four have unresolved attribution; none is established as documented use of Reyes/WCT/RCA.</p></div>
         <div class="rel-card structural" data-relation="METHODOLOGICAL RESOURCE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Methodological Resource"><div class="rel-card-head"><span class="pill rel-method">METHODOLOGICAL RESOURCE</span><strong class="rel-count" data-rel-count="METHODOLOGICAL RESOURCE">0</strong></div><p>Mathematical, computational, experimental, or benchmarking methods useful for testing and comparing mechanisms.</p></div>
       </div>
-      <p class="timeline-method">Classification audit · December 11, 2026: all 383 records screened; 374 individually reassessed across both passes (157 relationship changes in the second pass); 9 existing labels pending source confirmation. Abstract-level comparisons are provisional, not full-text equivalence or attribution checks. Open the classification basis on each record for the rationale. <a href="../priority/external-convergence.json">Machine-readable classification audit.</a></p>
+      <p class="timeline-method">Classification audit · December 11, 2026: all 383 records screened; 374 individually reassessed across both passes (157 relationship changes in the second pass); 9 existing labels pending source confirmation. Four original direct-adoption classifications restored at the author's direction, with attribution unresolved. Abstract-level comparisons are provisional, not full-text equivalence or attribution checks. Open the classification basis on each record for the rationale. <a href="../priority/external-convergence.json">Machine-readable classification audit.</a></p>
     </section>
 
 
@@ -212,7 +212,7 @@
           </div>
           <div id="timeline-axis" class="timeline-axis" aria-hidden="true"></div>
           <div class="timeline-legend" aria-label="Timeline relationship legend">
-            <span><i class="legend-direct"></i>Direct adoption</span>
+            <span><i class="legend-direct"></i>Direct adoption (attribution unresolved)</span>
             <span><i class="legend-independent"></i>Post-date convergence</span>
             <span><i class="legend-empirical"></i>Empirical convergence</span>
             <span><i class="legend-institutional"></i>Institutional response</span>
@@ -666,7 +666,7 @@
   <script src="relationship-data-2.js?v=20261106-mage"></script>
   <script src="relationship-data-3.js?v=20261106-physics"></script>
   <script src="overlap-nov2026.js?v=20261211-retrospective"></script>
-  <script src="relationship-data-review.js?v=20261211-types2"></script>
+  <script src="relationship-data-review.js?v=20261211-types3"></script>
   <script>
     // Canonical primary document links. Normalize even when an older overlap-data-3.js
     // is still cached by a visitor, so the rendered title and identifier agree.
@@ -718,7 +718,7 @@
       const label=relationship(r);
       const audit=evidenceAuditByUrl[r[2]];
       const basis=audit?.reviewedOn?`<details class="type-basis"><summary>Classification basis</summary><span>${esc(audit.basis)}</span><small>${esc(audit.status.replaceAll("_"," "))} · ${esc((audit.direction||"comparison").replaceAll("_"," "))} · attribution unresolved</small></details>`:(audit?.status==="provisional_structural_pending_source_review"||audit?.status==="pending_source_confirmation")?`<span class="source" title="${esc(audit.basis)}">Provisional classification</span>`:"";
-      return `<span class="pill ${relationClass(label)}">${esc(label)}</span>${potentialAdoption(r)?' <span class="pill rel-independent" title="High-overlap audit candidate; influence unresolved">POTENTIAL ADOPTION</span>':''}${basis}`;
+      return `<span class="pill ${relationClass(label)}">${esc(label)}</span>${label==='DIRECT ADOPTION'&&audit?.designation==='author_retained_direct_adoption_candidate'?' <span class="source" title="Author-designated technical-adoption candidate; causal adoption and attribution unverified">Attribution unresolved</span>':''}${potentialAdoption(r)?' <span class="pill rel-independent" title="High-overlap audit candidate; influence unresolved">POTENTIAL ADOPTION</span>':''}${basis}`;
     }
 
     function allDomainRecords(kind){

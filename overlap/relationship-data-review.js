@@ -1,5 +1,5 @@
 // Explicit evidence types for all 383 records; December 11, 2026 extended review.
-// Classification is separate from the claim-level chronology / influence audit.
+// Original direct-adoption candidates retained; attribution unresolved.
 window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
   "https://arxiv.org/abs/2606.11644": "METHODOLOGICAL RESOURCE",
   "https://arxiv.org/abs/2607.19840": "POST-DATE CONVERGENCE",
@@ -109,7 +109,7 @@ window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{
   "https://doi.org/10.1103/18d3-vdf3": "STRUCTURAL OVERLAP",
   "https://arxiv.org/abs/2609.03491": "POST-DATE CONVERGENCE",
   "https://arxiv.org/abs/2609.11577": "POST-DATE CONVERGENCE",
-  "https://arxiv.org/abs/2611.03459": "POST-DATE CONVERGENCE",
+  "https://arxiv.org/abs/2611.03459": "DIRECT ADOPTION",
   "https://doi.org/10.1016/j.chaos.2026.119003": "POST-DATE CONVERGENCE",
   "https://doi.org/10.1016/j.chaos.2026.118933": "POST-DATE CONVERGENCE",
   "https://arxiv.org/abs/2604.03474": "EMPIRICAL CONVERGENCE",
@@ -220,7 +220,7 @@ window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{
   "https://arxiv.org/abs/2610.27771": "POST-DATE CONVERGENCE",
   "https://doi.org/10.1063/5.0336210": "POST-DATE CONVERGENCE",
   "https://arxiv.org/abs/2606.28178": "POST-DATE CONVERGENCE",
-  "https://arxiv.org/abs/2610.24261": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2610.24261": "DIRECT ADOPTION",
   "https://arxiv.org/abs/2610.30381": "STRUCTURAL OVERLAP",
   "https://arxiv.org/abs/2606.15855": "POST-DATE CONVERGENCE",
   "https://arxiv.org/abs/2512.03603": "POST-DATE CONVERGENCE",
@@ -261,7 +261,7 @@ window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{
   "https://arxiv.org/abs/2610.29562": "METHODOLOGICAL RESOURCE",
   "https://doi.org/10.1007/s00205-026-02217-0": "POST-DATE CONVERGENCE",
   "https://doi.org/10.1017/S0022377826101354": "POST-DATE CONVERGENCE",
-  "https://arxiv.org/abs/2610.24244": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2610.24244": "DIRECT ADOPTION",
   "https://arxiv.org/abs/2610.27878": "METHODOLOGICAL RESOURCE",
   "https://arxiv.org/abs/2610.28621": "STRUCTURAL OVERLAP",
   "https://doi.org/10.1017/jnw.2026.10053": "POST-DATE CONVERGENCE",
@@ -325,7 +325,7 @@ window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{
   "https://arxiv.org/abs/2609.33495": "EMPIRICAL CONVERGENCE",
   "https://arxiv.org/abs/2605.17830": "EMPIRICAL CONVERGENCE",
   "https://arxiv.org/abs/2608.14611": "INSTITUTIONAL RESPONSE",
-  "https://arxiv.org/abs/2605.03228": "EMPIRICAL CONVERGENCE",
+  "https://arxiv.org/abs/2605.03228": "DIRECT ADOPTION",
   "https://arxiv.org/abs/2607.07663": "METHODOLOGICAL RESOURCE",
   "https://arxiv.org/abs/2610.27406": "EMPIRICAL CONVERGENCE",
   "https://arxiv.org/abs/2605.15338": "EMPIRICAL CONVERGENCE",
@@ -1879,7 +1879,7 @@ window.overlapEvidenceAuditByUrl={
     "attribution": "unresolved"
   },
   "https://arxiv.org/abs/2611.03459": {
-    "previousType": "DIRECT ADOPTION",
+    "previousType": "POST-DATE CONVERGENCE",
     "reviewedOn": "2026-12-11",
     "status": "existing_claim_comparison",
     "sourceUrl": "https://arxiv.org/abs/2611.03459",
@@ -1889,9 +1889,11 @@ window.overlapEvidenceAuditByUrl={
       "doi": "10.5281/zenodo.17578766"
     },
     "direction": "constituent_mechanism_comparison",
-    "basis": "Existing equation cross-match exhibits the shared biharmonic Δ² operator and higher-order diffraction stabilizing localized light bullets. Full optical and WCT equations differ; no citation or use of Reyes's framework is documented.",
+    "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. Existing equation cross-match exhibits the shared biharmonic Δ² operator and higher-order diffraction stabilizing localized light bullets. Full optical and WCT equations differ; no citation or use of Reyes's framework is documented.",
     "attribution": "unresolved",
-    "comparisonSource": "https://rickyjreyes.github.io/priority/#prediction-matches"
+    "comparisonSource": "https://rickyjreyes.github.io/priority/#prediction-matches",
+    "originalType": "DIRECT ADOPTION",
+    "designation": "author_retained_direct_adoption_candidate"
   },
   "https://doi.org/10.1016/j.chaos.2026.119003": {
     "previousType": "STRUCTURAL OVERLAP",
@@ -3434,7 +3436,7 @@ window.overlapEvidenceAuditByUrl={
     "attribution": "unresolved"
   },
   "https://arxiv.org/abs/2610.24261": {
-    "previousType": "DIRECT ADOPTION",
+    "previousType": "STRUCTURAL OVERLAP",
     "reviewedOn": "2026-12-11",
     "status": "provisional_indexed_abstract",
     "sourceUrl": "https://arxiv.org/abs/2610.24261",
@@ -3444,8 +3446,10 @@ window.overlapEvidenceAuditByUrl={
       "doi": "10.5281/zenodo.15644222"
     },
     "direction": "constituent_mechanism_comparison",
-    "basis": "Proof of orbital stability for a Gross–Pitaevskii soliton in a coupled second-order defocusing system is relevant but does not use or test the WCT fourth-order model. No attribution is documented.",
-    "attribution": "unresolved"
+    "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. Proof of orbital stability for a Gross–Pitaevskii soliton in a coupled second-order defocusing system is relevant but does not use or test the WCT fourth-order model. No attribution is documented.",
+    "attribution": "unresolved",
+    "originalType": "DIRECT ADOPTION",
+    "designation": "author_retained_direct_adoption_candidate"
   },
   "https://arxiv.org/abs/2610.30381": {
     "previousType": "STRUCTURAL OVERLAP",
@@ -4003,7 +4007,7 @@ window.overlapEvidenceAuditByUrl={
     "attribution": "unresolved"
   },
   "https://arxiv.org/abs/2610.24244": {
-    "previousType": "DIRECT ADOPTION",
+    "previousType": "STRUCTURAL OVERLAP",
     "reviewedOn": "2026-12-11",
     "status": "provisional_indexed_abstract",
     "sourceUrl": "https://arxiv.org/abs/2610.24244",
@@ -4013,8 +4017,10 @@ window.overlapEvidenceAuditByUrl={
       "doi": "10.5281/zenodo.17578766"
     },
     "direction": "limits",
-    "basis": "The inhomogeneous focusing biharmonic NLS uses Δ² but proves finite-time blow-up for negative-energy states; it differs from WCT's competing nonlinearities. A limiting comparison, not documented adoption.",
-    "attribution": "unresolved"
+    "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. The inhomogeneous focusing biharmonic NLS uses Δ² but proves finite-time blow-up for negative-energy states; it differs from WCT's competing nonlinearities. A limiting comparison, not documented adoption.",
+    "attribution": "unresolved",
+    "originalType": "DIRECT ADOPTION",
+    "designation": "author_retained_direct_adoption_candidate"
   },
   "https://arxiv.org/abs/2610.27878": {
     "previousType": "STRUCTURAL OVERLAP",
@@ -4884,7 +4890,7 @@ window.overlapEvidenceAuditByUrl={
     "attribution": "unresolved"
   },
   "https://arxiv.org/abs/2605.03228": {
-    "previousType": "DIRECT ADOPTION",
+    "previousType": "EMPIRICAL CONVERGENCE",
     "reviewedOn": "2026-12-11",
     "status": "primary_abstract_checked",
     "sourceUrl": "https://arxiv.org/abs/2605.03228",
@@ -4894,8 +4900,10 @@ window.overlapEvidenceAuditByUrl={
       "doi": "10.5281/zenodo.17732661"
     },
     "direction": "mixed",
-    "basis": "The published abstract reports extensive evaluations of a dedicated safety-memory mechanism that improves detection of long-horizon threats. Earlier RCA review identifies functional external anchoring correspondence; no citation or implementation of RCA is documented.",
-    "attribution": "unresolved"
+    "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. The published abstract reports extensive evaluations of a dedicated safety-memory mechanism that improves detection of long-horizon threats. Earlier RCA review identifies functional external anchoring correspondence; no citation or implementation of RCA is documented.",
+    "attribution": "unresolved",
+    "originalType": "DIRECT ADOPTION",
+    "designation": "author_retained_direct_adoption_candidate"
   },
   "https://arxiv.org/abs/2607.07663": {
     "previousType": "POST-DATE CONVERGENCE",
@@ -5705,7 +5713,7 @@ window.overlapEvidenceAuditByUrl={
   }
 };
 window.overlapRelationshipDefinitions={
-  "DIRECT ADOPTION": "Explicit citation, acknowledged use, implementation or testing of the named Reyes/WCT/RCA work; common equations alone do not qualify.",
+  "DIRECT ADOPTION": "Original author-designated direct technical-adoption candidates, retained as a distinct ledger category. These four records are unverified for attribution or causal use of the named Reyes/WCT/RCA work. Documented citation, implementation or testing would establish a stronger attribution status; operator or mechanism matching alone does not establish causal adoption.",
   "POST-DATE CONVERGENCE": "A later work develops a specifically comparable theoretical, mathematical, simulated or systems mechanism; chronology and technical correspondence do not establish independent discovery, influence, or attribution.",
   "EMPIRICAL CONVERGENCE": "A measured experiment, evaluated system, dataset or documented incident observes a related mechanism class; not necessarily a test of a WCT/RCA-specific prediction.",
   "INSTITUTIONAL RESPONSE": "Sustained lab, company, standards-body, government or program response to the relevant problem class; not proof of adopting Reyes's work.",

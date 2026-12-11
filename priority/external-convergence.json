@@ -38,7 +38,8 @@
     "unresolvedInfluenceIsNotIndependentDerivation": true,
     "verifiedReyesPrecedenceMustBePreserved": true,
     "priorityAndInfluenceAreSeparateQuestions": true,
-    "evidenceTypeDoesNotEstablishAttribution": true
+    "evidenceTypeDoesNotEstablishAttribution": true,
+    "directAdoptionCategoryDoesNotEstablishCausalAdoption": true
   },
   "counts": {
     "totalRecords": 383,
@@ -66,7 +67,7 @@
     "overlapScore": "Heuristic 0-10 comparison score for density and specificity of technical correspondence; it is not a probability.",
     "wctAnchors": "Exact dated WCT claim anchors only when chronology normalization has recorded them; an empty array means not yet normalized.",
     "verificationStatus": "Machine-readable audit state for this record.",
-    "evidenceType": "Presentation evidence taxonomy, synchronized to the overlap page; separate from the narrower machine-readable chronology relationship and verificationStatus.",
+    "evidenceType": "Presentation evidence taxonomy, synchronized to the overlap page; separate from the narrower machine-readable chronology relationship and verificationStatus. DIRECT ADOPTION includes author-retained technical-adoption candidates; consult evidenceTypeReview.designation and attribution to distinguish candidate status from documented uptake.",
     "evidenceTypeReview": "Record-level classification basis and status, prior type, and related program claim if reviewed. The related claim does not constitute a date-checked WCT anchor."
   },
   "records": [
@@ -4693,9 +4694,9 @@
         "source": "arXiv:2611.03459 version 1, submitted November 2, 2026",
         "note": "Numerical fourth-order diffraction and spherical aberration stabilize three-dimensional localized light bullets in the stated generalized Lugiato–Lefever model."
       },
-      "evidenceType": "POST-DATE CONVERGENCE",
+      "evidenceType": "DIRECT ADOPTION",
       "evidenceTypeReview": {
-        "previousType": "DIRECT ADOPTION",
+        "previousType": "POST-DATE CONVERGENCE",
         "reviewedOn": "2026-12-11",
         "status": "existing_claim_comparison",
         "sourceUrl": "https://arxiv.org/abs/2611.03459",
@@ -4705,9 +4706,11 @@
           "doi": "10.5281/zenodo.17578766"
         },
         "direction": "constituent_mechanism_comparison",
-        "basis": "Existing equation cross-match exhibits the shared biharmonic Δ² operator and higher-order diffraction stabilizing localized light bullets. Full optical and WCT equations differ; no citation or use of Reyes's framework is documented.",
+        "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. Existing equation cross-match exhibits the shared biharmonic Δ² operator and higher-order diffraction stabilizing localized light bullets. Full optical and WCT equations differ; no citation or use of Reyes's framework is documented.",
         "attribution": "unresolved",
-        "comparisonSource": "https://rickyjreyes.github.io/priority/#prediction-matches"
+        "comparisonSource": "https://rickyjreyes.github.io/priority/#prediction-matches",
+        "originalType": "DIRECT ADOPTION",
+        "designation": "author_retained_direct_adoption_candidate"
       }
     },
     {
@@ -9309,9 +9312,9 @@
       "wctAnchors": [],
       "correspondence": [],
       "priorityDirection": "NOT_VERIFIED",
-      "evidenceType": "STRUCTURAL OVERLAP",
+      "evidenceType": "DIRECT ADOPTION",
       "evidenceTypeReview": {
-        "previousType": "DIRECT ADOPTION",
+        "previousType": "STRUCTURAL OVERLAP",
         "reviewedOn": "2026-12-11",
         "status": "provisional_indexed_abstract",
         "sourceUrl": "https://arxiv.org/abs/2610.24261",
@@ -9321,8 +9324,10 @@
           "doi": "10.5281/zenodo.15644222"
         },
         "direction": "constituent_mechanism_comparison",
-        "basis": "Proof of orbital stability for a Gross–Pitaevskii soliton in a coupled second-order defocusing system is relevant but does not use or test the WCT fourth-order model. No attribution is documented.",
-        "attribution": "unresolved"
+        "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. Proof of orbital stability for a Gross–Pitaevskii soliton in a coupled second-order defocusing system is relevant but does not use or test the WCT fourth-order model. No attribution is documented.",
+        "attribution": "unresolved",
+        "originalType": "DIRECT ADOPTION",
+        "designation": "author_retained_direct_adoption_candidate"
       }
     },
     {
@@ -10998,9 +11003,9 @@
       "wctAnchors": [],
       "correspondence": [],
       "priorityDirection": "NOT_VERIFIED",
-      "evidenceType": "STRUCTURAL OVERLAP",
+      "evidenceType": "DIRECT ADOPTION",
       "evidenceTypeReview": {
-        "previousType": "DIRECT ADOPTION",
+        "previousType": "STRUCTURAL OVERLAP",
         "reviewedOn": "2026-12-11",
         "status": "provisional_indexed_abstract",
         "sourceUrl": "https://arxiv.org/abs/2610.24244",
@@ -11010,8 +11015,10 @@
           "doi": "10.5281/zenodo.17578766"
         },
         "direction": "limits",
-        "basis": "The inhomogeneous focusing biharmonic NLS uses Δ² but proves finite-time blow-up for negative-energy states; it differs from WCT's competing nonlinearities. A limiting comparison, not documented adoption.",
-        "attribution": "unresolved"
+        "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. The inhomogeneous focusing biharmonic NLS uses Δ² but proves finite-time blow-up for negative-energy states; it differs from WCT's competing nonlinearities. A limiting comparison, not documented adoption.",
+        "attribution": "unresolved",
+        "originalType": "DIRECT ADOPTION",
+        "designation": "author_retained_direct_adoption_candidate"
       }
     },
     {
@@ -13518,9 +13525,9 @@
       "wctAnchors": [],
       "correspondence": [],
       "priorityDirection": "NOT_VERIFIED",
-      "evidenceType": "EMPIRICAL CONVERGENCE",
+      "evidenceType": "DIRECT ADOPTION",
       "evidenceTypeReview": {
-        "previousType": "DIRECT ADOPTION",
+        "previousType": "EMPIRICAL CONVERGENCE",
         "reviewedOn": "2026-12-11",
         "status": "primary_abstract_checked",
         "sourceUrl": "https://arxiv.org/abs/2605.03228",
@@ -13530,8 +13537,10 @@
           "doi": "10.5281/zenodo.17732661"
         },
         "direction": "mixed",
-        "basis": "The published abstract reports extensive evaluations of a dedicated safety-memory mechanism that improves detection of long-horizon threats. Earlier RCA review identifies functional external anchoring correspondence; no citation or implementation of RCA is documented.",
-        "attribution": "unresolved"
+        "basis": "Original author-designated direct adoption classification retained for technical-adoption and priority review; attribution has not been established. The published abstract reports extensive evaluations of a dedicated safety-memory mechanism that improves detection of long-horizon threats. Earlier RCA review identifies functional external anchoring correspondence; no citation or implementation of RCA is documented.",
+        "attribution": "unresolved",
+        "originalType": "DIRECT ADOPTION",
+        "designation": "author_retained_direct_adoption_candidate"
       }
     },
     {
@@ -16396,7 +16405,8 @@
     "Use of standard mathematical notation proves independent derivation.",
     "Older prior art for component concepts erases a later Reyes-specific synthesis, formulation, architecture, or prediction's documented priority.",
     "Unresolved influence is equivalent to demonstrated independent discovery.",
-    "A later external publication may be presented as the origin of a Reyes-specific claim when the registry records an earlier Reyes/WCT public disclosure."
+    "A later external publication may be presented as the origin of a Reyes-specific claim when the registry records an earlier Reyes/WCT public disclosure.",
+    "An author-designated DIRECT ADOPTION ledger label constitutes documented citation, proof of causal use, or confirmed uncredited adoption."
   ],
   "evidenceTypeAudit": {
     "updated": "2026-12-11",
@@ -16405,30 +16415,30 @@
     "individualReassessments": 374,
     "changed": 236,
     "counts": {
-      "DIRECT ADOPTION": 0,
-      "POST-DATE CONVERGENCE": 165,
-      "EMPIRICAL CONVERGENCE": 105,
+      "DIRECT ADOPTION": 4,
+      "POST-DATE CONVERGENCE": 164,
+      "EMPIRICAL CONVERGENCE": 104,
       "INSTITUTIONAL RESPONSE": 12,
-      "STRUCTURAL OVERLAP": 35,
+      "STRUCTURAL OVERLAP": 33,
       "METHODOLOGICAL RESOURCE": 50,
       "ALTERNATIVE EXPLANATION": 10,
       "PRIOR ART / CONTROL": 6
     },
     "byDomain": {
       "physics": {
-        "DIRECT ADOPTION": 0,
-        "POST-DATE CONVERGENCE": 157,
+        "DIRECT ADOPTION": 3,
+        "POST-DATE CONVERGENCE": 156,
         "EMPIRICAL CONVERGENCE": 59,
         "INSTITUTIONAL RESPONSE": 2,
-        "STRUCTURAL OVERLAP": 33,
+        "STRUCTURAL OVERLAP": 31,
         "METHODOLOGICAL RESOURCE": 35,
         "ALTERNATIVE EXPLANATION": 10,
         "PRIOR ART / CONTROL": 4
       },
       "ai": {
-        "DIRECT ADOPTION": 0,
+        "DIRECT ADOPTION": 1,
         "POST-DATE CONVERGENCE": 8,
-        "EMPIRICAL CONVERGENCE": 46,
+        "EMPIRICAL CONVERGENCE": 45,
         "INSTITUTIONAL RESPONSE": 10,
         "STRUCTURAL OVERLAP": 2,
         "METHODOLOGICAL RESOURCE": 15,
@@ -16437,7 +16447,7 @@
       }
     },
     "definitions": {
-      "DIRECT ADOPTION": "Explicit citation, acknowledged use, implementation or testing of the named Reyes/WCT/RCA work; common equations alone do not qualify.",
+      "DIRECT ADOPTION": "Original author-designated direct technical-adoption candidates, retained as a distinct ledger category. These four records are unverified for attribution or causal use of the named Reyes/WCT/RCA work. Documented citation, implementation or testing would establish a stronger attribution status; operator or mechanism matching alone does not establish causal adoption.",
       "POST-DATE CONVERGENCE": "A later work develops a specifically comparable theoretical, mathematical, simulated or systems mechanism; chronology and technical correspondence do not establish independent discovery, influence, or attribution.",
       "EMPIRICAL CONVERGENCE": "A measured experiment, evaluated system, dataset or documented incident observes a related mechanism class; not necessarily a test of a WCT/RCA-specific prediction.",
       "INSTITUTIONAL RESPONSE": "Sustained lab, company, standards-body, government or program response to the relevant problem class; not proof of adopting Reyes's work.",
@@ -16446,12 +16456,15 @@
       "ALTERNATIVE EXPLANATION": "A competing explanation for a relevant observation or scale.",
       "PRIOR ART / CONTROL": "Earlier work or a baseline control retained for chronology and novelty testing."
     },
-    "limits": "The relatedClaim field points to an existing program claim for comparison; it does not insert a verified chronology anchor or establish the priority of a specific mechanism. Indexed and prior-ledger classifications are provisional. Source-level verification remains separate from the category. Evidence counts are document counts and related reports are not independent observations. A limiting or mixed comparison is not affirmative validation.",
+    "limits": "The relatedClaim field points to an existing program claim for comparison; it does not insert a verified chronology anchor or establish the priority of a specific mechanism. Indexed and prior-ledger classifications are provisional. Source-level verification remains separate from the category. Evidence counts are document counts and related reports are not independent observations. A limiting or mixed comparison is not affirmative validation. The four restored DIRECT ADOPTION entries are author-designated candidates, not confirmed attribution; separate candidate and confirmed-attribution counts are provided.",
     "screenedRecords": 383,
     "pendingSourceConfirmation": 9,
     "previousPassChanges": 79,
     "lastPassChanges": 157,
     "changeCountSemantics": "Classification changes summed across the two audit passes; a record can be changed more than once.",
-    "reviewDepth": "Individual comparisons use primary source descriptions, indexed abstracts or existing claim-comparison notes. They are not full-text reproductions, proof audits, or formal influence determinations."
+    "reviewDepth": "Individual comparisons use primary source descriptions, indexed abstracts or existing claim-comparison notes. They are not full-text reproductions, proof audits, or formal influence determinations.",
+    "authorRestoredDirectAdoptionCount": 4,
+    "directAdoptionCandidateCount": 4,
+    "directAdoptionConfirmedAttributionCount": 0
   }
 }
