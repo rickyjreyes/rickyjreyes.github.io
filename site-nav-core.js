@@ -29,7 +29,7 @@
     { type: 'link', href: '/overlap/', label: 'WCT Adoption' },
     { type: 'link', href: '/patents/', label: 'Patents' },
     {
-      type: 'menu', label: 'Math', items: [
+      type: 'menu', label: 'Math', href: '/math/', items: [
         ['/math/', 'Mathematics', 'Mathematical manuscripts, results, and proof sources'],
         ['/reyes-problem-repository/', 'Reyes Problem Repository', 'Browse and filter 300 research questions'],
         ['/equations/', 'Equation Explorer', 'Canonical equations, assumptions, and status'],
@@ -39,7 +39,7 @@
     },
     { type: 'link', href: '/reproduce/', label: 'Reproduce' },
     {
-      type: 'menu', label: 'Tools', items: [
+      type: 'menu', label: 'Tools', href: '/tools/', items: [
         ['/tools/', 'All Tools', 'Open the complete research tools hub'],
         ['/tools/glossary/', 'Glossary', 'Alphabetical concepts, definitions, and notation'],
         ['/tools/timeline/', 'Timeline', 'Dated research chronology and releases'],
@@ -76,9 +76,10 @@
     const menuId = `nav-menu-${index}`;
     return `
       <div class="nav-group${groupActive ? ' is-active' : ''}">
-        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="${menuId}">
-          <span>${item.label}</span><span class="nav-caret" aria-hidden="true">▾</span>
-        </button>
+        <div class="nav-trigger">
+          <a class="nav-landing" href="${item.href}"${currentPath === normalizePath(item.href) ? ' aria-current="page"' : ''}>${item.label}</a>
+          <button class="nav-toggle" type="button" aria-label="Show ${item.label} submenu" aria-expanded="false" aria-controls="${menuId}"><span class="nav-caret" aria-hidden="true">▾</span></button>
+        </div>
         <div class="nav-dropdown" id="${menuId}" role="group" aria-label="${item.label}">
           <div class="nav-dropdown-shell">
             ${item.items.map(([href, label, description]) => renderLink(href, label, 'nav-dropdown-link', description)).join('')}
@@ -99,6 +100,10 @@
       #site-nav>a{padding-block:10px}
       #site-nav .nav-group{position:relative}
       #site-nav .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:10px 0;border:0;background:transparent;color:var(--muted,#9cb0c1);cursor:default}
+      #site-nav .nav-trigger .nav-landing{display:flex;align-items:center;color:inherit;font:inherit;letter-spacing:inherit;text-decoration:none;cursor:pointer}
+      #site-nav .nav-trigger .nav-toggle{display:inline-flex;align-items:center;justify-content:center;padding:4px 2px;border:0;background:transparent;color:inherit;cursor:pointer;min-width:22px;align-self:stretch}
+      #site-nav .nav-landing:hover,#site-nav .nav-landing:focus-visible,#site-nav .nav-toggle:hover,#site-nav .nav-toggle:focus-visible{color:var(--text,#e9f0f6)}
+      #site-nav .nav-landing:focus-visible,#site-nav .nav-toggle:focus-visible{outline:2px solid var(--accent,#67d4ff);outline-offset:2px;border-radius:5px}
       #site-nav .nav-caret{position:relative;top:-1px;color:var(--muted-2,#71869a);font-size:.62rem;line-height:1;transition:transform 90ms ease,color 120ms ease}
       #site-nav>a:hover,#site-nav>a:focus-visible,#site-nav .nav-trigger:hover,#site-nav .nav-trigger:focus-visible,#site-nav .nav-group.is-active>.nav-trigger{color:var(--text,#e9f0f6)}
       #site-nav .nav-trigger:hover .nav-caret,#site-nav .nav-trigger:focus-visible .nav-caret{color:var(--accent,#67d4ff)}
@@ -261,6 +266,12 @@
         .site-header #site-nav .nav-dropdown-link{display:block!important;min-height:52px!important;margin:2px 0!important;padding:11px 12px!important;white-space:normal!important}
         .site-header #site-nav a:focus-visible,.site-header #site-nav button:focus-visible,.site-header .menu-button:focus-visible{outline:2px solid var(--accent,#67d4ff)!important;outline-offset:2px!important}
       }
+      @media(max-width:1024px){
+        .site-header #site-nav .nav-group>.nav-trigger{padding:0!important;gap:0!important;cursor:default!important}
+        .site-header #site-nav .nav-trigger>.nav-landing{flex:1;min-width:0;min-height:50px;padding:12px 14px!important;border-radius:9px 0 0 9px}
+        .site-header #site-nav .nav-trigger>.nav-toggle{flex:0 0 50px;min-height:50px;padding:0!important;border-radius:0 9px 9px 0}
+        .site-header #site-nav .nav-trigger>.nav-toggle:hover,.site-header #site-nav .nav-trigger>.nav-landing:hover{background:rgba(103,212,255,.06)}
+      }
       @media(max-width:700px){.patent-home-heading{grid-template-columns:1fr;gap:16px}.patent-home-grid{grid-template-columns:1fr}.patent-home-card{min-height:auto}}
     `;
     document.head.appendChild(style);
@@ -283,12 +294,12 @@
     nav.querySelectorAll('.nav-group.open').forEach((group) => {
       if (group === except) return;
       group.classList.remove('open');
-      group.querySelector('.nav-trigger')?.setAttribute('aria-expanded', 'false');
+      group.querySelector('.nav-toggle')?.setAttribute('aria-expanded', 'false');
     });
   };
 
   const mobileNav = window.matchMedia('(max-width: 1024px)');
-  nav.querySelectorAll('.nav-trigger').forEach((trigger) => {
+  nav.querySelectorAll('.nav-toggle').forEach((trigger) => {
     const group = trigger.closest('.nav-group');
     group.addEventListener('mouseenter', () => {
       if (mobileNav.matches) return;
@@ -310,11 +321,12 @@
       });
     });
     trigger.addEventListener('click', (event) => {
+      event.stopPropagation();
       if (!mobileNav.matches) {
-        if (event.detail > 0) trigger.blur();
+        group.classList.add('hover-open');
+        trigger.setAttribute('aria-expanded', 'true');
         return;
       }
-      event.stopPropagation();
       const willOpen = !group.classList.contains('open');
       closeDropdowns(group);
       group.classList.toggle('open', willOpen);
