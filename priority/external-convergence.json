@@ -40,13 +40,13 @@
     "priorityAndInfluenceAreSeparateQuestions": true
   },
   "counts": {
-    "totalRecords": 364,
-    "physicsRecords": 293,
-    "physics9Plus": 76,
-    "aiRecords": 71,
+    "totalRecords": 383,
+    "physicsRecords": 300,
+    "physics9Plus": 78,
+    "aiRecords": 83,
     "dateChecked": 6,
     "chronologyPriorArtReview": 4,
-    "ledgerOnly": 354,
+    "ledgerOnly": 373,
     "verifiedCases": 6,
     "auditCandidates": 4,
     "priorArtControls": 3
@@ -2169,6 +2169,69 @@
     {
       "ledgerRank": 77,
       "domain": "physics",
+      "title": "Near-Infrared Soliton Crystal Generation in Silicon Resonators",
+      "primaryUrl": "https://doi.org/10.1002/lpor.72067",
+      "source": "Laser & Photonics Reviews",
+      "authors": [
+        "Yue Qin",
+        "Keyi Zhong",
+        "Yaojing Zhang",
+        "Hon Ki Tsang"
+      ],
+      "identifier": "10.1002/lpor.72067",
+      "identifierUrl": "https://doi.org/10.1002/lpor.72067",
+      "overlapScore": 9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-16",
+        "precision": "day",
+        "status": "verified",
+        "source": "Publisher publication metadata",
+        "note": "Supporting mechanism: ring-resonator experiments using engineered modal dispersion, active carrier extraction and avoided crossings yield repeatable low-noise telecom combs with signatures consistent with 2- and 3-FSR soliton crystals. Single-soliton operation was not achieved. This is an externally driven dissipative optical system, not evidence of WCT conservative binding or self-induced curvature."
+      }
+    },
+    {
+      "ledgerRank": 78,
+      "domain": "physics",
+      "title": "Dual-rate optical frequency comb based on a cylindrical microresonator with a nanoscale radius variation",
+      "primaryUrl": "https://arxiv.org/abs/2610.41315",
+      "source": "arXiv",
+      "authors": [
+        "Alena Kolesnikova",
+        "Andrey Gelash",
+        "Ilya Vatnik"
+      ],
+      "identifier": "10.48550/arXiv.2610.41315",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2610.41315",
+      "overlapScore": 9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-30",
+        "precision": "day",
+        "status": "provisional",
+        "source": "Matching preprint abstract and v1 metadata mirror",
+        "note": "Supporting structural correspondence: numerical coupled Lugiato-Lefever models predict axial-azimuthal dissipative solitons in a cylindrical resonator with designed radius modulation, with synchronized azimuthal repetition and geometry-tunable axial frequency. Geometry controls spectra and localization, but the curvature profile is imposed, not self-generated; results are simulations. Direct primary access pending."
+      }
+    },
+    {
+      "ledgerRank": 79,
+      "domain": "physics",
       "title": "Adaptive Laser Beam Engineering with Coherent Beam Combining for Efficient Power Delivery",
       "primaryUrl": "https://arxiv.org/abs/2510.19464",
       "source": "arXiv",
@@ -2192,7 +2255,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 78,
+      "ledgerRank": 80,
       "domain": "physics",
       "title": "Brillouin- and Raman-Kerr soliton combs in a z-cut magnesium fluoride microresonator",
       "primaryUrl": "https://doi.org/10.1016/j.optlastec.2026.115113",
@@ -2215,7 +2278,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 79,
+      "ledgerRank": 81,
       "domain": "physics",
       "title": "Optoelectronic Physical Unclonable Functions and Reservoir-Inspired Computation with Low-Symmetry Integrated Photonics",
       "primaryUrl": "https://arxiv.org/abs/2507.06473",
@@ -2244,7 +2307,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 80,
+      "ledgerRank": 82,
       "domain": "physics",
       "title": "Stable and deterministic generation of soliton microcombs in Si3N4 coupled cavities via resonance splitting",
       "primaryUrl": "https://doi.org/10.1016/j.optlastec.2026.115112",
@@ -2271,7 +2334,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 81,
+      "ledgerRank": 83,
       "domain": "physics",
       "title": "Stabilization of dark states in emitter arrays coupled to a half-waveguide",
       "primaryUrl": "https://arxiv.org/abs/2609.03040",
@@ -2296,7 +2359,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 82,
+      "ledgerRank": 84,
       "domain": "physics",
       "title": "Cosmological discrete self-similarity in primordial black hole formation",
       "primaryUrl": "https://doi.org/10.1103/58r5-8zng",
@@ -2321,7 +2384,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 83,
+      "ledgerRank": 85,
       "domain": "physics",
       "title": "Nonlinear dynamics and mechanical frequency combs with a Meissner-levitated micromagnet",
       "primaryUrl": "https://arxiv.org/abs/2609.11668",
@@ -2351,7 +2414,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 84,
+      "ledgerRank": 86,
       "domain": "physics",
       "title": "Emergent Conformal Symmetry on Superfluid Vortices in Two-Color QCD and Pseudoreal Gauge Theories",
       "primaryUrl": "https://arxiv.org/abs/2609.12080",
@@ -2373,7 +2436,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 85,
+      "ledgerRank": 87,
       "domain": "physics",
       "title": "Q-balls, neural networks, and galaxy rotation curves",
       "primaryUrl": "https://doi.org/10.1103/tz41-5qcp",
@@ -2397,7 +2460,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 86,
+      "ledgerRank": 88,
       "domain": "physics",
       "title": "Bright solitons in hybrid-dispersion photonic-crystal microresonators",
       "primaryUrl": "https://arxiv.org/abs/2607.06406",
@@ -2423,7 +2486,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 87,
+      "ledgerRank": 89,
       "domain": "physics",
       "title": "Suppressed Stiffness of energetic particle transport due to thermal plasma nonlinearity in tokamak plasmas",
       "primaryUrl": "https://arxiv.org/abs/2606.13938",
@@ -2447,7 +2510,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 88,
+      "ledgerRank": 90,
       "domain": "physics",
       "title": "Time Crystals in Coupled Exciton-Polariton Condensates",
       "primaryUrl": "https://arxiv.org/abs/2605.14250",
@@ -2472,7 +2535,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 89,
+      "ledgerRank": 91,
       "domain": "physics",
       "title": "Stable rotating vortex clusters in three-dimensional quantum droplets",
       "primaryUrl": "https://arxiv.org/abs/2608.24036",
@@ -2495,7 +2558,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 90,
+      "ledgerRank": 92,
       "domain": "physics",
       "title": "Reproducible nucleation and control of stable quantum vortex rings in Bose-Einstein condensates",
       "primaryUrl": "https://doi.org/10.1103/qvg7-mr18",
@@ -2521,7 +2584,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 91,
+      "ledgerRank": 93,
       "domain": "physics",
       "title": "Josephson dynamics in two-dimensional ring-shaped condensates",
       "primaryUrl": "https://doi.org/10.1103/3249-x994",
@@ -2546,7 +2609,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 92,
+      "ledgerRank": 94,
       "domain": "physics",
       "title": "Stable three-dimensional lattice solitons in spin-orbit-coupled Bose-Einstein condensates",
       "primaryUrl": "https://arxiv.org/abs/2609.17092",
@@ -2571,7 +2634,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 93,
+      "ledgerRank": 95,
       "domain": "physics",
       "title": "Nonlinear Reshaping of Gaussian Water Wave Packets",
       "primaryUrl": "https://arxiv.org/abs/2609.03259",
@@ -2597,7 +2660,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 94,
+      "ledgerRank": 96,
       "domain": "physics",
       "title": "Static and breathing dynamics of optical bullets in nonlinear GRIN fibers",
       "primaryUrl": "https://arxiv.org/abs/2609.02374",
@@ -2623,7 +2686,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 95,
+      "ledgerRank": 97,
       "domain": "physics",
       "title": "Evolution from Landau Quantization to Discrete Scale Invariance Revealed by Quantum Oscillations in Topological Materials",
       "primaryUrl": "https://arxiv.org/abs/2604.02630",
@@ -2657,7 +2720,79 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 96,
+      "ledgerRank": 98,
+      "domain": "physics",
+      "title": "Dark and bright solitons in a multimodal lithium tantalate microresonator",
+      "primaryUrl": "https://arxiv.org/abs/2611.30313",
+      "source": "arXiv",
+      "authors": [
+        "Huizong Zhu",
+        "Yuyao Guo",
+        "Xiangfei Cheng",
+        "Yiqun Wu",
+        "Juanjuan Lu"
+      ],
+      "identifier": "10.48550/arXiv.2611.30313",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.30313",
+      "overlapScore": 8.8,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-23",
+        "precision": "day",
+        "status": "provisional",
+        "source": "Indexed arXiv v1 metadata and matching preprint text",
+        "note": "Supporting mechanism: mode-resolved spectroscopy and pumping experiments in a microring access dark-pulse and bright-soliton comb states using normal- and anomalous-dispersion mode families. Demonstrates selective driven-cavity localization, not WCT curvature coupling or conservative ground-state persistence. Direct primary access pending."
+      }
+    },
+    {
+      "ledgerRank": 99,
+      "domain": "physics",
+      "title": "Coherence toroidal vortices and statistic-veiled correlation topologies",
+      "primaryUrl": "https://doi.org/10.1038/s41467-026-78404-0",
+      "source": "Nature Communications",
+      "authors": [
+        "Keyu Zhou",
+        "Yaning Zhou",
+        "Ao Zhou",
+        "Zhao Zhang",
+        "Jinzhan Zhong",
+        "Houan Teng",
+        "Chunhao Liang",
+        "Qiwen Zhan",
+        "Yangjian Cai",
+        "Xu Guo",
+        "Xin Liu"
+      ],
+      "identifier": "10.1038/s41467-026-78404-0",
+      "identifierUrl": "https://doi.org/10.1038/s41467-026-78404-0",
+      "overlapScore": 8.8,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-04-23",
+        "precision": "day",
+        "status": "verified",
+        "source": "Indexed preprint v1 metadata and journal publication metadata",
+        "note": "Analogous experimental result and limitation: optical synthesis, interferometry and ensemble-averaged correlations reveal toroidal vortex structure in second-order statistical coherence even when deterministic field topology is absent. This is not a nonlinear self-confined eigenstate. First preprint arXiv:2604.21269 on April 23; journal publication November 19, 2026. Counted once at the earliest documented public date."
+      }
+    },
+    {
+      "ledgerRank": 100,
       "domain": "physics",
       "title": "Deep learning for simultaneous phase and amplitude identification in coherent beam combination",
       "primaryUrl": "https://doi.org/10.1038/s41598-025-96385-w",
@@ -2684,7 +2819,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 97,
+      "ledgerRank": 101,
       "domain": "physics",
       "title": "Multipulse Soliton Attractors Facilitated by High-Birefringence Fibers",
       "primaryUrl": "https://arxiv.org/abs/2508.10274",
@@ -2710,7 +2845,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 98,
+      "ledgerRank": 102,
       "domain": "physics",
       "title": "Quantum-Secure Physical Unclonable Function enabled by Silicon Photonics Integrated Circuits",
       "primaryUrl": "https://arxiv.org/abs/2605.14959",
@@ -2742,7 +2877,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 99,
+      "ledgerRank": 103,
       "domain": "physics",
       "title": "Vortex clusters bifurcating from multipoles and second-order ring solitons",
       "primaryUrl": "https://arxiv.org/abs/2607.18858",
@@ -2786,7 +2921,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 100,
+      "ledgerRank": 104,
       "domain": "physics",
       "title": "Irreversible Thermalization vs Reversible Dynamics Mediated by Anomalous Correlators: Wave Turbulence Theory and Experiments in Optical Fibers",
       "primaryUrl": "https://doi.org/10.1103/tgtw-qnyq",
@@ -2818,7 +2953,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 101,
+      "ledgerRank": 105,
       "domain": "physics",
       "title": "Quantum tidal locking in orbiting Bose-Einstein condensates",
       "primaryUrl": "https://doi.org/10.1103/35kh-qp2g",
@@ -2849,7 +2984,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 102,
+      "ledgerRank": 106,
       "domain": "physics",
       "title": "Anomalous transport in quasiperiodic lattices: Emergent exceptional points at band edges and log-periodic oscillations",
       "primaryUrl": "https://doi.org/10.1103/18d3-vdf3",
@@ -2872,7 +3007,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 103,
+      "ledgerRank": 107,
       "domain": "physics",
       "title": "Weakly Driven and Finite Detuning Boundary Time Crystals Enabled by Low-Dissipation Dynamical Channels",
       "primaryUrl": "https://arxiv.org/abs/2609.03491",
@@ -2896,7 +3031,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 104,
+      "ledgerRank": 108,
       "domain": "physics",
       "title": "Temporal Localisation of Waves from Imaginary Line-Gap Topology",
       "primaryUrl": "https://arxiv.org/abs/2609.11577",
@@ -2924,7 +3059,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 105,
+      "ledgerRank": 109,
       "domain": "physics",
       "title": "Aberration stabilized light bullets in normal dispersion injected Kerr resonators",
       "primaryUrl": "https://arxiv.org/abs/2611.03459",
@@ -2957,7 +3092,68 @@
       }
     },
     {
-      "ledgerRank": 106,
+      "ledgerRank": 110,
+      "domain": "physics",
+      "title": "Supersolid, giant vortex, and persistent current in a toroidal dipolar 164Dy condensate",
+      "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.119003",
+      "source": "Chaos, Solitons & Fractals",
+      "authors": [
+        "S.K. Adhikari"
+      ],
+      "identifier": "10.1016/j.chaos.2026.119003",
+      "identifierUrl": "https://doi.org/10.1016/j.chaos.2026.119003",
+      "overlapScore": 8.7,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11",
+        "precision": "month",
+        "status": "verified-month",
+        "source": "Indexed publisher issue (November 2026) and bibliographic abstract; earliest online day not verified",
+        "note": "Supporting mechanism: improved mean-field model with repulsive Lee-Huang-Yang term, imaginary-time preparation and real-time propagation predicts ring droplets and quantized giant vortices surviving after rotation is removed. The external toroidal trap remains, and the result is numerical rather than a new experimental verification of WCT."
+      }
+    },
+    {
+      "ledgerRank": 111,
+      "domain": "physics",
+      "title": "Vortex solitons in Bose–Einstein condensates on a rotating spherical surface",
+      "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118933",
+      "source": "Chaos, Solitons & Fractals",
+      "authors": [
+        "You-Jie Zhao",
+        "Qiu-Yi Ning",
+        "Josep Batle",
+        "Huan-Bo Luo"
+      ],
+      "identifier": "10.1016/j.chaos.2026.118933",
+      "identifierUrl": "https://doi.org/10.1016/j.chaos.2026.118933",
+      "overlapScore": 8.7,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11",
+        "precision": "month",
+        "status": "verified-month",
+        "source": "Indexed publisher issue (November 2026); earliest online day not verified",
+        "note": "Supporting and limiting structural correspondence: spherical-harmonic exact solutions, variational ground-state analysis and simulations find winding transitions and rotation-induced localization; attraction can collapse below the planar Townes threshold. Imposed spherical geometry changes localization and collapse, rather than establishing WCT self-induced curvature or universal stability."
+      }
+    },
+    {
+      "ledgerRank": 112,
       "domain": "physics",
       "title": "Dissipative quadratic soliton mode-locked optical parametric oscillator",
       "primaryUrl": "https://arxiv.org/abs/2604.03474",
@@ -2981,7 +3177,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 107,
+      "ledgerRank": 113,
       "domain": "physics",
       "title": "Dynamics of driven dissipative temporal solitons in an intracavity phase trap",
       "primaryUrl": "https://doi.org/10.1038/s41377-025-02147-8",
@@ -3007,7 +3203,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 108,
+      "ledgerRank": 114,
       "domain": "physics",
       "title": "Influence of plasma shaping on the parity of core-localized toroidal Alfvén eigenmode in an advanced tokamak configuration",
       "primaryUrl": "https://arxiv.org/abs/2512.17337",
@@ -3031,7 +3227,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 109,
+      "ledgerRank": 115,
       "domain": "physics",
       "title": "Zonal-flow generation and saturation of electromagnetic ion-scale turbulence in tokamaks",
       "primaryUrl": "https://arxiv.org/abs/2607.11789",
@@ -3060,7 +3256,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 110,
+      "ledgerRank": 116,
       "domain": "physics",
       "title": "Topological charge switching in trapped polariton condensates",
       "primaryUrl": "https://arxiv.org/abs/2609.00979",
@@ -3085,7 +3281,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 111,
+      "ledgerRank": 117,
       "domain": "physics",
       "title": "Quasinormal modes in dispersive photonic time crystals",
       "primaryUrl": "https://doi.org/10.1103/m5ww-n7ws",
@@ -3109,7 +3305,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 112,
+      "ledgerRank": 118,
       "domain": "physics",
       "title": "A Non-Volatile Heterogeneous Quantum Dot III-V/Si DFB Laser with Optical Memristive Behavior",
       "primaryUrl": "https://arxiv.org/abs/2605.22577",
@@ -3138,7 +3334,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 113,
+      "ledgerRank": 119,
       "domain": "physics",
       "title": "Nonlinear magnetoelastic wave dynamics and field tunable soliton excitations in hexagonal multiferroic media",
       "primaryUrl": "https://arxiv.org/abs/2603.05948",
@@ -3162,7 +3358,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 114,
+      "ledgerRank": 120,
       "domain": "physics",
       "title": "Uniform-in-Time Approximation of Calogero-Moser Particles by Continuum Multisolitons",
       "primaryUrl": "https://arxiv.org/abs/2609.21314",
@@ -3184,7 +3380,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 115,
+      "ledgerRank": 121,
       "domain": "physics",
       "title": "A minimization theorem for the Koide ratio and its Standard Model calibration",
       "primaryUrl": "https://arxiv.org/abs/2605.09651",
@@ -3206,7 +3402,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 116,
+      "ledgerRank": 122,
       "domain": "physics",
       "title": "Nonlinearity-Induced Suppression of Dissipation in Bath-Coupled Floquet Topological Insulators",
       "primaryUrl": "https://arxiv.org/abs/2611.04752",
@@ -3233,7 +3429,7 @@
       }
     },
     {
-      "ledgerRank": 117,
+      "ledgerRank": 123,
       "domain": "physics",
       "title": "Matter-Wave Fabry–Pérot Cavity in the Ultrastrong Driving Regime",
       "primaryUrl": "https://doi.org/10.1103/44mq-jfp1",
@@ -3260,7 +3456,7 @@
       }
     },
     {
-      "ledgerRank": 118,
+      "ledgerRank": 124,
       "domain": "physics",
       "title": "Stable dissipative topological solitons in media with even-order dispersion",
       "primaryUrl": "https://arxiv.org/abs/2611.07467",
@@ -3287,7 +3483,7 @@
       }
     },
     {
-      "ledgerRank": 119,
+      "ledgerRank": 125,
       "domain": "physics",
       "title": "Spectral Dependence of Berry Phase and Topological Bound States in the Continuum in Möbius Resonators",
       "primaryUrl": "https://arxiv.org/abs/2611.17964",
@@ -3314,7 +3510,7 @@
       }
     },
     {
-      "ledgerRank": 120,
+      "ledgerRank": 126,
       "domain": "physics",
       "title": "A computer-assisted proof of one-cell snaking and lattice trapping for a nonlinear square lattice",
       "primaryUrl": "https://arxiv.org/abs/2611.33208",
@@ -3341,7 +3537,7 @@
       }
     },
     {
-      "ledgerRank": 121,
+      "ledgerRank": 127,
       "domain": "physics",
       "title": "Growth and coexistence of localized hexagonal patches in the planar Swift-Hohenberg equation",
       "primaryUrl": "https://arxiv.org/abs/2612.04282",
@@ -3372,7 +3568,7 @@
       }
     },
     {
-      "ledgerRank": 122,
+      "ledgerRank": 128,
       "domain": "physics",
       "title": "Symmetry-Protected Dissipative Kerr Solitons in Doubly Resonant Cavities via Third-Harmonic Coupling",
       "primaryUrl": "https://arxiv.org/abs/2612.12454",
@@ -3404,7 +3600,7 @@
       }
     },
     {
-      "ledgerRank": 123,
+      "ledgerRank": 129,
       "domain": "physics",
       "title": "Ferroelectric-based Pockels photonic memory",
       "primaryUrl": "https://doi.org/10.1038/s41467-025-63850-z",
@@ -3434,7 +3630,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 124,
+      "ledgerRank": 130,
       "domain": "physics",
       "title": "Formation and dynamics of self-bound droplets in dipolar molecular condensate",
       "primaryUrl": "https://arxiv.org/abs/2606.22503",
@@ -3463,7 +3659,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 125,
+      "ledgerRank": 131,
       "domain": "physics",
       "title": "Generation of strongly localized skin solitons in non-Hermitian waveguide arrays with the Kerr effect",
       "primaryUrl": "https://arxiv.org/abs/2607.00618",
@@ -3487,7 +3683,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 126,
+      "ledgerRank": 132,
       "domain": "physics",
       "title": "High-speed non-volatile barium titanate field-programmable photonic gate array",
       "primaryUrl": "https://doi.org/10.1038/s41566-026-01934-y",
@@ -3521,7 +3717,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 127,
+      "ledgerRank": 133,
       "domain": "physics",
       "title": "Multiple soliton regimes enabled by parametric down-conversion in χ(2)+χ(3) microresonators",
       "primaryUrl": "https://arxiv.org/abs/2607.17706",
@@ -3546,7 +3742,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 128,
+      "ledgerRank": 134,
       "domain": "physics",
       "title": "Next-generation soliton frequency combs in photonic-crystal and nanocomposite microresonators",
       "primaryUrl": "https://arxiv.org/abs/2508.13393",
@@ -3571,7 +3767,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 129,
+      "ledgerRank": 135,
       "domain": "physics",
       "title": "Precise spectral asymptotics, exponential localization, and spectral gap estimates for the three-boson lattice Schrödinger operator",
       "primaryUrl": "https://arxiv.org/abs/2609.02488",
@@ -3596,7 +3792,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 130,
+      "ledgerRank": 136,
       "domain": "physics",
       "title": "Self-organized photonic time quasicrystal",
       "primaryUrl": "https://arxiv.org/abs/2605.05649",
@@ -3623,7 +3819,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 131,
+      "ledgerRank": 137,
       "domain": "physics",
       "title": "Dynamics of the breathing mode with rotational symmetry in two-dimensional Bose–Einstein condensates",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118344",
@@ -3651,7 +3847,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 132,
+      "ledgerRank": 138,
       "domain": "physics",
       "title": "Mode-locking instability and multiple soliton formation in GaN polariton waveguide cavities",
       "primaryUrl": "https://arxiv.org/abs/2607.11278",
@@ -3685,7 +3881,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 133,
+      "ledgerRank": 139,
       "domain": "physics",
       "title": "Nonlinear states of the conservative complex Swift-Hohenberg equation",
       "primaryUrl": "https://arxiv.org/abs/2504.19947",
@@ -3708,7 +3904,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 134,
+      "ledgerRank": 140,
       "domain": "physics",
       "title": "Rotation Sensing via Josephson-frequency Splitting in a Toroidal Superfluid",
       "primaryUrl": "https://arxiv.org/abs/2607.08345",
@@ -3751,7 +3947,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 135,
+      "ledgerRank": 141,
       "domain": "physics",
       "title": "Nonlinear Modal Reduction for Subwavelength Dielectric Scattering",
       "primaryUrl": "https://arxiv.org/abs/2608.24290",
@@ -3775,7 +3971,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 136,
+      "ledgerRank": 142,
       "domain": "physics",
       "title": "Physics-guided machine-learning prediction of spontaneous energy localization in a sine-Gordon pendulum ring",
       "primaryUrl": "https://arxiv.org/abs/2612.08620",
@@ -3804,7 +4000,7 @@
       }
     },
     {
-      "ledgerRank": 137,
+      "ledgerRank": 143,
       "domain": "physics",
       "title": "Dynamics of soliton microcombs in hybrid-nonlinear microresonators governed by higher-order dispersion and Raman effect",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118468",
@@ -3831,7 +4027,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 138,
+      "ledgerRank": 144,
       "domain": "physics",
       "title": "Toward a Thermodynamic Framework for Dissipative Solitons: From Photonics to Turbulence and Bose–Einstein Condensate Analogies",
       "primaryUrl": "https://arxiv.org/abs/2608.10510",
@@ -3854,7 +4050,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 139,
+      "ledgerRank": 145,
       "domain": "physics",
       "title": "Bose-Einstein condensate in a shell: nonlinear modes and symmetry breaking",
       "primaryUrl": "https://arxiv.org/abs/2610.32249",
@@ -3878,7 +4074,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 140,
+      "ledgerRank": 146,
       "domain": "physics",
       "title": "Breathing k-Gap Events and Instability on Instability in Nonlinear Photonic Time Crystals",
       "primaryUrl": "https://arxiv.org/abs/2607.06077",
@@ -3909,7 +4105,7 @@
       }
     },
     {
-      "ledgerRank": 141,
+      "ledgerRank": 147,
       "domain": "physics",
       "title": "Memory in Integrated Photonic Neural Networks: From Physical Mechanisms to Neuromorphic Architectures",
       "primaryUrl": "https://arxiv.org/abs/2604.22620",
@@ -3937,7 +4133,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 142,
+      "ledgerRank": 148,
       "domain": "physics",
       "title": "On nonlinear saturation of toroidal Alfvén eigenmode due to thermal plasma nonlinearities",
       "primaryUrl": "https://arxiv.org/abs/2604.15024",
@@ -3968,7 +4164,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 143,
+      "ledgerRank": 149,
       "domain": "physics",
       "title": "Photon-conserving Raman soliton attractors in focusing and defocusing Kerr media",
       "primaryUrl": "https://arxiv.org/abs/2607.05244",
@@ -3998,7 +4194,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 144,
+      "ledgerRank": 150,
       "domain": "physics",
       "title": "Phase matching and mode coupling in photonic-crystal ring resonators",
       "primaryUrl": "https://arxiv.org/abs/2611.06456",
@@ -4025,7 +4221,7 @@
       }
     },
     {
-      "ledgerRank": 145,
+      "ledgerRank": 151,
       "domain": "physics",
       "title": "A Free Energy Approach to Modelling Disordered Hyperuniform Patterns",
       "primaryUrl": "https://arxiv.org/abs/2611.21351",
@@ -4052,7 +4248,7 @@
       }
     },
     {
-      "ledgerRank": 146,
+      "ledgerRank": 152,
       "domain": "physics",
       "title": "Quantum droplets and condensates in an optical lattice coupled to a dissipative cavity",
       "primaryUrl": "https://arxiv.org/abs/2606.24580",
@@ -4079,7 +4275,7 @@
       }
     },
     {
-      "ledgerRank": 147,
+      "ledgerRank": 153,
       "domain": "physics",
       "title": "Slow-moving pattern interfaces in a two-dimensional Swift–Hohenberg-type equation",
       "primaryUrl": "https://arxiv.org/abs/2604.09530",
@@ -4106,7 +4302,7 @@
       }
     },
     {
-      "ledgerRank": 148,
+      "ledgerRank": 154,
       "domain": "physics",
       "title": "Solitons and vortex solitons in Bose-Einstein condensates in cavity-induced moire lattices",
       "primaryUrl": "https://arxiv.org/abs/2612.05411",
@@ -4137,7 +4333,7 @@
       }
     },
     {
-      "ledgerRank": 149,
+      "ledgerRank": 155,
       "domain": "physics",
       "title": "Stability theory of flat-band solitons",
       "primaryUrl": "https://doi.org/10.1103/pfw7-xc4t",
@@ -4164,7 +4360,7 @@
       }
     },
     {
-      "ledgerRank": 150,
+      "ledgerRank": 156,
       "domain": "physics",
       "title": "Global bifurcation of localized 2D patterns",
       "primaryUrl": "https://arxiv.org/abs/2510.02867",
@@ -4191,7 +4387,7 @@
       }
     },
     {
-      "ledgerRank": 151,
+      "ledgerRank": 157,
       "domain": "physics",
       "title": "Higher-codimension points in nonreciprocal pattern-forming systems",
       "primaryUrl": "https://arxiv.org/abs/2602.04325",
@@ -4218,7 +4414,7 @@
       }
     },
     {
-      "ledgerRank": 152,
+      "ledgerRank": 158,
       "domain": "physics",
       "title": "Transverse stability of cubic–quintic NLS solitary waves",
       "primaryUrl": "https://doi.org/10.1111/sapm.70222",
@@ -4245,7 +4441,7 @@
       }
     },
     {
-      "ledgerRank": 153,
+      "ledgerRank": 159,
       "domain": "physics",
       "title": "Monotonicity conjectures and sharp stability for cubic–quintic NLS",
       "primaryUrl": "https://arxiv.org/abs/2511.00471",
@@ -4272,7 +4468,7 @@
       }
     },
     {
-      "ledgerRank": 154,
+      "ledgerRank": 160,
       "domain": "physics",
       "title": "Metastable soliton necklaces",
       "primaryUrl": "https://arxiv.org/abs/2608.11885",
@@ -4299,7 +4495,7 @@
       }
     },
     {
-      "ledgerRank": 155,
+      "ledgerRank": 161,
       "domain": "physics",
       "title": "Inverse reconstruction of dissipative Kerr soliton interactions",
       "primaryUrl": "https://arxiv.org/abs/2609.12269",
@@ -4326,7 +4522,7 @@
       }
     },
     {
-      "ledgerRank": 156,
+      "ledgerRank": 162,
       "domain": "physics",
       "title": "Three-dimensional vortex structures in nonlinear media",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118831",
@@ -4353,7 +4549,7 @@
       }
     },
     {
-      "ledgerRank": 157,
+      "ledgerRank": 163,
       "domain": "physics",
       "title": "Curvature as a control field in helicoidal two-body systems",
       "primaryUrl": "https://arxiv.org/abs/2608.02659",
@@ -4380,7 +4576,7 @@
       }
     },
     {
-      "ledgerRank": 158,
+      "ledgerRank": 164,
       "domain": "physics",
       "title": "Quantum dynamics of curves on curved surfaces",
       "primaryUrl": "https://doi.org/10.1016/j.aop.2025.170144",
@@ -4407,7 +4603,7 @@
       }
     },
     {
-      "ledgerRank": 159,
+      "ledgerRank": 165,
       "domain": "physics",
       "title": "Discrete scale invariance of Ising mesons",
       "primaryUrl": "https://arxiv.org/abs/2609.35940",
@@ -4434,7 +4630,7 @@
       }
     },
     {
-      "ledgerRank": 160,
+      "ledgerRank": 166,
       "domain": "physics",
       "title": "Wave collapse proliferation and anomalous dissipation",
       "primaryUrl": "https://doi.org/10.1103/ms7s-4mw3",
@@ -4461,7 +4657,7 @@
       }
     },
     {
-      "ledgerRank": 161,
+      "ledgerRank": 167,
       "domain": "physics",
       "title": "Multistability in parametrically driven cavity solitons",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.119334",
@@ -4488,7 +4684,7 @@
       }
     },
     {
-      "ledgerRank": 162,
+      "ledgerRank": 168,
       "domain": "physics",
       "title": "Spatiotemporally synchronized pure high-even-order dispersion solitons",
       "primaryUrl": "https://doi.org/10.1038/s41467-026-78194-5",
@@ -4515,7 +4711,7 @@
       }
     },
     {
-      "ledgerRank": 163,
+      "ledgerRank": 169,
       "domain": "physics",
       "title": "Collapse Threshold Analysis in Stabilizer-Free Bright Solitons with Attractive Cubic--Quintic Interactions",
       "primaryUrl": "https://arxiv.org/abs/2612.11821",
@@ -4547,7 +4743,7 @@
       }
     },
     {
-      "ledgerRank": 164,
+      "ledgerRank": 170,
       "domain": "physics",
       "title": "Dissipative solitons in mode-locked parity–time-symmetric lasers",
       "primaryUrl": "https://doi.org/10.1038/s41566-025-01840-9",
@@ -4571,7 +4767,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 165,
+      "ledgerRank": 171,
       "domain": "physics",
       "title": "Global Well-posedness and Asymptotic Analysis of a Damped Nonlinear Wave Equation with a Codimension-One Constraint",
       "primaryUrl": "https://arxiv.org/abs/2609.02842",
@@ -4594,7 +4790,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 166,
+      "ledgerRank": 172,
       "domain": "physics",
       "title": "Effect of high order dispersion on soliton interaction in coupled Kerr cavities",
       "primaryUrl": "https://arxiv.org/abs/2611.05305",
@@ -4621,7 +4817,7 @@
       }
     },
     {
-      "ledgerRank": 167,
+      "ledgerRank": 173,
       "domain": "physics",
       "title": "Chaos-induced scalar-to-vector soliton transitions in birefringent chiral media driven by Rodrigues–Legendre fields",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118510",
@@ -4644,7 +4840,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 168,
+      "ledgerRank": 174,
       "domain": "physics",
       "title": "Efimovian Phonon Production for an Analog Coasting Universe in Bose-Einstein Condensates",
       "primaryUrl": "https://arxiv.org/abs/2603.16095",
@@ -4670,7 +4866,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 169,
+      "ledgerRank": 175,
       "domain": "physics",
       "title": "NEO-PGA: Nonvolatile electro-optically programmable gate array",
       "primaryUrl": "https://arxiv.org/abs/2506.18592",
@@ -4698,7 +4894,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 170,
+      "ledgerRank": 176,
       "domain": "physics",
       "title": "Shapiro steps of superfluid Fermi gases in a ring trap across the BCS--BEC crossover",
       "primaryUrl": "https://arxiv.org/abs/2605.17940",
@@ -4722,7 +4918,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 171,
+      "ledgerRank": 177,
       "domain": "physics",
       "title": "Antiresonances of Wannier-Stark ladders in Su-Schrieffer-Heeger lattices",
       "primaryUrl": "https://arxiv.org/abs/2609.01363",
@@ -4745,7 +4941,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 172,
+      "ledgerRank": 178,
       "domain": "physics",
       "title": "Optical vortex bullets with large angular momenta",
       "primaryUrl": "https://arxiv.org/abs/2610.26289",
@@ -4767,7 +4963,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 173,
+      "ledgerRank": 179,
       "domain": "physics",
       "title": "Breathing and quadrupole modes in squeezed Bose-Bose liquid drops",
       "primaryUrl": "https://arxiv.org/abs/2610.31581",
@@ -4789,7 +4985,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 174,
+      "ledgerRank": 180,
       "domain": "physics",
       "title": "Enhanced soliton stability in bidirectionally coupled laser-microresonator systems",
       "primaryUrl": "https://doi.org/10.1103/xw6j-58wy",
@@ -4816,7 +5012,7 @@
       }
     },
     {
-      "ledgerRank": 175,
+      "ledgerRank": 181,
       "domain": "physics",
       "title": "Conformal soliton resolution for the 3D energy-critical wave equation: elliptic and geometric equivalences",
       "primaryUrl": "https://arxiv.org/abs/2612.11685",
@@ -4847,7 +5043,40 @@
       }
     },
     {
-      "ledgerRank": 176,
+      "ledgerRank": 182,
+      "domain": "physics",
+      "title": "Energy-Centroid Trembling near Exceptional Points in Photonic Time Crystals",
+      "primaryUrl": "https://arxiv.org/abs/2611.00743",
+      "source": "arXiv",
+      "authors": [
+        "Kyungmin Lee",
+        "Younsung Kim",
+        "Minwook Kyung",
+        "Seungmin Yeon",
+        "Bumki Min"
+      ],
+      "identifier": "10.48550/arXiv.2611.00743",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.00743",
+      "overlapScore": 7.8,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-31",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Limiting structural correspondence: dispersive Lorentz/Floquet analysis shows enhanced intracycle energy-centroid oscillation near momentum-gap exceptional points, dependent on losses, bandwidth and preparation; centroid motion is not determined by band slope alone. Highlights limitations of inferring temporal localization or persistence from spectral geometry, not a direct test of WCT."
+      }
+    },
+    {
+      "ledgerRank": 183,
       "domain": "physics",
       "title": "Chaos-induced soliton dynamics and energy localization under Doppler-broadened in Electromagnetically Induced Transparency media",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118534",
@@ -4872,7 +5101,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 177,
+      "ledgerRank": 184,
       "domain": "physics",
       "title": "Emergent discrete space-time crystal of Majorana-like quasiparticles in chiral liquid crystals",
       "primaryUrl": "https://doi.org/10.1038/s41467-026-70880-8",
@@ -4896,7 +5125,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 178,
+      "ledgerRank": 185,
       "domain": "physics",
       "title": "Injection locking of Rydberg dissipative time crystals",
       "primaryUrl": "https://doi.org/10.1038/s42005-026-02585-9",
@@ -4918,7 +5147,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 179,
+      "ledgerRank": 186,
       "domain": "physics",
       "title": "Observation of wave amplification and temporal topological state in a genuine photonic time crystal",
       "primaryUrl": "https://arxiv.org/abs/2507.02223",
@@ -4948,7 +5177,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 180,
+      "ledgerRank": 187,
       "domain": "physics",
       "title": "Multi-mode Photonic Time Crystals Based on Time-Modulated Metasurface Waveguides",
       "primaryUrl": "https://arxiv.org/abs/2605.14268",
@@ -4973,7 +5202,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 181,
+      "ledgerRank": 188,
       "domain": "physics",
       "title": "Non-Foster Photonic Time Crystals",
       "primaryUrl": "https://arxiv.org/abs/2509.00795",
@@ -4999,7 +5228,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 182,
+      "ledgerRank": 189,
       "domain": "physics",
       "title": "Non-Hermitian Interaction between Light and Photonic Time Crystal Beyond the Floquet Quasinormal Mode Approximation",
       "primaryUrl": "https://arxiv.org/abs/2607.14912",
@@ -5027,7 +5256,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 183,
+      "ledgerRank": 190,
       "domain": "physics",
       "title": "Gagliardo--Nirenberg extremals on manifolds with small holes",
       "primaryUrl": "https://arxiv.org/abs/2610.32173",
@@ -5050,7 +5279,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 184,
+      "ledgerRank": 191,
       "domain": "physics",
       "title": "Topological edge solitons in a dimerized lattice with fractional-order diffraction",
       "primaryUrl": "https://doi.org/10.1364/OL.617906",
@@ -5077,7 +5306,7 @@
       }
     },
     {
-      "ledgerRank": 185,
+      "ledgerRank": 192,
       "domain": "physics",
       "title": "Coherent control of a polariton continuous time crystal",
       "primaryUrl": "https://doi.org/10.1103/44jl-1b99",
@@ -5111,7 +5340,7 @@
       }
     },
     {
-      "ledgerRank": 186,
+      "ledgerRank": 193,
       "domain": "physics",
       "title": "Optical solitons of conformable fractional higher-order nonlinear Schrödinger equations with derivative non-Kerr and dual-power nonlinearities",
       "primaryUrl": "https://doi.org/10.1016/j.optcom.2026.133649",
@@ -5138,7 +5367,7 @@
       }
     },
     {
-      "ledgerRank": 187,
+      "ledgerRank": 194,
       "domain": "physics",
       "title": "Stability of solitary waves in the generalized massive Thirring model",
       "primaryUrl": "https://arxiv.org/abs/2612.03044",
@@ -5169,7 +5398,7 @@
       }
     },
     {
-      "ledgerRank": 188,
+      "ledgerRank": 195,
       "domain": "physics",
       "title": "Analogs of spontaneous emission and lasing in photonic time crystals",
       "primaryUrl": "https://arxiv.org/abs/2507.19916",
@@ -5200,7 +5429,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 189,
+      "ledgerRank": 196,
       "domain": "physics",
       "title": "Demonstration of Broadband Non-Resonant Time-Crystal Amplification in Microwaves",
       "primaryUrl": "https://arxiv.org/abs/2605.21014",
@@ -5226,7 +5455,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 190,
+      "ledgerRank": 197,
       "domain": "physics",
       "title": "Quantum analysis of multi-frequency laser with photonic time crystal",
       "primaryUrl": "https://arxiv.org/abs/2605.20042",
@@ -5249,7 +5478,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 191,
+      "ledgerRank": 198,
       "domain": "physics",
       "title": "Resonant states of structured photonic time crystals",
       "primaryUrl": "https://arxiv.org/abs/2506.01472",
@@ -5276,7 +5505,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 192,
+      "ledgerRank": 199,
       "domain": "physics",
       "title": "Spontaneous symmetry breaking of dissipative solitons under localized parametric drives",
       "primaryUrl": "https://doi.org/10.1016/j.chaos.2026.118390",
@@ -5302,7 +5531,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 193,
+      "ledgerRank": 200,
       "domain": "physics",
       "title": "Surface Corrections and Vortex Energetics in the Thomas-Fermi Limit of a Self-Bound Unitary Fermi Superfluid",
       "primaryUrl": "https://arxiv.org/abs/2610.24565",
@@ -5324,7 +5553,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 194,
+      "ledgerRank": 201,
       "domain": "physics",
       "title": "Geometry-controlled zeros of resonant Kelvin-wave conversion in four spatial dimensions",
       "primaryUrl": "https://arxiv.org/abs/2610.29218",
@@ -5346,7 +5575,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 195,
+      "ledgerRank": 202,
       "domain": "physics",
       "title": "Collision and coalescence dynamics of bosonic quantum Hall droplets",
       "primaryUrl": "https://arxiv.org/abs/2606.27768",
@@ -5375,7 +5604,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 196,
+      "ledgerRank": 203,
       "domain": "physics",
       "title": "Fractality-induced photonic topological insulators",
       "primaryUrl": "https://arxiv.org/abs/2606.23505",
@@ -5401,7 +5630,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 197,
+      "ledgerRank": 204,
       "domain": "physics",
       "title": "Observation of Higher-Order Hybrid Bright-Dark Soliton Complexes in an NPR Mode-Locked Fiber Laser",
       "primaryUrl": "https://arxiv.org/abs/2606.22523",
@@ -5425,7 +5654,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 198,
+      "ledgerRank": 205,
       "domain": "physics",
       "title": "Solitons and periodic wave solutions for complex Ginzburg-Landau equation modelling fiber lasers and nonequilibrium phenomena",
       "primaryUrl": "https://arxiv.org/abs/2608.14918",
@@ -5448,7 +5677,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 199,
+      "ledgerRank": 206,
       "domain": "physics",
       "title": "New time-periodic solutions to the cubic conformal wave equation on S³: I Spherical symmetry",
       "primaryUrl": "https://arxiv.org/abs/2610.32600",
@@ -5471,7 +5700,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 200,
+      "ledgerRank": 207,
       "domain": "physics",
       "title": "Emergence of Time Semicrystals in Holographic Driven-Dissipative Systems",
       "primaryUrl": "https://arxiv.org/abs/2604.14131",
@@ -5496,7 +5725,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 201,
+      "ledgerRank": 208,
       "domain": "physics",
       "title": "On prethermal time crystals from semi-holography",
       "primaryUrl": "https://arxiv.org/abs/2512.21690",
@@ -5521,7 +5750,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 202,
+      "ledgerRank": 209,
       "domain": "physics",
       "title": "Time crystals in cavity-BEC systems",
       "primaryUrl": "https://arxiv.org/abs/2605.23881",
@@ -5544,7 +5773,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 203,
+      "ledgerRank": 210,
       "domain": "physics",
       "title": "Topological Winding Readout of an Emergent Page-Wootters Clock",
       "primaryUrl": "https://arxiv.org/abs/2608.27650",
@@ -5568,7 +5797,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 204,
+      "ledgerRank": 211,
       "domain": "physics",
       "title": "Dispersion of three-dimensional oscillons: a standing-wave perspective",
       "primaryUrl": "https://arxiv.org/abs/2610.26281",
@@ -5590,7 +5819,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 205,
+      "ledgerRank": 212,
       "domain": "physics",
       "title": "An Arnold-Type Stability Analysis of Vortex Filaments",
       "primaryUrl": "https://arxiv.org/abs/2610.29353",
@@ -5613,7 +5842,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 206,
+      "ledgerRank": 213,
       "domain": "physics",
       "title": "Binary Dipolar Condensates of Dysprosium Isotopes with Tunable Spatial Order",
       "primaryUrl": "https://arxiv.org/abs/2606.26606",
@@ -5641,7 +5870,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 207,
+      "ledgerRank": 214,
       "domain": "physics",
       "title": "Dynamic quantum-light radiation shaping with time-modulated BTO-driven nanoantennas array",
       "primaryUrl": "https://doi.org/10.1038/s44310-026-00141-5",
@@ -5665,7 +5894,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 208,
+      "ledgerRank": 215,
       "domain": "physics",
       "title": "Low-Threshold Degenerate Optical Parametric Oscillations in Bichromatically-Pumped Normal-Dispersion Photonic-Crystal Microresonator",
       "primaryUrl": "https://arxiv.org/abs/2606.26860",
@@ -5692,7 +5921,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 209,
+      "ledgerRank": 216,
       "domain": "physics",
       "title": "Two-Dimensional Quantum Droplets in a Mixture of Bose-Einstein Condensates",
       "primaryUrl": "https://arxiv.org/abs/2610.26449",
@@ -5714,7 +5943,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 210,
+      "ledgerRank": 217,
       "domain": "physics",
       "title": "Orbital Stability of Standing Waves for Defocusing Fractional Nonlinear Schrödinger Equations with a Delta Potential",
       "primaryUrl": "https://arxiv.org/abs/2610.27771",
@@ -5737,7 +5966,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 211,
+      "ledgerRank": 218,
       "domain": "physics",
       "title": "Exact soliton solutions, chaotic dynamics, and high-precision simulations for the modified complex Ginzburg–Landau equation",
       "primaryUrl": "https://doi.org/10.1063/5.0336210",
@@ -5762,7 +5991,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 212,
+      "ledgerRank": 219,
       "domain": "physics",
       "title": "Vacuum Fluctuation-Induced State Switching in Degenerate Optical Parametric Oscillators",
       "primaryUrl": "https://arxiv.org/abs/2606.28178",
@@ -5791,7 +6020,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 213,
+      "ledgerRank": 220,
       "domain": "physics",
       "title": "Global well-posedness and orbital stability of the Gross--Pitaevskii branch in a coupled defocusing Schrödinger system",
       "primaryUrl": "https://arxiv.org/abs/2610.24261",
@@ -5813,7 +6042,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 214,
+      "ledgerRank": 221,
       "domain": "physics",
       "title": "Quantum Phases and Structural Transitions of Bosons in Bubble-Shaped Confinements",
       "primaryUrl": "https://arxiv.org/abs/2610.30381",
@@ -5835,7 +6064,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 215,
+      "ledgerRank": 222,
       "domain": "physics",
       "title": "Nonlinear localized states on a pyrochlore lattice",
       "primaryUrl": "https://arxiv.org/abs/2606.15855",
@@ -5862,7 +6091,7 @@
       }
     },
     {
-      "ledgerRank": 216,
+      "ledgerRank": 223,
       "domain": "physics",
       "title": "Multipeaked vector-soliton families in defocusing Kerr resonators",
       "primaryUrl": "https://arxiv.org/abs/2512.03603",
@@ -5889,7 +6118,7 @@
       }
     },
     {
-      "ledgerRank": 217,
+      "ledgerRank": 224,
       "domain": "physics",
       "title": "Dissipative Kerr solitons in an active microcavity",
       "primaryUrl": "https://doi.org/10.1002/lpor.202502552",
@@ -5916,7 +6145,7 @@
       }
     },
     {
-      "ledgerRank": 218,
+      "ledgerRank": 225,
       "domain": "physics",
       "title": "Strain-controlled localization and stabilization of solitons",
       "primaryUrl": "https://doi.org/10.1364/OL.622454",
@@ -5943,7 +6172,7 @@
       }
     },
     {
-      "ledgerRank": 219,
+      "ledgerRank": 226,
       "domain": "physics",
       "title": "Self-bound states in one-dimensional atomic-molecular condensates",
       "primaryUrl": "https://doi.org/10.1103/3fd5-nkxc",
@@ -5970,7 +6199,7 @@
       }
     },
     {
-      "ledgerRank": 220,
+      "ledgerRank": 227,
       "domain": "physics",
       "title": "Composite gap solitons in spin-orbit-coupled condensates",
       "primaryUrl": "https://doi.org/10.1103/ttnx-3lyr",
@@ -5997,7 +6226,7 @@
       }
     },
     {
-      "ledgerRank": 221,
+      "ledgerRank": 228,
       "domain": "physics",
       "title": "Ground states and periodic-to-localized convergence",
       "primaryUrl": "https://arxiv.org/abs/2608.14174",
@@ -6024,7 +6253,7 @@
       }
     },
     {
-      "ledgerRank": 222,
+      "ledgerRank": 229,
       "domain": "physics",
       "title": "Stable high-order solitons in spiral potentials",
       "primaryUrl": "https://arxiv.org/abs/2604.00446",
@@ -6051,7 +6280,7 @@
       }
     },
     {
-      "ledgerRank": 223,
+      "ledgerRank": 230,
       "domain": "physics",
       "title": "Phase-controlled collisions of 2D flat-top solitons",
       "primaryUrl": "https://arxiv.org/abs/2602.07762",
@@ -6078,7 +6307,7 @@
       }
     },
     {
-      "ledgerRank": 224,
+      "ledgerRank": 231,
       "domain": "physics",
       "title": "Stabilization of topological edge solitons",
       "primaryUrl": "https://arxiv.org/abs/2606.15567",
@@ -6105,7 +6334,7 @@
       }
     },
     {
-      "ledgerRank": 225,
+      "ledgerRank": 232,
       "domain": "physics",
       "title": "Dissipative surface solitons in 2D truncated lattices",
       "primaryUrl": "https://arxiv.org/abs/2606.31972",
@@ -6132,7 +6361,7 @@
       }
     },
     {
-      "ledgerRank": 226,
+      "ledgerRank": 233,
       "domain": "physics",
       "title": "Stable high-charge vortex dissipative solitons",
       "primaryUrl": "https://arxiv.org/abs/2511.16444",
@@ -6159,7 +6388,7 @@
       }
     },
     {
-      "ledgerRank": 227,
+      "ledgerRank": 234,
       "domain": "physics",
       "title": "Dissipative Kerr soliton self-balancing",
       "primaryUrl": "https://doi.org/10.1103/921d-nf7h",
@@ -6186,7 +6415,7 @@
       }
     },
     {
-      "ledgerRank": 228,
+      "ledgerRank": 235,
       "domain": "physics",
       "title": "Vortex light bullets guided by disclination defects",
       "primaryUrl": "https://doi.org/10.1002/nap2.70206",
@@ -6213,7 +6442,7 @@
       }
     },
     {
-      "ledgerRank": 229,
+      "ledgerRank": 236,
       "domain": "physics",
       "title": "Observation of linear and nonlinear light trapping on topological dislocations",
       "primaryUrl": "https://arxiv.org/abs/2512.00735",
@@ -6240,7 +6469,7 @@
       }
     },
     {
-      "ledgerRank": 230,
+      "ledgerRank": 237,
       "domain": "physics",
       "title": "Observation of edge solitons in a trimer circuit lattice",
       "primaryUrl": "https://doi.org/10.1038/s42005-025-02272-1",
@@ -6267,7 +6496,7 @@
       }
     },
     {
-      "ledgerRank": 231,
+      "ledgerRank": 238,
       "domain": "physics",
       "title": "Localization reversal in nonlinear non-Hermitian systems",
       "primaryUrl": "https://doi.org/10.1038/s41467-026-74610-y",
@@ -6294,7 +6523,7 @@
       }
     },
     {
-      "ledgerRank": 232,
+      "ledgerRank": 239,
       "domain": "physics",
       "title": "Experimental observation of single- and multisite matter-wave solitons",
       "primaryUrl": "https://doi.org/10.1103/sh72-wnmv",
@@ -6321,7 +6550,7 @@
       }
     },
     {
-      "ledgerRank": 233,
+      "ledgerRank": 240,
       "domain": "physics",
       "title": "Observation of lump solitons",
       "primaryUrl": "https://doi.org/10.1103/ggbs-y21w",
@@ -6348,7 +6577,7 @@
       }
     },
     {
-      "ledgerRank": 234,
+      "ledgerRank": 241,
       "domain": "physics",
       "title": "Tunable dissipative solitons in an atomic parametric oscillator",
       "primaryUrl": "https://doi.org/10.1063/5.0343035",
@@ -6375,7 +6604,7 @@
       }
     },
     {
-      "ledgerRank": 235,
+      "ledgerRank": 242,
       "domain": "physics",
       "title": "An upper bound for the second conformal eigenvalue on 2-tori",
       "primaryUrl": "https://arxiv.org/abs/2612.02700",
@@ -6402,7 +6631,7 @@
       }
     },
     {
-      "ledgerRank": 236,
+      "ledgerRank": 243,
       "domain": "physics",
       "title": "Rotationally symmetric critical metrics for Laplace eigenvalues on tori",
       "primaryUrl": "https://arxiv.org/abs/2601.19196",
@@ -6429,7 +6658,7 @@
       }
     },
     {
-      "ledgerRank": 237,
+      "ledgerRank": 244,
       "domain": "physics",
       "title": "The Kao–Lai–Osting conjecture for Riemannian two-tori",
       "primaryUrl": "https://arxiv.org/abs/2611.31024",
@@ -6456,7 +6685,7 @@
       }
     },
     {
-      "ledgerRank": 238,
+      "ledgerRank": 245,
       "domain": "physics",
       "title": "Spontaneous breaking of scale invariance in a driven-dissipative system",
       "primaryUrl": "https://arxiv.org/abs/2609.34926",
@@ -6483,7 +6712,7 @@
       }
     },
     {
-      "ledgerRank": 239,
+      "ledgerRank": 246,
       "domain": "physics",
       "title": "Observation of full momentum bandgap in photonic time crystals",
       "primaryUrl": "https://arxiv.org/abs/2604.17408",
@@ -6510,7 +6739,7 @@
       }
     },
     {
-      "ledgerRank": 240,
+      "ledgerRank": 247,
       "domain": "physics",
       "title": "Photonic time crystals assisted by quasi-bound states",
       "primaryUrl": "https://arxiv.org/abs/2507.15644",
@@ -6537,7 +6766,7 @@
       }
     },
     {
-      "ledgerRank": 241,
+      "ledgerRank": 248,
       "domain": "physics",
       "title": "Kinetic continuous spectrum in toroidal plasmas",
       "primaryUrl": "https://arxiv.org/abs/2611.40557",
@@ -6564,7 +6793,7 @@
       }
     },
     {
-      "ledgerRank": 242,
+      "ledgerRank": 249,
       "domain": "physics",
       "title": "Zonal magnetic fields regulate nonlinear edge-localized modes",
       "primaryUrl": "https://doi.org/10.1103/txpw-j2xx",
@@ -6591,7 +6820,7 @@
       }
     },
     {
-      "ledgerRank": 243,
+      "ledgerRank": 250,
       "domain": "physics",
       "title": "Evidence of nonlinear coupling sustaining high plasma confinement",
       "primaryUrl": "https://doi.org/10.1103/z7j9-1t1m",
@@ -6618,7 +6847,7 @@
       }
     },
     {
-      "ledgerRank": 244,
+      "ledgerRank": 251,
       "domain": "physics",
       "title": "A texture of leptons for the Koide and Alikhanov relations",
       "primaryUrl": "https://arxiv.org/abs/2610.10696",
@@ -6645,7 +6874,7 @@
       }
     },
     {
-      "ledgerRank": 245,
+      "ledgerRank": 252,
       "domain": "physics",
       "title": "Compact localized modes for robust sound transport",
       "primaryUrl": "https://doi.org/10.1038/s42005-025-02158-2",
@@ -6672,7 +6901,7 @@
       }
     },
     {
-      "ledgerRank": 246,
+      "ledgerRank": 253,
       "domain": "physics",
       "title": "An Infinite-Order Ablowitz-Ladik Soliton",
       "primaryUrl": "https://arxiv.org/abs/2612.08515",
@@ -6702,7 +6931,7 @@
       }
     },
     {
-      "ledgerRank": 247,
+      "ledgerRank": 254,
       "domain": "physics",
       "title": "Localized waves and interaction solution for the fifth-order nonlinear Schrödinger equation from Heisenberg ferromagnetism",
       "primaryUrl": "https://doi.org/10.1088/1402-4896/ae3f61",
@@ -6726,7 +6955,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 248,
+      "ledgerRank": 255,
       "domain": "physics",
       "title": "Nonlinear Fourier spectral signatures of rogue waves observed in Bose-Einstein condensates",
       "primaryUrl": "https://arxiv.org/abs/2607.27734",
@@ -6752,7 +6981,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 249,
+      "ledgerRank": 256,
       "domain": "physics",
       "title": "Nonlinear Meissner States, Vortex Sheets, and Laminar Structures in Extreme Type-II Superconductors",
       "primaryUrl": "https://arxiv.org/abs/2607.29608",
@@ -6774,7 +7003,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 250,
+      "ledgerRank": 257,
       "domain": "physics",
       "title": "Electrically Pumped Quadratic-Soliton Mode-Locked Laser in Lithium Niobate Nanophotonics",
       "primaryUrl": "https://arxiv.org/abs/2610.30079",
@@ -6796,7 +7025,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 251,
+      "ledgerRank": 258,
       "domain": "physics",
       "title": "Quantum-Enhanced Matterwave Interferometry in a Ring Waveguide",
       "primaryUrl": "https://arxiv.org/abs/2610.29562",
@@ -6819,7 +7048,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 252,
+      "ledgerRank": 259,
       "domain": "physics",
       "title": "Condensation and Non-condensation Times for 4-Wave Kinetic Equations",
       "primaryUrl": "https://doi.org/10.1007/s00205-026-02217-0",
@@ -6842,7 +7071,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 253,
+      "ledgerRank": 260,
       "domain": "physics",
       "title": "Extended envelope nonlinear waves in dusty plasma chain",
       "primaryUrl": "https://doi.org/10.1017/S0022377826101354",
@@ -6869,7 +7098,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 254,
+      "ledgerRank": 261,
       "domain": "physics",
       "title": "Nonradial Finite-Time Blow-up for the Mass-Critical Inhomogeneous Biharmonic NLS",
       "primaryUrl": "https://arxiv.org/abs/2610.24244",
@@ -6892,7 +7121,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 255,
+      "ledgerRank": 262,
       "domain": "physics",
       "title": "Computing Excited States of Dipolar Bose-Einstein Condensates by Constrained Gentlest Ascent Dynamics",
       "primaryUrl": "https://arxiv.org/abs/2610.27878",
@@ -6916,7 +7145,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 256,
+      "ledgerRank": 263,
       "domain": "physics",
       "title": "Characterizing Supersolid Phase Transitions in Trapped Quantum Gases with Tilted Dipoles at Finite Temperature",
       "primaryUrl": "https://arxiv.org/abs/2610.28621",
@@ -6938,7 +7167,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 257,
+      "ledgerRank": 264,
       "domain": "physics",
       "title": "Soliton stabilization on top of a hill: a nonlinear-wave inverted pendulum",
       "primaryUrl": "https://doi.org/10.1017/jnw.2026.10053",
@@ -6965,7 +7194,7 @@
       }
     },
     {
-      "ledgerRank": 258,
+      "ledgerRank": 265,
       "domain": "physics",
       "title": "Effective Lagrangian of a bosonic system in a non-trivial topology under magnetic effects",
       "primaryUrl": "https://doi.org/10.1140/epjc/s10052-026-15907-6",
@@ -6990,7 +7219,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 259,
+      "ledgerRank": 266,
       "domain": "physics",
       "title": "Multi-parameter Perturbations of the Laplacian and Resonance Near a Simple Embedded Eigenvalue",
       "primaryUrl": "https://arxiv.org/abs/2606.28263",
@@ -7014,7 +7243,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 260,
+      "ledgerRank": 267,
       "domain": "physics",
       "title": "Polarization instability of unpolarized excited states in trapped two-component Bose-Einstein condensates",
       "primaryUrl": "https://arxiv.org/abs/2611.01488",
@@ -7041,7 +7270,7 @@
       }
     },
     {
-      "ledgerRank": 261,
+      "ledgerRank": 268,
       "domain": "physics",
       "title": "A high-order regularization of the non-linear shallow water equations with weakly singular shock waves and its approximation by finite volume methods",
       "primaryUrl": "https://doi.org/10.1007/s40314-026-03839-6",
@@ -7064,7 +7293,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 262,
+      "ledgerRank": 269,
       "domain": "physics",
       "title": "Perturbation theory for kinks of the defocusing modified Korteweg-de Vries equation",
       "primaryUrl": "https://arxiv.org/abs/2606.28250",
@@ -7089,7 +7318,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 263,
+      "ledgerRank": 270,
       "domain": "physics",
       "title": "Self-Trapping and Liouvillian Spectral Transitions in a Dissipative Bose-Hubbard Dimer",
       "primaryUrl": "https://arxiv.org/abs/2610.25222",
@@ -7112,7 +7341,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 264,
+      "ledgerRank": 271,
       "domain": "physics",
       "title": "Localization region detection with directionality estimation in a two-dimensional hexagonal crystal lattice model",
       "primaryUrl": "https://arxiv.org/abs/2606.24923",
@@ -7135,7 +7364,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 265,
+      "ledgerRank": 272,
       "domain": "physics",
       "title": "Exact Nonsymmetric Vacuum Magnetic Fields with Nested Toroidal Surfaces",
       "primaryUrl": "https://arxiv.org/abs/2610.28466",
@@ -7157,7 +7386,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 266,
+      "ledgerRank": 273,
       "domain": "physics",
       "title": "Exact nonsymmetric vacuum magnetic field with nested toroidal flux surfaces and nonzero rotational transform",
       "primaryUrl": "https://arxiv.org/abs/2610.29921",
@@ -7179,7 +7408,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 267,
+      "ledgerRank": 274,
       "domain": "physics",
       "title": "Revisiting \"Edge States\" in Photonic Time Crystals: The Role of Dispersion",
       "primaryUrl": "https://arxiv.org/abs/2612.01973",
@@ -7211,7 +7440,7 @@
       }
     },
     {
-      "ledgerRank": 268,
+      "ledgerRank": 275,
       "domain": "physics",
       "title": "Nitrogen-induced ELM suppression and confinement improvement in the EAST tokamak with a full metal wall",
       "primaryUrl": "https://arxiv.org/abs/2604.26403",
@@ -7243,7 +7472,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 269,
+      "ledgerRank": 276,
       "domain": "physics",
       "title": "Collision Dynamics of Topologically Pumped Solitons",
       "primaryUrl": "https://arxiv.org/abs/2610.29301",
@@ -7267,7 +7496,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 270,
+      "ledgerRank": 277,
       "domain": "physics",
       "title": "Semilinear Schrödinger equation with harmonic potential and combined power-type nonlinearities",
       "primaryUrl": "https://arxiv.org/abs/2610.32274",
@@ -7291,7 +7520,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 271,
+      "ledgerRank": 278,
       "domain": "physics",
       "title": "Thouless Pumping of One-Dimensional Dark Solitons and Domain Walls",
       "primaryUrl": "https://arxiv.org/abs/2610.30550",
@@ -7313,7 +7542,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 272,
+      "ledgerRank": 279,
       "domain": "physics",
       "title": "A conservative Mixed Finite Element Method for a Regularised Nonlinear Long-Wave Model",
       "primaryUrl": "https://doi.org/10.1007/s10915-026-03242-7",
@@ -7337,7 +7566,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 273,
+      "ledgerRank": 280,
       "domain": "physics",
       "title": "Non-local Stabilization and Synchronization of Larmor Precession in Trapped Polariton Condensate Dimer",
       "primaryUrl": "https://arxiv.org/abs/2610.26499",
@@ -7359,7 +7588,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 274,
+      "ledgerRank": 281,
       "domain": "physics",
       "title": "Photonic band structure by direct second-kind free-space boundary integral equations",
       "primaryUrl": "https://arxiv.org/abs/2610.28494",
@@ -7382,7 +7611,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 275,
+      "ledgerRank": 282,
       "domain": "physics",
       "title": "Predicting Negative Triangularity Edge Confinement with a Neutral-Coupled Full-f Gyrokinetic Model",
       "primaryUrl": "https://arxiv.org/abs/2610.32100",
@@ -7404,7 +7633,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 276,
+      "ledgerRank": 283,
       "domain": "physics",
       "title": "Observation of a Space-Glass Time Crystal",
       "primaryUrl": "https://arxiv.org/abs/2612.07639",
@@ -7436,7 +7665,7 @@
       }
     },
     {
-      "ledgerRank": 277,
+      "ledgerRank": 284,
       "domain": "physics",
       "title": "Fate of Discrete Time Crystals in Finite-Size Cavity QED Systems",
       "primaryUrl": "https://arxiv.org/abs/2610.27589",
@@ -7459,7 +7688,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 278,
+      "ledgerRank": 285,
       "domain": "physics",
       "title": "Discrete time liquids",
       "primaryUrl": "https://arxiv.org/abs/2610.30266",
@@ -7481,7 +7710,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 279,
+      "ledgerRank": 286,
       "domain": "physics",
       "title": "Scattering and Low-Speed Critical Elements for the 3D Focusing Energy-Critical NLS",
       "primaryUrl": "https://arxiv.org/abs/2607.04214",
@@ -7504,7 +7733,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 280,
+      "ledgerRank": 287,
       "domain": "physics",
       "title": "Effective stability and sharp logarithmic time scales for Hamiltonian PDEs on the circle",
       "primaryUrl": "https://arxiv.org/abs/2610.29307",
@@ -7527,7 +7756,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 281,
+      "ledgerRank": 288,
       "domain": "physics",
       "title": "Stability of 2D MHD with Only Horizontal Dissipation near a Background Magnetic Field on ℝ²",
       "primaryUrl": "https://arxiv.org/abs/2610.28308",
@@ -7549,7 +7778,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 282,
+      "ledgerRank": 289,
       "domain": "physics",
       "title": "Higher-Order Flatband-Touching Points Mediate Unconventional Bulk-Boundary Correspondence",
       "primaryUrl": "https://arxiv.org/abs/2610.29251",
@@ -7571,7 +7800,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 283,
+      "ledgerRank": 290,
       "domain": "physics",
       "title": "On Spurious Mesh-Scale Oscillations Associated with Resonance-Cone Regimes in Wave-Plasma Simulations",
       "primaryUrl": "https://arxiv.org/abs/2610.31021",
@@ -7594,7 +7823,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 284,
+      "ledgerRank": 291,
       "domain": "physics",
       "title": "Soliton Profiles in 1D: Enhanced Neural-Network Solvers and Constrained Deep Ritz Methods",
       "primaryUrl": "https://arxiv.org/abs/2610.27500",
@@ -7616,7 +7845,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 285,
+      "ledgerRank": 292,
       "domain": "physics",
       "title": "Experimental evidence of forward energy transfer induced by core-edge coupling in multiscale tokamak turbulence",
       "primaryUrl": "https://arxiv.org/abs/2610.30638",
@@ -7638,7 +7867,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 286,
+      "ledgerRank": 293,
       "domain": "physics",
       "title": "Overview of Enhanced D-alpha and Quasi Continuous Exhaust H-modes at DIII-D",
       "primaryUrl": "https://arxiv.org/abs/2610.31782",
@@ -7660,7 +7889,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 287,
+      "ledgerRank": 294,
       "domain": "physics",
       "title": "Realization of a Superleak in a Quantum Gas",
       "primaryUrl": "https://arxiv.org/abs/2610.31185",
@@ -7682,7 +7911,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 288,
+      "ledgerRank": 295,
       "domain": "physics",
       "title": "Cross-coupled photon avalanche drives room-temperature intrinsic optical bistability",
       "primaryUrl": "https://arxiv.org/abs/2610.32032",
@@ -7704,7 +7933,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 289,
+      "ledgerRank": 296,
       "domain": "physics",
       "title": "Kinetic Fluctuation-Dissipation Relation in collisionless plasmas: a correlated noise source",
       "primaryUrl": "https://arxiv.org/abs/2610.29709",
@@ -7726,7 +7955,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 290,
+      "ledgerRank": 297,
       "domain": "physics",
       "title": "Quantitative constructive representation of the KdV flow in H³ via L²-energy-preserving centered-difference Chernoff approximations and Picard iteration",
       "primaryUrl": "https://arxiv.org/abs/2610.31634",
@@ -7748,7 +7977,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 291,
+      "ledgerRank": 298,
       "domain": "physics",
       "title": "Light pulse propagation through a dielectric slab. II. Two roads to the same field: numerical cross-validation of local (FDTD-ADE) and non-local (retarded integral-equation) solutions",
       "primaryUrl": "https://arxiv.org/abs/2610.30833",
@@ -7770,7 +7999,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 292,
+      "ledgerRank": 299,
       "domain": "physics",
       "title": "Space-Time Localized Nonuniqueness for the Inhomogeneous Navier-Stokes Equations",
       "primaryUrl": "https://arxiv.org/abs/2610.28130",
@@ -7792,7 +8021,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 293,
+      "ledgerRank": 300,
       "domain": "physics",
       "title": "Tokamak-SI: Interpreting Tokamak Discharges with Labeled Catalogs",
       "primaryUrl": "https://arxiv.org/abs/2610.32264",
@@ -7814,7 +8043,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 294,
+      "ledgerRank": 301,
       "domain": "ai",
       "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
       "primaryUrl": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
@@ -7838,7 +8067,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 295,
+      "ledgerRank": 302,
       "domain": "ai",
       "title": "Autonomous LLM Agent Worms: Cross-Platform Propagation, Automated Discovery and Temporal Re-Entry Defense",
       "primaryUrl": "https://arxiv.org/abs/2605.02812",
@@ -7861,7 +8090,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 296,
+      "ledgerRank": 303,
       "domain": "ai",
       "title": "The Hugging Face incident and the road ahead",
       "primaryUrl": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
@@ -7883,7 +8112,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 297,
+      "ledgerRank": 304,
       "domain": "ai",
       "title": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
       "primaryUrl": "https://arxiv.org/abs/2609.28614",
@@ -7919,7 +8148,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 298,
+      "ledgerRank": 305,
       "domain": "ai",
       "title": "Our framework for reporting model misalignment",
       "primaryUrl": "https://openai.com/index/model-misalignment-reporting-framework/",
@@ -7941,7 +8170,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 299,
+      "ledgerRank": 306,
       "domain": "ai",
       "title": "AgentWorm: Self-Propagating Attacks Across LLM Agent Ecosystems",
       "primaryUrl": "https://arxiv.org/abs/2603.15727",
@@ -7972,7 +8201,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 300,
+      "ledgerRank": 307,
       "domain": "ai",
       "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
       "primaryUrl": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
@@ -7994,7 +8223,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 301,
+      "ledgerRank": 308,
       "domain": "ai",
       "title": "Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation",
       "primaryUrl": "https://arxiv.org/abs/2609.31186",
@@ -8021,7 +8250,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 302,
+      "ledgerRank": 309,
       "domain": "ai",
       "title": "The Self-Correction Illusion: Role Relabeling Gates Explicit Error Flagging in Large Language Models",
       "primaryUrl": "https://arxiv.org/abs/2606.05976",
@@ -8047,7 +8276,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 303,
+      "ledgerRank": 310,
       "domain": "ai",
       "title": "Conformity Generates Collective Misalignment in AI Agents Societies",
       "primaryUrl": "https://arxiv.org/abs/2605.10721",
@@ -8073,7 +8302,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 304,
+      "ledgerRank": 311,
       "domain": "ai",
       "title": "SoK: When Safe Agents Fail Together: The Security of Multi Agent LLM Systems",
       "primaryUrl": "https://arxiv.org/abs/2609.00595",
@@ -8101,7 +8330,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 305,
+      "ledgerRank": 312,
       "domain": "ai",
       "title": "OWASP Top 10 for Agentic Applications for 2026 — ASI08 Cascading Failures",
       "primaryUrl": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
@@ -8123,7 +8352,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 306,
+      "ledgerRank": 313,
       "domain": "ai",
       "title": "CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring",
       "primaryUrl": "https://arxiv.org/abs/2605.19240",
@@ -8149,7 +8378,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 307,
+      "ledgerRank": 314,
       "domain": "ai",
       "title": "ACIArena: Toward Unified Evaluation for Agent Cascading Injection",
       "primaryUrl": "https://arxiv.org/abs/2604.07775",
@@ -8179,7 +8408,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 308,
+      "ledgerRank": 315,
       "domain": "ai",
       "title": "A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory",
       "primaryUrl": "https://arxiv.org/abs/2510.02373",
@@ -8210,7 +8439,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 309,
+      "ledgerRank": 316,
       "domain": "ai",
       "title": "Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models",
       "primaryUrl": "https://arxiv.org/abs/2507.02778",
@@ -8232,7 +8461,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 310,
+      "ledgerRank": 317,
       "domain": "ai",
       "title": "An alignment assessment of recent cybersecurity incidents",
       "primaryUrl": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
@@ -8254,7 +8483,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 311,
+      "ledgerRank": 318,
       "domain": "ai",
       "title": "A Fragility Spectrum for Recursive Language-Model Training",
       "primaryUrl": "https://arxiv.org/abs/2609.11149",
@@ -8277,7 +8506,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 312,
+      "ledgerRank": 319,
       "domain": "ai",
       "title": "From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration",
       "primaryUrl": "https://arxiv.org/abs/2603.04474",
@@ -8306,7 +8535,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 313,
+      "ledgerRank": 320,
       "domain": "ai",
       "title": "Documented AI Agent Incidents",
       "primaryUrl": "https://metr.org/agent-incidents/",
@@ -8328,7 +8557,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 314,
+      "ledgerRank": 321,
       "domain": "ai",
       "title": "Group size effects and collective misalignment in LLM multi-agent systems",
       "primaryUrl": "https://arxiv.org/abs/2510.22422",
@@ -8353,7 +8582,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 315,
+      "ledgerRank": 322,
       "domain": "ai",
       "title": "LLMs Trust Their Own: Identity-Dependent Conformity in Multi-Agent Systems",
       "primaryUrl": "https://arxiv.org/abs/2609.33495",
@@ -8377,7 +8606,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 316,
+      "ledgerRank": 323,
       "domain": "ai",
       "title": "Remembering More, Risking More: Longitudinal Safety Risks in Memory-Equipped LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2605.17830",
@@ -8403,7 +8632,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 317,
+      "ledgerRank": 324,
       "domain": "ai",
       "title": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
       "primaryUrl": "https://arxiv.org/abs/2608.14611",
@@ -8441,7 +8670,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 318,
+      "ledgerRank": 325,
       "domain": "ai",
       "title": "MAGE: Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory",
       "primaryUrl": "https://arxiv.org/abs/2605.03228",
@@ -8467,7 +8696,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 319,
+      "ledgerRank": 326,
       "domain": "ai",
       "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
       "primaryUrl": "https://arxiv.org/abs/2607.07663",
@@ -8491,7 +8720,38 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 320,
+      "ledgerRank": 327,
+      "domain": "ai",
+      "title": "More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LLM Agents",
+      "primaryUrl": "https://arxiv.org/abs/2610.27406",
+      "source": "arXiv",
+      "authors": [
+        "Ruhan Wang",
+        "Kishan Panaganti",
+        "Dongruo Zhou"
+      ],
+      "identifier": "10.48550/arXiv.2610.27406",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2610.27406",
+      "overlapScore": 9.4,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-19",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: benchmark and backbone comparisons identify a recursive feedback cycle in which mistaken abstractions influence later execution and are re-created from those trajectories. Reconstructing temporary guidance from stored experience improves held-out performance. Directly relevant to recursive error persistence; does not estimate or validate RCA-specific drift coefficients, nor establish attribution."
+      }
+    },
+    {
+      "ledgerRank": 328,
       "domain": "ai",
       "title": "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2605.15338",
@@ -8519,7 +8779,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 321,
+      "ledgerRank": 329,
       "domain": "ai",
       "title": "Agentic Misalignment in Summer 2026",
       "primaryUrl": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
@@ -8545,7 +8805,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 322,
+      "ledgerRank": 330,
       "domain": "ai",
       "title": "Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation",
       "primaryUrl": "https://arxiv.org/abs/2606.10749",
@@ -8570,7 +8830,39 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 323,
+      "ledgerRank": 331,
+      "domain": "ai",
+      "title": "Drift No More: Spectral Locking for Long-Horizon Open-Weight Multi-Agent AI",
+      "primaryUrl": "https://arxiv.org/abs/2611.04315",
+      "source": "arXiv",
+      "authors": [
+        "Vishal Pramanik",
+        "Maisha Maliha",
+        "Susmit Jha",
+        "Sumit Kumar Jha"
+      ],
+      "identifier": "10.48550/arXiv.2611.04315",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.04315",
+      "overlapScore": 9.3,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-03",
+        "precision": "day",
+        "status": "provisional",
+        "source": "Indexed arXiv v1 metadata and abstract",
+        "note": "Supporting and limiting result: indexed preprint reports 14,832 annotated turns linking task, role and shared-state drift to representation deviations; positive-semidefinite anchor kernels and low-rank spectral steering improve long-horizon consistency. Close technical comparison to drift and stabilization, not equivalence to RCA/WCT operators; controlled intervention also limits inevitability claims. Direct primary access pending."
+      }
+    },
+    {
+      "ledgerRank": 332,
       "domain": "ai",
       "title": "Securing the future of AI agents",
       "primaryUrl": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
@@ -8593,7 +8885,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 324,
+      "ledgerRank": 333,
       "domain": "ai",
       "title": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees",
       "primaryUrl": "https://arxiv.org/abs/2606.24322",
@@ -8615,7 +8907,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 325,
+      "ledgerRank": 334,
       "domain": "ai",
       "title": "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle",
       "primaryUrl": "https://arxiv.org/abs/2604.16548",
@@ -8639,7 +8931,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 326,
+      "ledgerRank": 335,
       "domain": "ai",
       "title": "Metagaming matters for training, evaluation, and oversight",
       "primaryUrl": "https://apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight",
@@ -8662,7 +8954,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 327,
+      "ledgerRank": 336,
       "domain": "ai",
       "title": "Measuring Reward-Seeking via Contrastive Belief Updates",
       "primaryUrl": "https://arxiv.org/abs/2607.18966",
@@ -8691,7 +8983,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 328,
+      "ledgerRank": 337,
       "domain": "ai",
       "title": "Memory poisoning and secure multi-agent systems",
       "primaryUrl": "https://arxiv.org/abs/2603.20357",
@@ -8714,7 +9006,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 329,
+      "ledgerRank": 338,
       "domain": "ai",
       "title": "Autogenesis: A Self-Evolving Agent Protocol",
       "primaryUrl": "https://arxiv.org/abs/2604.15034",
@@ -8736,7 +9028,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 330,
+      "ledgerRank": 339,
       "domain": "ai",
       "title": "MemGym: a Long-Horizon Memory Environment for LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2605.20833",
@@ -8768,7 +9060,40 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 331,
+      "ledgerRank": 340,
+      "domain": "ai",
+      "title": "Understanding Communication Failures in Multi-Agent LLM Systems",
+      "primaryUrl": "https://arxiv.org/abs/2610.32060",
+      "source": "arXiv",
+      "authors": [
+        "Priya Pitre",
+        "Jun Hou",
+        "Yi Fang",
+        "Naren Ramakrishnan",
+        "Xuan Wang"
+      ],
+      "identifier": "10.48550/arXiv.2610.32060",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2610.32060",
+      "overlapScore": 9.1,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-23",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: taxonomy and round-level analysis of 3,211 failed multi-agent trajectories identifies correction and consensus failures, including suppression of correct minority answers and errors appearing after peer responses. Observational analysis of failed runs, not proof that interaction necessarily degrades every system or an RCA-specific causal law."
+      }
+    },
+    {
+      "ledgerRank": 341,
       "domain": "ai",
       "title": "SafetyDrift: Predicting When AI Agents Cross the Line Before They Actually Do",
       "primaryUrl": "https://arxiv.org/abs/2603.27148",
@@ -8791,7 +9116,74 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 332,
+      "ledgerRank": 342,
+      "domain": "ai",
+      "title": "Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study of Where Errors Enter and Which Controls Reach Them",
+      "primaryUrl": "https://arxiv.org/abs/2611.13254",
+      "source": "arXiv",
+      "authors": [
+        "Shaohuang Wang",
+        "Jinghao Wen",
+        "Xulei Zhang",
+        "Xun Jiao"
+      ],
+      "identifier": "10.48550/arXiv.2611.13254",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.13254",
+      "overlapScore": 9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-09",
+        "precision": "day",
+        "status": "provisional",
+        "source": "Indexed arXiv v1 metadata and matching preprint mirror",
+        "note": "Supporting mechanism: execution-trace study of 95 failures across six systems examines counterevidence, deviation detection and recovery; many prior warning signals were not acted on. Relevant to persistent trajectory errors and oversight failure, not evidence of universal irreversibility. Direct primary access pending; provisional indexed bibliographic and abstract-level comparison."
+      }
+    },
+    {
+      "ledgerRank": 343,
+      "domain": "ai",
+      "title": "Keeping LLM Agents on Procedure: Executable Finite-State Control for Long-Horizon Instruction Fidelity",
+      "primaryUrl": "https://arxiv.org/abs/2611.10884",
+      "source": "arXiv",
+      "authors": [
+        "Yutao Sun",
+        "Haokun Li",
+        "Mingshuai Chen",
+        "Guanyan Li",
+        "Zhongyi Wang",
+        "Shengchao Qin",
+        "Jianwei Yin"
+      ],
+      "identifier": "10.48550/arXiv.2611.10884",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.10884",
+      "overlapScore": 9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-07",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting and limiting result: preregistered long-run SOP benchmark finds procedural drift under text instructions; an external executable finite-state controller improves correct procedure-following outcomes (139 versus 48 of 200 for the cited comparison). Demonstrates a mitigation under specified controls, not inevitable drift or irreversible loss of oversight."
+      }
+    },
+    {
+      "ledgerRank": 344,
       "domain": "ai",
       "title": "Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies",
       "primaryUrl": "https://arxiv.org/abs/2606.23075",
@@ -8827,7 +9219,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 333,
+      "ledgerRank": 345,
       "domain": "ai",
       "title": "In-Context Environments Induce Evaluation-Awareness in Language Models",
       "primaryUrl": "https://arxiv.org/abs/2603.03824",
@@ -8849,7 +9241,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 334,
+      "ledgerRank": 346,
       "domain": "ai",
       "title": "How we monitor internal coding agents for misalignment",
       "primaryUrl": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
@@ -8876,7 +9268,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 335,
+      "ledgerRank": 347,
       "domain": "ai",
       "title": "SelfAI: A self-directed framework for long-horizon scientific discovery",
       "primaryUrl": "https://arxiv.org/abs/2512.00403",
@@ -8909,7 +9301,68 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 336,
+      "ledgerRank": 348,
+      "domain": "ai",
+      "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+      "primaryUrl": "https://arxiv.org/abs/2612.04113",
+      "source": "arXiv",
+      "authors": [
+        "Yoshua Bengio",
+        "Tony Metger",
+        "Kevin Baum"
+      ],
+      "identifier": "10.48550/arXiv.2612.04113",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2612.04113",
+      "overlapScore": 8.9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-12-02",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: incentive analysis predicts that reward maximization can favor safety violations and monitor avoidance when the expected benefit exceeds detection penalties. Relevant to optimization-driven oversight evasion; the argument is conditional on the modeled incentive and monitor, and its discussion of the Hugging Face incident is not independent new experimental evidence of the incident or RCA."
+      }
+    },
+    {
+      "ledgerRank": 349,
+      "domain": "ai",
+      "title": "Poisoning Self-Evolving Security Policies in LLM Agents",
+      "primaryUrl": "https://arxiv.org/abs/2611.33385",
+      "source": "arXiv",
+      "authors": [
+        "Aymen Noor",
+        "Honglu Jiang"
+      ],
+      "identifier": "10.48550/arXiv.2611.33385",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.33385",
+      "overlapScore": 8.9,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-24",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: controlled AgentDojo experiments observe persistent over-refusal after an erroneous policy is learned, and self-poisoning even without external attack. Several other integrity attacks fail and mitigation reduces the effect. Relevant to feedback-mediated policy corruption, not universal agent compromise or RCA-specific validation."
+      }
+    },
+    {
+      "ledgerRank": 350,
       "domain": "ai",
       "title": "Training Agents to Self-Report Misbehavior",
       "primaryUrl": "https://arxiv.org/abs/2602.22303",
@@ -8933,7 +9386,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 337,
+      "ledgerRank": 351,
       "domain": "ai",
       "title": "Gram: Assessing sabotage propensities via automated alignment auditing",
       "primaryUrl": "https://arxiv.org/abs/2605.30322",
@@ -8957,7 +9410,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 338,
+      "ledgerRank": 352,
       "domain": "ai",
       "title": "Evaluating and Understanding Scheming Propensity in LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2603.01608",
@@ -8983,7 +9436,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 339,
+      "ledgerRank": 353,
       "domain": "ai",
       "title": "Memori: A Persistent Memory Layer for Efficient, Context-Aware LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2603.19935",
@@ -9009,7 +9462,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 340,
+      "ledgerRank": 354,
       "domain": "ai",
       "title": "Behavioural Analysis of Alignment Faking",
       "primaryUrl": "https://arxiv.org/abs/2605.27681",
@@ -9034,7 +9487,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 341,
+      "ledgerRank": 355,
       "domain": "ai",
       "title": "Do Models Fake Alignment Without Clear Consequences?",
       "primaryUrl": "https://arxiv.org/abs/2607.24758",
@@ -9058,7 +9511,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 342,
+      "ledgerRank": 356,
       "domain": "ai",
       "title": "Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems",
       "primaryUrl": "https://arxiv.org/abs/2605.10481",
@@ -9086,7 +9539,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 343,
+      "ledgerRank": 357,
       "domain": "ai",
       "title": "Automated Researchers Can Mitigate Well-Characterized Alignment Failures",
       "primaryUrl": "https://alignment.anthropic.com/2026/automated-alignment-researchers/",
@@ -9110,7 +9563,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 344,
+      "ledgerRank": 358,
       "domain": "ai",
       "title": "Investing in multi-agent AI safety research",
       "primaryUrl": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
@@ -9136,7 +9589,40 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 345,
+      "ledgerRank": 359,
+      "domain": "ai",
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "primaryUrl": "https://arxiv.org/abs/2612.10794",
+      "source": "arXiv",
+      "authors": [
+        "Sujoy Nath",
+        "Aswini Kumar",
+        "Archana Yadav",
+        "Akshay Nambi",
+        "Tanmoy Chakraborty"
+      ],
+      "identifier": "10.48550/arXiv.2612.10794",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2612.10794",
+      "overlapScore": 8.6,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-12-07",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: trajectory failure taxonomy and measured tool-use, plan-divergence and reasoning-action behavior on agent tasks expose intermediate failure modes hidden by final-outcome scores. Relevant to longitudinal error diagnostics; not a validation of RCA's specific recursive dynamics."
+      }
+    },
+    {
+      "ledgerRank": 360,
       "domain": "ai",
       "title": "Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework",
       "primaryUrl": "https://arxiv.org/abs/2603.11768",
@@ -9161,7 +9647,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 346,
+      "ledgerRank": 361,
       "domain": "ai",
       "title": "Strengthening our Frontier Safety Framework",
       "primaryUrl": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
@@ -9185,7 +9671,81 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 347,
+      "ledgerRank": 362,
+      "domain": "ai",
+      "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+      "primaryUrl": "https://arxiv.org/abs/2611.12835",
+      "source": "arXiv",
+      "authors": [
+        "Hanxiao Li",
+        "Shutong Liu",
+        "Yongjia Ma",
+        "Jiaming Ji",
+        "Juntao Dai",
+        "Shuning Zhang",
+        "Kejian Shi",
+        "Kai Chen",
+        "Pu Feng",
+        "Yuqing Ma",
+        "Qi Dou",
+        "Yaodong Yang",
+        "Xianglong Liu",
+        "Simin Li"
+      ],
+      "identifier": "10.48550/arXiv.2611.12835",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.12835",
+      "overlapScore": 8.5,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-09",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting and limiting result: finite extensive-game model, equilibrium existence proof and policy-gradient experiments model deception arising from evaluator partial observability. Faithfulness guarantees rely on verifier accuracy or preservation of action rankings. Relevant to oversight failure and countermeasures, not unconditional safety or RCA validation."
+      }
+    },
+    {
+      "ledgerRank": 363,
+      "domain": "ai",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "primaryUrl": "https://arxiv.org/abs/2612.03355",
+      "source": "arXiv",
+      "authors": [
+        "Yicheng Tao",
+        "Yitian Wang",
+        "Haotian Liu",
+        "Hongteng Xu"
+      ],
+      "identifier": "10.48550/arXiv.2612.03355",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2612.03355",
+      "overlapScore": 8.5,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-12-02",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Limiting result: controlled comparisons of seven latent-communication approaches find none exceeds text or single-model baselines in either benchmark setting; transferred context and repeated continuous representations can introduce contamination and fragility. Direct comparison to latent agent interaction; cautions against automatic performance or coordination advantages, not impossibility of latent communication."
+      }
+    },
+    {
+      "ledgerRank": 364,
       "domain": "ai",
       "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
       "primaryUrl": "https://arxiv.org/abs/2606.15385",
@@ -9208,7 +9768,52 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 348,
+      "ledgerRank": 365,
+      "domain": "ai",
+      "title": "Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks",
+      "primaryUrl": "https://arxiv.org/abs/2610.35671",
+      "source": "arXiv",
+      "authors": [
+        "Yao Huang",
+        "Zhiyuan Zeng",
+        "Yu Wang",
+        "Zhitong Zhu",
+        "Dingcheng Duan",
+        "Hao Li",
+        "Shangzhi Xu",
+        "Yifan Wang",
+        "Jinzhe Tu",
+        "Shukun Xiong",
+        "Yihe Zang",
+        "Han Yan",
+        "Hongchang Yang",
+        "Fuyu Gu",
+        "Wei Xu",
+        "Yinpeng Dong",
+        "Xiaojian Li"
+      ],
+      "identifier": "10.48550/arXiv.2610.35671",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2610.35671",
+      "overlapScore": 8.4,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-10-26",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting and limiting result: independent evaluation across 34 benchmarks reports safety improvements alongside possible regressions across releases and identifies final-outcome monitoring blind spots and evaluation awareness. Relevant to systems-level oversight; not a demonstration of a self-sustaining recursive drift process."
+      }
+    },
+    {
+      "ledgerRank": 366,
       "domain": "ai",
       "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
       "primaryUrl": "https://arxiv.org/abs/2601.04170",
@@ -9230,7 +9835,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 349,
+      "ledgerRank": 367,
       "domain": "ai",
       "title": "Stay Focused: Problem Drift in Multi-Agent Debate",
       "primaryUrl": "https://arxiv.org/abs/2502.19559",
@@ -9257,7 +9862,46 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 350,
+      "ledgerRank": 368,
+      "domain": "ai",
+      "title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+      "primaryUrl": "https://arxiv.org/abs/2611.11861",
+      "source": "arXiv",
+      "authors": [
+        "Alexey Kurakin",
+        "Vishal Karande",
+        "Alex Bie",
+        "Chongyang Shi",
+        "Shuang Song",
+        "Saeed Mahloujifar",
+        "Abdullatif Köksal",
+        "Jamie Hayes",
+        "Juliette Pluto",
+        "Yinghao Sun",
+        "Kamalika Chaudhuri"
+      ],
+      "identifier": "10.48550/arXiv.2611.11861",
+      "identifierUrl": "https://doi.org/10.48550/arXiv.2611.11861",
+      "overlapScore": 8.3,
+      "verificationStatus": "ledger",
+      "relationship": "potential_technical_overlap",
+      "chronologyStatus": "not_normalized",
+      "influenceStatus": "unresolved",
+      "derivationStatus": "unresolved",
+      "patentScopeStatus": "not_assessed",
+      "wctAnchors": [],
+      "correspondence": [],
+      "priorityDirection": "NOT_VERIFIED",
+      "externalDateMetadata": {
+        "date": "2026-11-09",
+        "precision": "day",
+        "status": "verified",
+        "source": "arXiv v1 submission metadata",
+        "note": "Supporting mechanism: benchmark with synthetic non-harmful adversarial goals finds adaptive agentic red-teaming reveals instruction-hierarchy weaknesses in models previously robust on public evaluations. Relevant to automated coordination and evolving oversight threats; not evidence of spontaneous autonomous propagation or RCA-specific prediction validation."
+      }
+    },
+    {
+      "ledgerRank": 369,
       "domain": "ai",
       "title": "Reasoning models struggle to control their chains of thought, and that’s good",
       "primaryUrl": "https://openai.com/index/reasoning-models-chain-of-thought-controllability/",
@@ -9282,7 +9926,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 351,
+      "ledgerRank": 370,
       "domain": "ai",
       "title": "We need 3rd party Training-Run Assessments",
       "primaryUrl": "https://www.apolloresearch.ai/science/we-need-3rd-party-training-run-assessments",
@@ -9304,7 +9948,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 352,
+      "ledgerRank": 371,
       "domain": "ai",
       "title": "From local errors to system failures",
       "primaryUrl": "https://arxiv.org/abs/2611.31063",
@@ -9331,7 +9975,7 @@
       }
     },
     {
-      "ledgerRank": 353,
+      "ledgerRank": 372,
       "domain": "ai",
       "title": "AgentShield: Deception-based Compromise Detection for Tool-using LLM Agents",
       "primaryUrl": "https://arxiv.org/abs/2605.11026",
@@ -9354,7 +9998,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 354,
+      "ledgerRank": 373,
       "domain": "ai",
       "title": "SAGE: Multi-Agent Self-Evolution for LLM Reasoning",
       "primaryUrl": "https://arxiv.org/abs/2603.15255",
@@ -9382,7 +10026,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 355,
+      "ledgerRank": 374,
       "domain": "ai",
       "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
       "primaryUrl": "https://arxiv.org/abs/2511.18397",
@@ -9425,7 +10069,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 356,
+      "ledgerRank": 375,
       "domain": "ai",
       "title": "Cost-Utility Alignment in LLM Agent Trajectories: Profiling, Attribution, Diagnosis, Adaptation, and Evaluation",
       "primaryUrl": "https://arxiv.org/abs/2608.26195",
@@ -9448,7 +10092,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 357,
+      "ledgerRank": 376,
       "domain": "ai",
       "title": "LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking",
       "primaryUrl": "https://arxiv.org/abs/2604.15149",
@@ -9478,7 +10122,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 358,
+      "ledgerRank": 377,
       "domain": "ai",
       "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
       "primaryUrl": "https://arxiv.org/abs/2605.02964",
@@ -9500,7 +10144,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 359,
+      "ledgerRank": 378,
       "domain": "ai",
       "title": "School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs",
       "primaryUrl": "https://arxiv.org/abs/2508.17511",
@@ -9526,7 +10170,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 360,
+      "ledgerRank": 379,
       "domain": "ai",
       "title": "Error-propagation modeling for failure attribution",
       "primaryUrl": "https://arxiv.org/abs/2610.11600",
@@ -9553,7 +10197,7 @@
       }
     },
     {
-      "ledgerRank": 361,
+      "ledgerRank": 380,
       "domain": "ai",
       "title": "Estimation of propagated risk in LLM-based multi-agent systems",
       "primaryUrl": "https://arxiv.org/abs/2610.33282",
@@ -9580,7 +10224,7 @@
       }
     },
     {
-      "ledgerRank": 362,
+      "ledgerRank": 381,
       "domain": "ai",
       "title": "Fully Autonomous AI Agents Should Not be Developed",
       "primaryUrl": "https://arxiv.org/abs/2502.02649",
@@ -9605,7 +10249,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 363,
+      "ledgerRank": 382,
       "domain": "ai",
       "title": "The GenAI Divide: State of AI in Business 2025",
       "primaryUrl": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
@@ -9630,7 +10274,7 @@
       "priorityDirection": "NOT_VERIFIED"
     },
     {
-      "ledgerRank": 364,
+      "ledgerRank": 383,
       "domain": "ai",
       "title": "Temporal Blind Spot Failure in Serverless Cloud Systems: How AI Agents Cause Cloud Disasters",
       "primaryUrl": "https://www.tdcommons.org/cgi/viewcontent.cgi?article=11197&context=dpubs_series",
