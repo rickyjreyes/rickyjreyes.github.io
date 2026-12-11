@@ -241,8 +241,8 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "date": "2026-12-01",
     "precision": "day",
     "status": "verified",
-    "source": "arXiv:2612.01973v1",
-    "note": "Analytical dispersive time-modulated electromagnetic model: temporal localization requires fine tuning or an incomplete gap with persistent oscillations. Conditional limitation on temporal confinement; not a direct WCT contradiction or adoption. Qualitative overlap score."
+    "source": "arXiv v1 submission metadata",
+    "note": "Analytical comparison of time-modulated nondispersive and resonantly dispersive electromagnetic models finds that dispersion produces either exceptionally fine-tuned temporal localization or residual nondecaying oscillations in an incomplete gap. Limits robustness and topological protection of temporal interface states in this model; not a direct contradiction of WCT spatial confinement or evidence of adoption."
   },
   "https://arxiv.org/abs/2612.07639": {
     "date": "2026-12-04",
@@ -333,12 +333,12 @@ window.overlapRecords=(window.overlapRecords||[]).concat([
   ],
   [
     1607,
-    "Solitons and vortex solitons in cavity-induced moiré lattices",
+    "Solitons and vortex solitons in Bose-Einstein condensates in cavity-induced moire lattices",
     "https://arxiv.org/abs/2612.05411",
     8,
     "physics",
     "arXiv",
-    "See linked primary source",
+    "Chenhui Wang; Yongping Zhang; Vladimir V. Konotop",
     "10.48550/arXiv.2612.05411",
     "https://doi.org/10.48550/arXiv.2612.05411"
   ],
@@ -910,9 +910,9 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
   "https://arxiv.org/abs/2612.05411": {
     "date": "2026-12-03",
     "precision": "day",
-    "status": "provisional",
-    "source": "December 5 expanded literature audit; bibliographic match, date provisional",
-    "note": "Cavity feedback supports localized BEC vortex states. Qualitative comparison score; no demonstrated attribution or prediction-specific validation."
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Two-dimensional BEC model combines competing optical lattices, quasiperiodicity and nonlocal cavity feedback. Reports bistability and localization-delocalization transitions for stable fundamental and vortex modes, including effects of short-range interactions. Supporting constituent mechanism and structural overlap; externally imposed and cavity-generated potentials are not established as equivalent to WCT curvature coupling. No demonstrated attribution or WCT-specific validation."
   },
   "https://doi.org/10.1103/pfw7-xc4t": {
     "date": "2026-06-22",
@@ -1373,6 +1373,70 @@ window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
     "status": "verified",
     "source": "arXiv v1 submission metadata",
     "note": "Adiabatic reduction, modulation-instability analysis, variational balances and coupled simulations show third-harmonic feedback yields quintic nonlinearity and nonlinear loss, sustaining bright solitons across opposite dispersion and detuning regimes. Structural correspondence to higher-order nonlinear localization and cavity persistence; driven-dissipative dynamics do not establish WCT curvature coupling, conservative strict binding or author influence."
+  }
+});
+// December 9 literature-watch follow-up: primary arXiv identifiers and dates verified December 11.
+window.overlapRecords=(window.overlapRecords||[]).concat([
+  [
+    1658,
+    "Soliton Interactions and Bound States in the Quartic Lugiato Lefever Equation",
+    "https://arxiv.org/abs/2612.12574",
+    9,
+    "physics",
+    "arXiv",
+    "Robert J. Decker; A. Demirkaya; C. Martijn de Sterke; P. G. Kevrekidis; C. J. Lustri; Antoine F. J. Runge; Carlo Silvestri; G. A. Tsolias",
+    "10.48550/arXiv.2612.12574",
+    "https://doi.org/10.48550/arXiv.2612.12574"
+  ],
+  [
+    1659,
+    "Physics-guided machine-learning prediction of spontaneous energy localization in a sine-Gordon pendulum ring",
+    "https://arxiv.org/abs/2612.08620",
+    8.3,
+    "physics",
+    "arXiv",
+    "Adrian Mittal",
+    "10.48550/arXiv.2612.08620",
+    "https://doi.org/10.48550/arXiv.2612.08620"
+  ],
+  [
+    1660,
+    "Conformal soliton resolution for the 3D energy-critical wave equation: elliptic and geometric equivalences",
+    "https://arxiv.org/abs/2612.11685",
+    7.8,
+    "physics",
+    "arXiv",
+    "Xuwen Chen; Justin Holmer; Shunlin Shen",
+    "10.48550/arXiv.2612.11685",
+    "https://doi.org/10.48550/arXiv.2612.11685"
+  ]
+]);
+window.overlapRelationshipByUrl=Object.assign(window.overlapRelationshipByUrl||{},{
+  "https://arxiv.org/abs/2612.12574": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.08620": "STRUCTURAL OVERLAP",
+  "https://arxiv.org/abs/2612.11685": "STRUCTURAL OVERLAP"
+});
+window.overlapDateByKey=Object.assign(window.overlapDateByKey||{},{
+  "https://arxiv.org/abs/2612.12574": {
+    "date": "2026-12-08",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Tail asymptotics give an explicit interaction-force expression; spectral analysis and direct PDE simulations find stable two-pulse states and characterize larger bound configurations. Shared fourth-order spatial dispersion and nonlinear localization; stable pairs depend on driving and loss and are absent in the corresponding conservative model studied. This is not a transfer of WCT conservative strict subadditivity, finite-wavenumber selection or curvature locking. Correct arXiv identifier is 2612.12574; 2612.12562 refers to another paper. Structural overlap only; no demonstrated influence or WCT-specific validation."
+  },
+  "https://arxiv.org/abs/2612.08620": {
+    "date": "2026-12-05",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Floquet growth-spectrum analysis and ring-symmetric convolutional prediction show deterministic transient concentration of energy from a near-uniform oscillation, governed by a few long ring modes and initial-state precision. Strong structural correspondence to spectral selection and closed-loop localization, but not evidence of a stable curvature-locked eigenstate or universal deterministic irreversibility. No demonstrated attribution or WCT-specific validation."
+  },
+  "https://arxiv.org/abs/2612.11685": {
+    "date": "2026-12-07",
+    "precision": "day",
+    "status": "verified",
+    "source": "arXiv v1 submission metadata",
+    "note": "Rigorous nonlinear PDE, Yamabe elliptic analysis and quotient topology connect conformal-orbit soliton resolution to isolation of stationary orbits on S^3. A finite rest-mass threshold separates regimes of fixed-profile resolution and counterexamples. Limiting structural correspondence: persistent localized cores need not retain a rigid shape in this distinct wave equation; neither a direct counterexample to the WCT PDE nor proof of curvature locking."
   }
 });
 (()=>{const m=new Map();(window.overlapRecords||[]).forEach(r=>m.set(r[2],r));const v=[...m.values()];v.sort((x,y)=>x[4]===y[4]?Number(y[3])-Number(x[3]):x[4]==="physics"?-1:1);window.overlapRecords=v.map((r,i)=>[i+1,...r.slice(1)]);})();
