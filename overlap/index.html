@@ -167,7 +167,7 @@
         <div class="rel-card direct" data-relation="DIRECT ADOPTION" role="button" tabindex="0" aria-pressed="false" title="Filter records by Direct Adoption"><div class="rel-card-head"><span class="pill rel-direct">DIRECT ADOPTION</span><strong class="rel-count" data-rel-count="DIRECT ADOPTION">0</strong></div><p>Explicitly documented citation, use, implementation, or testing of the named Reyes/WCT/RCA work. Matching operators alone do not establish adoption.</p></div>
         <div class="rel-card structural" data-relation="METHODOLOGICAL RESOURCE" role="button" tabindex="0" aria-pressed="false" title="Filter records by Methodological Resource"><div class="rel-card-head"><span class="pill rel-method">METHODOLOGICAL RESOURCE</span><strong class="rel-count" data-rel-count="METHODOLOGICAL RESOURCE">0</strong></div><p>Mathematical, computational, experimental, or benchmarking methods useful for testing and comparing mechanisms.</p></div>
       </div>
-      <p class="timeline-method">Classification audit · December 11, 2026: 80 individual records reassessed (79 relationship changes). Open the relationship basis on a reviewed record for the rationale. All labels are explicit; provisional structural candidates remain pending source-level review. <a href="../priority/external-convergence.json">Machine-readable classification audit.</a></p>
+      <p class="timeline-method">Classification audit · December 11, 2026: all 383 records screened; 374 individually reassessed across both passes (157 relationship changes in the second pass); 9 existing labels pending source confirmation. Abstract-level comparisons are provisional, not full-text equivalence or attribution checks. Open the classification basis on each record for the rationale. <a href="../priority/external-convergence.json">Machine-readable classification audit.</a></p>
     </section>
 
 
@@ -219,7 +219,7 @@
             <span><i class="legend-structural"></i>Structural overlap</span>
             <span><i class="legend-method"></i>Methodological resource</span>
           </div>
-          <p class="timeline-method"><span id="timeline-range"></span> Months use recorded source dates where available and arXiv identifier dates otherwise. Undated records remain separate; prior-art controls and alternative explanations are excluded from these evidence charts. Counts describe the curated ledger, not total publication volume. The current month is partial, and indexing or review delays can affect recent months.</p>
+          <p class="timeline-method"><span id="timeline-range"></span> Months use recorded source dates where available and arXiv identifier dates otherwise. Undated records remain separate; prior-art controls and alternative explanations are excluded from these evidence charts. Counts describe curated documents, not unique experiments, total publication volume, or affirmative validations; mixed and limiting comparisons may appear in the relevant type. The current month is partial, and indexing or review delays can affect recent months.</p>
           <div class="chronology-stats" id="chronology-stats"></div>
         </section>
 
@@ -666,7 +666,7 @@
   <script src="relationship-data-2.js?v=20261106-mage"></script>
   <script src="relationship-data-3.js?v=20261106-physics"></script>
   <script src="overlap-nov2026.js?v=20261211-retrospective"></script>
-  <script src="relationship-data-review.js?v=20261211-types"></script>
+  <script src="relationship-data-review.js?v=20261211-types2"></script>
   <script>
     // Canonical primary document links. Normalize even when an older overlap-data-3.js
     // is still cached by a visitor, so the rendered title and identifier agree.
@@ -717,7 +717,7 @@
     function relationshipHtml(r){
       const label=relationship(r);
       const audit=evidenceAuditByUrl[r[2]];
-      const basis=audit?.reviewedOn?`<details class="type-basis"><summary>Classification basis</summary><span>${esc(audit.basis)}</span><small>${esc(audit.status.replaceAll("_"," "))} · attribution unresolved</small></details>`:audit?.status==="provisional_structural_pending_source_review"?`<span class="source" title="${esc(audit.basis)}">Provisional classification</span>`:"";
+      const basis=audit?.reviewedOn?`<details class="type-basis"><summary>Classification basis</summary><span>${esc(audit.basis)}</span><small>${esc(audit.status.replaceAll("_"," "))} · ${esc((audit.direction||"comparison").replaceAll("_"," "))} · attribution unresolved</small></details>`:(audit?.status==="provisional_structural_pending_source_review"||audit?.status==="pending_source_confirmation")?`<span class="source" title="${esc(audit.basis)}">Provisional classification</span>`:"";
       return `<span class="pill ${relationClass(label)}">${esc(label)}</span>${potentialAdoption(r)?' <span class="pill rel-independent" title="High-overlap audit candidate; influence unresolved">POTENTIAL ADOPTION</span>':''}${basis}`;
     }
 
@@ -738,6 +738,8 @@
 
 
     function recordDateMeta(r){
+      const reviewedDate=window.overlapReviewedDatesByUrl?.[r[2]];
+      if(reviewedDate) return {...reviewedDate,label:reviewedDate.date};
       for(const key of [r[2],r[7],r[8]]){
         if(key&&verifiedDateByKey[key]) return verifiedDateByKey[key];
       }
