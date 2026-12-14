@@ -56,3 +56,21 @@ Pages.
 Edit `data/publications.json` and rerun the build script — do not hand-edit the
 generated files in `publications/`. DOI values, titles, and dates are
 authoritative and should match the Zenodo records exactly.
+
+### Scholarly discovery and static overlap
+
+The workflow renders the full overlap inventory directly into the page from the
+same dated records, relationship overrides, and row renderer used by the
+interactive filters. Run `node scripts/build_static_overlap.mjs` after editing
+any overlap data, and use `--check` for a freshness check.
+
+After the regular metadata generators, run
+`python3 scripts/enrich_scholarly_metadata.py` to enrich the existing
+ScholarlyArticle and author identity records. Use `--fetch` to mirror each
+version-specific Zenodo PDF into `publications/<slug>.pdf`. The script verifies
+the exact DOI, PDF signature, size and Zenodo checksum, and records the SHA-256
+and source in `data/publication_pdfs.json`. Only verified local files receive a
+visible full-text link, citation_pdf_url and Schema.org PDF encoding.
+If a release has multiple PDFs, set its exact `pdf_filename` in
+`data/publications.json`; the generator never guesses. Use `--require-all`
+when complete PDF coverage is required. The build logs report missing PDFs.
