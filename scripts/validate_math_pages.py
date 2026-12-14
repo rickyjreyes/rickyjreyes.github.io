@@ -136,12 +136,13 @@ def verify() -> None:
     inline_math_scripts = re.findall(
         r"<script>(.*?)</script>", math, flags=re.S
     )
-    assert len(inline_math_scripts) == 1
-    inline_check = subprocess.run(
-        ["node", "--check", "-"],
-        input=inline_math_scripts[0], text=True, capture_output=True, check=False
-    )
-    assert inline_check.returncode == 0, inline_check.stderr
+    assert any("window.MathJax" in source for source in inline_math_scripts)
+    for source in inline_math_scripts:
+        inline_check = subprocess.run(
+            ["node", "--check", "-"],
+            input=source, text=True, capture_output=True, check=False
+        )
+        assert inline_check.returncode == 0, inline_check.stderr
     print("Reader edition validated: 27 explanations, 6 full-featured mathematics examples, exact Lean preserved.")
 
     # The Mathematics landing page is a research hub, not only a theorem atlas.
