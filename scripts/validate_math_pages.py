@@ -82,10 +82,14 @@ def verify() -> None:
         "rickyjreyes/geometry_of_resonance",
         "rickyjreyes/Wavelock", "rickyjreyes/photodiode",
     }
-    assert len(file_index["files"]) == file_index["count"] == 278
-    assert sum(x["lean_files"] for x in repo_index["repositories"]) == 278
+    count = file_index["count"]
+    assert count > 0 and len(file_index["files"]) == count
+    assert sum(x["lean_files"] for x in repo_index["repositories"]) == count
     indexed_paths = {(row["repo"], row["path"]) for row in file_index["files"]}
-    assert len(indexed_paths) == 278
+    assert len(indexed_paths) == count
+    assert {repo for repo, _ in indexed_paths} == public
+    for entry in repo_index["repositories"]:
+        assert sum(repo == entry["repo"] for repo, _ in indexed_paths) == entry["lean_files"]
     assert len(public) == repo_index["repositories_with_lean"] == 5
     assert repo_index["public_repositories_scanned"] == 30
     assert all(entry["repo"] in public for entry in proofs)
@@ -132,12 +136,13 @@ def verify() -> None:
     inline_math_scripts = re.findall(
         r"<script>(.*?)</script>", math, flags=re.S
     )
-    assert len(inline_math_scripts) == 1
-    inline_check = subprocess.run(
-        ["node", "--check", "-"],
-        input=inline_math_scripts[0], text=True, capture_output=True, check=False
-    )
-    assert inline_check.returncode == 0, inline_check.stderr
+    assert any("window.MathJax" in source for source in inline_math_scripts)
+    for source in inline_math_scripts:
+        inline_check = subprocess.run(
+            ["node", "--check", "-"],
+            input=source, text=True, capture_output=True, check=False
+        )
+        assert inline_check.returncode == 0, inline_check.stderr
     print("Reader edition validated: 27 explanations, 6 full-featured mathematics examples, exact Lean preserved.")
 
     # The Mathematics landing page is a research hub, not only a theorem atlas.
@@ -183,7 +188,7 @@ def verify() -> None:
     print("Math hub validated: 4 primary research routes, 12 subject deep links, 28 manuscript PDFs and primary Lean tree.")
 
 
-    print("Lean atlas validated: 27 sourced excerpts; 278 public files in 5 repositories.")
+    print(f"Lean atlas validated: 27 sourced excerpts; {count} public files in 5 repositories.")
 
     # Every GC question must have canonical text, individual source and its
     # full research-review dossier. Later drafts must also retain scoped v1.

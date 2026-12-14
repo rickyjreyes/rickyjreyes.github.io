@@ -7,7 +7,11 @@ on:
       - "data/publications.json"
       - "data/publication_traceability.json"
       - "data/terminology_exact_phrase_audit.json"
-      - "overlap/overlap-data-*.js"
+      - "overlap/**"
+      - "scripts/build_static_overlap.mjs"
+      - "scripts/enrich_scholarly_metadata.py"
+      - "scripts/test_scholarly_metadata.py"
+      - "data/publication_pdfs.json"
       - "scripts/build_scholar_site.py"
       - "scripts/patch_repository_publications.py"
       - "scripts/build_equation_explorer.py"
@@ -51,7 +55,11 @@ on:
       - "data/publications.json"
       - "data/publication_traceability.json"
       - "data/terminology_exact_phrase_audit.json"
-      - "overlap/overlap-data-*.js"
+      - "overlap/**"
+      - "scripts/build_static_overlap.mjs"
+      - "scripts/enrich_scholarly_metadata.py"
+      - "scripts/test_scholarly_metadata.py"
+      - "data/publication_pdfs.json"
       - "scripts/build_scholar_site.py"
       - "scripts/patch_repository_publications.py"
       - "scripts/build_equation_explorer.py"
@@ -196,6 +204,16 @@ jobs:
       - name: Strengthen chronology-first convergence metadata
         run: python scripts/strengthen_convergence_metadata.py
 
+      - name: Render complete crawler-readable overlap inventory
+        run: |
+          node scripts/build_static_overlap.mjs
+          node scripts/build_static_overlap.mjs --check
+
+      - name: Mirror verified DOI PDFs and enrich scholarly discovery
+        run: |
+          python scripts/test_scholarly_metadata.py
+          python scripts/enrich_scholarly_metadata.py --fetch
+
       - name: Validate cross-layer registry and publication traceability
         run: python scripts/validate_registry_sync.py
 
@@ -219,6 +237,8 @@ jobs:
             tools/glossary/terminology-priority.js
             overlap/index.html
             publications/*.html
+            publications/*.pdf
+            data/publication_pdfs.json
             researcher/index.html
             tools/glossary/all-terms.js
 
