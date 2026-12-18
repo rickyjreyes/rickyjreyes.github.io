@@ -50,84 +50,7 @@
       <p class="hero-lede">A chronology-first record of later research, observations, and institutional responses related to the Richard J. Reyes Wave Confinement Theory and Recursive AI Drift research programs.</p>
 
       <p><a href="../priority/#prediction-matches">Explore the 60-row claim-to-finding chronology, including the original Reyes sources and evidence classifications.</a></p>
-      <section class="feature-direct-adoption" id="featured-2611-03459" aria-labelledby="feature-direct-title">
-        <div class="feature-direct-topline">
-          <span class="pill rel-independent">POST-DATE CONVERGENCE</span>
-          <span class="feature-direct-eyebrow">Exact operator cross-match · November 2026</span>
-          <span class="feature-direct-score">8.7 <small>/ 10</small></span>
-        </div>
-        <h2 id="feature-direct-title">Aberration stabilized light bullets in normal dispersion injected Kerr resonators</h2>
-        <p class="feature-direct-meta"><time datetime="2026-11-02">November 2, 2026</time> · <span title="Yannick Fleck, Thomas G. Seidel, Jesús Yelo-Sarrión, Julien Javaloyes, Svetlana V. Gurevich">Fleck et al.</span></p>
-
-        <section class="light-bullet-lean-crossmatch" id="light-bullet-lean-crossmatch" aria-labelledby="light-bullet-lean-title">
-          <div class="spotlight-match-head">
-            <h3 id="light-bullet-lean-title">Exact shared operator: <span class="math-typeset">\( \Delta^{2} \)</span></h3>
-            <span>Same biharmonic term, different full equations</span>
-          </div>
-          <div class="spotlight-compare" aria-label="Fleck optical operator compared to Reyes Lean-certified operator">
-            <div class="spotlight-compare-side">
-              <span>FLECK ET AL. · OPTICAL CAVITY</span>
-              <div class="math-typeset">\( \displaystyle \mathrm{i}B\Delta_{\perp}E+\mathrm{i}S\Delta_{\perp}^{2}E \)</div>
-            </div>
-            <div class="spotlight-compare-side">
-              <span>REYES · E57 LEAN PROOF</span>
-              <div class="math-typeset">\( \displaystyle (\Delta+k_*^{2})^{2}=\Delta^{2}+2k_*^{2}\Delta+k_*^{4} \)</div>
-            </div>
-          </div>
-          <div class="spotlight-proofline">
-            <strong>Exact fourth-order correspondence</strong>
-            <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E57Certification.lean#L52" target="_blank" rel="noopener noreferrer">E57 operator theorem ↗</a>
-            <a href="https://github.com/rickyjreyes/wct-lean/blob/main/WCTLean/Models/BandPass.lean#L72" target="_blank" rel="noopener noreferrer">wct-lean quartic identity ↗</a>
-          </div>
-
-          <div class="spotlight-findings" aria-label="Two supporting comparison results">
-            <div class="spotlight-finding">
-              <span>FORMAL SPECTRAL RESULT · E61</span>
-              <div class="spotlight-finding-equation math-typeset">\( \displaystyle \sigma(L_r)=(-\infty,r],\;\|e^{tL_r}\|=e^{rt} \)</div>
-              <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E61Certification.lean#L51" target="_blank" rel="noopener noreferrer">Lean theorem ↗</a>
-            </div>
-            <div class="spotlight-finding">
-              <span>INDEPENDENT NUMERICAL RESULT · FLECK</span>
-              <div class="spotlight-finding-equation math-typeset">\( \displaystyle \Delta I\propto|S|^{1/4} \)</div>
-              <a href="https://arxiv.org/html/2611.03459v1" target="_blank" rel="noopener noreferrer">2D numerical scaling, Fig. 7 ↗</a>
-            </div>
-          </div>
-
-          <details class="spotlight-details" id="light-bullet-proof-details">
-            <summary><span>Full comparison, Lean proofs and model limits</span><span aria-hidden="true">+</span></summary>
-            <div class="spotlight-details-body">
-              <div class="spotlight-detail-row">
-                <strong>E57 · Fourth-order operator</strong>
-                <p>The Lean proof establishes the exact expansion on Schwartz functions, its Fourier multiplier <span class="math-typeset">\( (|\xi|^{2}-k_*^{2})^{2} \)</span>, and the associated self-adjoint, nonnegative shell-damping operator.</p>
-                <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E57Certification.lean#L59" target="_blank" rel="noopener noreferrer">E57 Fourier symbol ↗</a>
-              </div>
-              <div class="spotlight-detail-row">
-                <strong>E61 · Linear spectral theory</strong>
-                <p>For <span class="math-typeset">\( L_r=rI-a(\Delta+k_*^{2})^{2} \)</span> on <span class="math-typeset">\( L^2(\mathbb{R}^{d}) \)</span>, <span class="math-typeset">\(d\geq1,\;a>0,\;k_*>0\)</span>, E61 proves the spectrum and semigroup norm for <span class="math-typeset">\(t\geq0\)</span>. The linear stability threshold is <span class="math-typeset">\(r=0\)</span>.</p>
-                <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E61Certification.lean#L73" target="_blank" rel="noopener noreferrer">E61 stability regimes ↗</a>
-              </div>
-              <div class="spotlight-detail-row">
-                <strong>Fleck et al. · Physical-model evidence</strong>
-                <p>Section III, Figure 7 reports a two-dimensional numerical scaling of localized excess intensity proportional to <span class="math-typeset">\( |S|^{1/4} \)</span> as the fourth-order aberration approaches zero, not a measured three-dimensional exponent.</p>
-              </div>
-              <div class="spotlight-detail-row">
-                <strong>Related F01 and geometry results</strong>
-                <p>F01 proves 2D minimizing-state compactness and orbital stability. R07 establishes a related finite-band selector, not the complete optical PDE.</p>
-                <div class="spotlight-detail-links">
-                  <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/WholeSpaceMinimizers.lean#L1457" target="_blank" rel="noopener noreferrer">F01 compactness ↗</a>
-                  <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/OrbitalStability.lean#L256" target="_blank" rel="noopener noreferrer">F01 orbital stability ↗</a>
-                  <a href="https://github.com/rickyjreyes/geometry_of_resonance/blob/main/lean/ReleaseProofs/R07_PhaseFlux.lean#L10" target="_blank" rel="noopener noreferrer">R07 band selection ↗</a>
-                </div>
-              </div>
-              <p class="spotlight-model-limit"><strong>Scope.</strong> E57/E61 concern related linear fourth-order operators; F01 is conservative and 2D cubic–quintic. Fleck et al. model a driven, dissipative 3D Kerr cavity. No full-PDE or nonlinear stability-theorem transfer is asserted.</p>
-            </div>
-          </details>
-        </section>
-        <nav class="feature-direct-actions" aria-label="Publication and ledger links">
-          <a class="feature-direct-primary" href="https://arxiv.org/abs/2611.03459" target="_blank" rel="noopener noreferrer">Original paper ↗</a>
-          <a href="?track=physics&amp;q=2611.03459#complete-ledger">Full registry record ↗</a>
-        </nav>
-      </section>
+      
 
       <div class="reference-records" aria-label="Reyes reference records">
         <article class="reference-record">
@@ -239,6 +162,85 @@
           <div class="controls"><input id="q-track" type="search" placeholder="Filter by title, author, DOI, source, or relationship…" aria-label="Filter selected research records"><select id="min-track" aria-label="Minimum overlap score"><option value="0">All scores</option><option value="9.5">9.5+</option><option value="9">9.0+</option><option value="8">8.0+</option><option value="7">7.0+</option><option value="6">6.0+</option></select><select id="sort-track" aria-label="Sort selected research records"><option value="score">Sort: overlap score</option><option value="date">Sort: newest dated first</option></select></div>
           <div class="table-wrap"><table><thead><tr><th>#</th><th>External work</th><th>Authors</th><th>DOI / permanent ID</th><th>Date</th><th>Overlap Score</th><th>Relationship</th></tr></thead><tbody id="track-body"></tbody></table></div>
         </section>
+<section class="section verified-section" id="formal-correspondence-ranking" aria-labelledby="formal-ranking-title"><h3 id="formal-ranking-title">Selected mathematical correspondences, ranked by documented formal evidence</h3><p>Provisional editorial ordering of selected cases, not a registry-wide adoption ranking. The pinned bridges in wct-adoption establish partial or conditional correspondences, not full physical equivalence or direct adoption. <a href="https://github.com/rickyjreyes/wct-adoption/blob/main/STATUS.md">Verification status</a> · <a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/Bridges.md">Bridge manuscript</a>.</p><div class="table-wrap"><table><thead><tr><th>#</th><th>External work</th><th>Verified scope</th><th>Evidence</th></tr></thead><tbody><tr><td>1</td><td>Charged-Lepton Koide Geometry from a Green-Dressed Compact Family Cycle</td><td>Pinned scalar quotient equivalence; partial model</td><td><a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/WCT-07.md">Comparison</a></td></tr><tr><td>2</td><td>Engineering the winding number of a toroidal Bose condensate by accelerating dark solitons</td><td>Pinned additive closure map; partial model</td><td><a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/WCT-06.md">Comparison</a></td></tr><tr><td>3</td><td>Aberration stabilized light bullets in normal dispersion injected Kerr resonators</td><td>Exact shared biharmonic operator; different full equations</td><td><a href="#featured-2611-03459">Comparison</a></td></tr><tr><td>4</td><td>Emergence of giant vortices under nonlinear rotation with attractive interactions in a toroidal condensate</td><td>Partial reduced-model formalization</td><td><a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/WCT-02.md">Comparison</a></td></tr><tr><td>5</td><td>Time domain Stokes mechanism of pair correlated k gap solitons in nonlinear photonic time crystal slabs</td><td>Partial reduced-model formalization</td><td><a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/WCT-10.md">Comparison</a></td></tr><tr><td>6</td><td>Quasiparticle modes across soliton transition with density-dependent gauge field</td><td>Partial reduced-model formalization</td><td><a href="https://github.com/rickyjreyes/wct-adoption/blob/main/Papers/WCT-05.md">Comparison</a></td></tr></tbody></table></div></section>
+<section class="feature-direct-adoption" id="featured-2611-03459" aria-labelledby="feature-direct-title">
+        <div class="feature-direct-topline">
+          <span class="pill rel-independent">POST-DATE CONVERGENCE</span>
+          <span class="feature-direct-eyebrow">Exact operator cross-match · November 2026</span>
+          <span class="feature-direct-score">8.7 <small>/ 10</small></span>
+        </div>
+        <h2 id="feature-direct-title">Aberration stabilized light bullets in normal dispersion injected Kerr resonators</h2>
+        <p class="feature-direct-meta"><time datetime="2026-11-02">November 2, 2026</time> · <span title="Yannick Fleck, Thomas G. Seidel, Jesús Yelo-Sarrión, Julien Javaloyes, Svetlana V. Gurevich">Fleck et al.</span></p>
+
+        <section class="light-bullet-lean-crossmatch" id="light-bullet-lean-crossmatch" aria-labelledby="light-bullet-lean-title">
+          <div class="spotlight-match-head">
+            <h3 id="light-bullet-lean-title">Exact shared operator: <span class="math-typeset">\( \Delta^{2} \)</span></h3>
+            <span>Same biharmonic term, different full equations</span>
+          </div>
+          <div class="spotlight-compare" aria-label="Fleck optical operator compared to Reyes Lean-certified operator">
+            <div class="spotlight-compare-side">
+              <span>FLECK ET AL. · OPTICAL CAVITY</span>
+              <div class="math-typeset">\( \displaystyle \mathrm{i}B\Delta_{\perp}E+\mathrm{i}S\Delta_{\perp}^{2}E \)</div>
+            </div>
+            <div class="spotlight-compare-side">
+              <span>REYES · E57 LEAN PROOF</span>
+              <div class="math-typeset">\( \displaystyle (\Delta+k_*^{2})^{2}=\Delta^{2}+2k_*^{2}\Delta+k_*^{4} \)</div>
+            </div>
+          </div>
+          <div class="spotlight-proofline">
+            <strong>Exact fourth-order correspondence</strong>
+            <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E57Certification.lean#L52" target="_blank" rel="noopener noreferrer">E57 operator theorem ↗</a>
+            <a href="https://github.com/rickyjreyes/wct-lean/blob/main/WCTLean/Models/BandPass.lean#L72" target="_blank" rel="noopener noreferrer">wct-lean quartic identity ↗</a>
+          </div>
+
+          <div class="spotlight-findings" aria-label="Two supporting comparison results">
+            <div class="spotlight-finding">
+              <span>FORMAL SPECTRAL RESULT · E61</span>
+              <div class="spotlight-finding-equation math-typeset">\( \displaystyle \sigma(L_r)=(-\infty,r],\;\|e^{tL_r}\|=e^{rt} \)</div>
+              <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E61Certification.lean#L51" target="_blank" rel="noopener noreferrer">Lean theorem ↗</a>
+            </div>
+            <div class="spotlight-finding">
+              <span>INDEPENDENT NUMERICAL RESULT · FLECK</span>
+              <div class="spotlight-finding-equation math-typeset">\( \displaystyle \Delta I\propto|S|^{1/4} \)</div>
+              <a href="https://arxiv.org/html/2611.03459v1" target="_blank" rel="noopener noreferrer">2D numerical scaling, Fig. 7 ↗</a>
+            </div>
+          </div>
+
+          <details class="spotlight-details" id="light-bullet-proof-details">
+            <summary><span>Full comparison, Lean proofs and model limits</span><span aria-hidden="true">+</span></summary>
+            <div class="spotlight-details-body">
+              <div class="spotlight-detail-row">
+                <strong>E57 · Fourth-order operator</strong>
+                <p>The Lean proof establishes the exact expansion on Schwartz functions, its Fourier multiplier <span class="math-typeset">\( (|\xi|^{2}-k_*^{2})^{2} \)</span>, and the associated self-adjoint, nonnegative shell-damping operator.</p>
+                <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E57Certification.lean#L59" target="_blank" rel="noopener noreferrer">E57 Fourier symbol ↗</a>
+              </div>
+              <div class="spotlight-detail-row">
+                <strong>E61 · Linear spectral theory</strong>
+                <p>For <span class="math-typeset">\( L_r=rI-a(\Delta+k_*^{2})^{2} \)</span> on <span class="math-typeset">\( L^2(\mathbb{R}^{d}) \)</span>, <span class="math-typeset">\(d\geq1,\;a>0,\;k_*>0\)</span>, E61 proves the spectrum and semigroup norm for <span class="math-typeset">\(t\geq0\)</span>. The linear stability threshold is <span class="math-typeset">\(r=0\)</span>.</p>
+                <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/E61Certification.lean#L73" target="_blank" rel="noopener noreferrer">E61 stability regimes ↗</a>
+              </div>
+              <div class="spotlight-detail-row">
+                <strong>Fleck et al. · Physical-model evidence</strong>
+                <p>Section III, Figure 7 reports a two-dimensional numerical scaling of localized excess intensity proportional to <span class="math-typeset">\( |S|^{1/4} \)</span> as the fourth-order aberration approaches zero, not a measured three-dimensional exponent.</p>
+              </div>
+              <div class="spotlight-detail-row">
+                <strong>Related F01 and geometry results</strong>
+                <p>F01 proves 2D minimizing-state compactness and orbital stability. R07 establishes a related finite-band selector, not the complete optical PDE.</p>
+                <div class="spotlight-detail-links">
+                  <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/WholeSpaceMinimizers.lean#L1457" target="_blank" rel="noopener noreferrer">F01 compactness ↗</a>
+                  <a href="https://github.com/rickyjreyes/math/blob/main/lean/MathProofs/OrbitalStability.lean#L256" target="_blank" rel="noopener noreferrer">F01 orbital stability ↗</a>
+                  <a href="https://github.com/rickyjreyes/geometry_of_resonance/blob/main/lean/ReleaseProofs/R07_PhaseFlux.lean#L10" target="_blank" rel="noopener noreferrer">R07 band selection ↗</a>
+                </div>
+              </div>
+              <p class="spotlight-model-limit"><strong>Scope.</strong> E57/E61 concern related linear fourth-order operators; F01 is conservative and 2D cubic–quintic. Fleck et al. model a driven, dissipative 3D Kerr cavity. No full-PDE or nonlinear stability-theorem transfer is asserted.</p>
+            </div>
+          </details>
+        </section>
+        <nav class="feature-direct-actions" aria-label="Publication and ledger links">
+          <a class="feature-direct-primary" href="https://arxiv.org/abs/2611.03459" target="_blank" rel="noopener noreferrer">Original paper ↗</a>
+          <a href="?track=physics&amp;q=2611.03459#complete-ledger">Full registry record ↗</a>
+        </nav>
+      </section>
 
 
       </div>
