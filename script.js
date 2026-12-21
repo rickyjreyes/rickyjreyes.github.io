@@ -11,166 +11,74 @@
   document.querySelectorAll('.orientation-grid li,.branch-card,.release-card,.object-card,.source-card').forEach(card=>{const link=card.querySelector('a[href]');if(!link)return;card.classList.add('clickable-card');card.tabIndex=0;card.setAttribute('role','link');card.setAttribute('aria-label',link.getAttribute('aria-label')||link.textContent.trim());const open=()=>link.target==='_blank'?window.open(link.href,'_blank','noopener,noreferrer'):location.href=link.href;card.addEventListener('click',e=>{if(!e.target.closest('a,button,input,select,textarea,summary'))open();});card.addEventListener('keydown',e=>{if(e.target!==card||!['Enter',' '].includes(e.key))return;e.preventDefault();open();});});
 
   const field=document.querySelector('.field-visual');if(!field)return;
-  const stages = [
-    ['Transport', 'Wave transport', 'Waves cross the field', 'Follow the moving crests. Where waves overlap, they reinforce or cancel one another.'],
-    ['Selection', 'Finite-k selection', 'A preferred spacing emerges', 'The model favors a band of nonzero wavenumbers k. The spacing between neighboring crests represents the selected wavelength.'],
-    ['Curvature', 'Curvature feedback', 'The wavefronts bend', 'In WCT, the field’s shape affects how waves propagate. The bending contours illustrate this proposed feedback.'],
-    ['Locking', 'Phase locking', 'A localized mode persists', 'When the waves maintain fixed phase relationships, their interference can sustain a standing pattern around the center, labeled ψ.']
-  ];
-  const style = document.createElement('style');
-  style.textContent = `
-    .wct-wrap{width:min(100%,540px);min-width:0;align-self:center;justify-self:center;background:#071322;color:#edf8ff;border:1px solid #294056;border-radius:22px;overflow:hidden;box-shadow:0 20px 60px #02081244}
-    .wct-wrap .field-visual.wct-field{width:100%;aspect-ratio:1.42;border:0;border-radius:0;box-shadow:none;overflow:hidden;background:radial-gradient(ellipse,#103454,#050f1d 74%)}
-    .wct-field.field-visual:before,.wct-field.field-visual:after{content:none}
-    .wct-field canvas{position:absolute;inset:0;width:100%;height:100%}
-    .wct-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:#050f1d}
-    .wct-bar span,.wct-tabs small{font:600 11px monospace;letter-spacing:.12em;text-transform:uppercase;color:#86dfff}
-    .wct-wrap button{cursor:pointer;font:600 clamp(11px,1vw,13px) system-ui;color:#b6cadd;background:transparent;border:0;min-height:44px}
-    .wct-wrap button:focus-visible{outline:2px solid white;outline-offset:-4px}
-    .wct-wrap button:hover{color:white;background:#16324a}
-    .wct-bar button{border:1px solid #304861;border-radius:24px;min-width:86px}
-    .wct-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #23394c}
-    .wct-tabs button{padding:10px 0 12px;display:grid;gap:4px;place-items:center}
-    .wct-tabs small{color:inherit}
-    .wct-tabs button[aria-pressed=true]{background:#10324a;color:#94eeff;box-shadow:inset 0 2px #68e1ff}
-    .wct-copy{padding:20px 5% 10px;min-height:158px}
-    .wct-wrap .wct-copy h2{font:600 clamp(20px,2vw,25px)/1.2 system-ui;letter-spacing:-.025em;color:white;margin:0 0 9px}
-    .wct-wrap .wct-copy p{font:15px/1.5 system-ui;margin:0;color:#c2d6e7}
-    .wct-wrap .wct-note{display:block;background:none;padding:4px 5% 18px;margin:0;border:0;font:12px/1.5 system-ui;color:#94aabe}
-    @media(max-width:480px){.wct-copy{min-height:192px}.wct-wrap .field-visual.wct-field{aspect-ratio:1.17}}
-    @media(max-width:350px){.wct-tabs{grid-template-columns:1fr 1fr}}
-  `;
-  document.head.append(style);
-  const wrap = document.createElement('div');
-  wrap.className = 'wct-wrap';
-  field.before(wrap);
-  wrap.innerHTML = `
-    <div class="wct-bar"><span>WCT / Field dynamics</span><button type="button"></button></div>
-    <div class="wct-tabs" role="group" aria-label="Select a stage to pause here">
-      ${stages.map(([label,name],i)=>`<button type="button" aria-label="${name}"><small>0${i+1}</small>${label}</button>`).join('')}
-    </div>
-    <div class="wct-copy"><h2></h2><p></p></div>
-    <footer class="wct-note">Conceptual illustration of WCT. No simulation or measured data.</div>`;
-  const bar = wrap.firstElementChild;
-  bar.after(field);
-  field.className = 'field-visual wct-field';
-  field.setAttribute('role','img');
-  field.innerHTML = '<canvas aria-hidden="true"></canvas>';
-  const canvas = field.firstElementChild;
-  const ctx = canvas.getContext('2d');
-  const toggle = bar.querySelector('button');
-  const tabs = wrap.querySelectorAll('.wct-tabs button');
-  const copy = wrap.querySelector('.wct-copy');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = !motion.matches, visible = true, index = 0, elapsed = 0, time = 0;
-  let frame, last;
-  const {sin,cos,PI} = Math;
+  const concepts={overview:['Interactive WCT field map','Distributed field → localized mode','Hover, focus, or tap a label to isolate each stage of the proposed confinement sequence.'],transport:['01 · Wave transport','Energy and phase remain field-distributed','Multiple propagating components carry phase and energy before persistent localized structure appears.'],band:['02 · Finite-k selection','A preferred spectral band organizes scale','Compatible wavenumbers are emphasized while unrestricted long- and short-scale growth is suppressed in the WCT proposal.'],curvature:['03 · Curvature feedback','Field geometry feeds back on localization','The selected mode changes its effective structural curvature, which reshapes and tightens the evolving pattern.'],lock:['04 · Phase locking','Coherent phase closes into a persistent mode','Compatible phases organize into the localized standing-wave structure represented by the central ψ mode.']};
+  const style=document.createElement('style');style.textContent=`
+    .wct-wrap{width:min(100%,560px);justify-self:end;align-self:center;display:grid;gap:16px}.field-visual.wct-field{width:100%;justify-self:auto;overflow:hidden;isolation:isolate;border-radius:46% 54% 51% 49%/52% 46% 54% 48%;background:rgba(4,10,18,.72);box-shadow:inset 0 0 120px rgba(103,212,255,.055),var(--shadow)}.field-visual.wct-field:before,.field-visual.wct-field:after{content:none!important}
+    .wct-canvas,.wct-svg,.wct-vignette{position:absolute;inset:0;width:100%;height:100%}.wct-canvas{z-index:0;opacity:1;filter:saturate(1.12) contrast(1.08);transition:opacity .14s,filter .14s}.wct-vignette{z-index:1;pointer-events:none;background:radial-gradient(circle,transparent 0 29%,rgba(4,10,18,.035) 50%,rgba(4,10,18,.61) 100%)}.wct-svg{z-index:2;pointer-events:none;overflow:visible}
+    .wct-flow,.wct-band,.wct-shell,.wct-core{transition:opacity .14s,transform .14s,filter .14s,stroke-width .14s}.wct-flow{fill:none;stroke:#67d4ff;stroke-width:1.15;stroke-linecap:round;stroke-dasharray:3 11;opacity:.33;vector-effect:non-scaling-stroke}.wct-band{fill:none;stroke:#8b7cff;stroke-width:.9;stroke-dasharray:2 8;opacity:.16;transform-origin:240px 240px;vector-effect:non-scaling-stroke}.wct-shell{fill:none;stroke:#b6ffda;stroke-width:1.25;opacity:.42;transform-origin:240px 240px;vector-effect:non-scaling-stroke}.wct-shell.outer{stroke-dasharray:2 7;opacity:.22}
+    .wct-core{position:absolute;left:50%;top:50%;z-index:4;width:148px;transform:translate(-50%,-50%);text-align:center;pointer-events:none;text-shadow:0 0 20px #040a12,0 0 34px rgba(103,212,255,.32)}.wct-core strong{display:block;color:#b9edff;font:500 clamp(2.5rem,7vw,3.8rem)/.95 Georgia,serif}.wct-core span{display:block;margin-top:8px;color:rgba(233,240,246,.72);font-size:.61rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    .wct-hotspot{position:absolute;z-index:6;width:30px;height:30px;padding:0;display:grid;place-items:center;color:rgba(233,240,246,.76);border:1px solid rgba(170,201,225,.3);border-radius:50%;background:rgba(4,10,18,.7);font-size:.64rem;font-weight:800;cursor:pointer;backdrop-filter:blur(8px);transition:.12s}.wct-hotspot:hover,.wct-hotspot:focus-visible,.wct-hotspot[aria-pressed=true]{color:#06111b;background:#b6ffda;border-color:#b6ffda;transform:scale(1.08);outline:0}.wct-hotspot[data-concept=transport]{top:18%;left:13%}.wct-hotspot[data-concept=band]{top:13%;right:18%}.wct-hotspot[data-concept=curvature]{right:9%;bottom:24%}.wct-hotspot[data-concept=lock]{left:18%;bottom:14%}
+    .wct-panel{display:grid;gap:11px;padding:14px;border:1px solid rgba(170,201,225,.15);border-radius:15px;background:rgba(4,10,18,.58);backdrop-filter:blur(14px)}.wct-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.wct-tab{min-height:40px;padding:7px 6px;color:var(--muted-2);border:1px solid rgba(170,201,225,.13);border-radius:8px;background:rgba(255,255,255,.02);font-size:.6rem;font-weight:800;letter-spacing:.05em;line-height:1.25;text-transform:uppercase;cursor:pointer;transition:.12s}.wct-tab:hover,.wct-tab:focus-visible,.wct-tab[aria-pressed=true]{color:var(--text);border-color:rgba(103,212,255,.45);background:rgba(103,212,255,.08);transform:translateY(-1px);outline:0}
+    .wct-copy{min-height:88px;display:grid;align-content:start;gap:3px}.wct-kicker,.wct-title,.wct-description,.wct-note{margin:0}.wct-kicker{color:var(--accent);font-size:.61rem;font-weight:850;letter-spacing:.11em;text-transform:uppercase}.wct-title{color:var(--text);font:500 1.06rem/1.25 Georgia,serif}.wct-description{color:var(--muted-2);font-size:.75rem;line-height:1.48}.wct-note{color:rgba(113,134,154,.72);font-size:.6rem}
+    .wct-field[data-active=transport] .wct-flow{opacity:.95;stroke-width:2;filter:drop-shadow(0 0 4px #67d4ff)}.wct-field[data-active=transport] .wct-band,.wct-field[data-active=transport] .wct-shell{opacity:.08}.wct-field[data-active=band] .wct-band{opacity:.9;stroke-width:1.8;filter:drop-shadow(0 0 5px #8b7cff)}.wct-field[data-active=band] .wct-flow,.wct-field[data-active=band] .wct-shell{opacity:.08}.wct-field[data-active=curvature] .wct-shell{opacity:.95;stroke-width:2.1;filter:drop-shadow(0 0 6px #b6ffda)}.wct-field[data-active=curvature] .wct-flow,.wct-field[data-active=curvature] .wct-band{opacity:.08}.wct-field[data-active=lock] .wct-core{transform:translate(-50%,-50%) scale(1.08);filter:drop-shadow(0 0 12px rgba(103,212,255,.5))}.wct-field[data-active=lock] .wct-shell{opacity:.75;stroke-width:1.8}.wct-field[data-active=lock] .wct-flow,.wct-field[data-active=lock] .wct-band{opacity:.07}.wct-field[data-active]:not([data-active=overview]) .wct-canvas{opacity:.9;filter:saturate(1.02) contrast(1.1) brightness(.92)}
+    .wct-flow{animation:wctFlux 7s linear infinite}.wct-flow:nth-of-type(2n){animation-duration:9s;animation-direction:reverse}.wct-band{animation:wctBand 8s ease-in-out infinite}.wct-shell{animation:wctLock 5.5s ease-in-out infinite}@keyframes wctFlux{to{stroke-dashoffset:-84}}@keyframes wctBand{50%{transform:scale(1.025)}}@keyframes wctLock{0%,100%{transform:scale(.985)}50%{transform:scale(1.025)}}
+    .wct-field[data-active=overview][data-autoplay-step=transport] .wct-flow{opacity:.83;stroke-width:1.8}
+    .wct-field[data-active=overview][data-autoplay-step=band] .wct-band{opacity:.8;stroke-width:1.6}
+    .wct-field[data-active=overview][data-autoplay-step=curvature] .wct-shell{opacity:.85;stroke-width:1.9}
+    .wct-field[data-active=overview][data-autoplay-step=lock] .wct-core{filter:drop-shadow(0 0 11px rgba(103,212,255,.45))}
+    @media(max-width:1180px){.wct-wrap{width:min(100%,540px)}}@media(max-width:980px){.wct-wrap{justify-self:center}}@media(max-width:560px){.wct-wrap{width:100%;gap:12px}.wct-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wct-copy{min-height:102px}.wct-panel{padding:12px}}`;
+  document.head.appendChild(style);
 
-  // Project a family of curves into the viewport. All units are illustrative.
-  function draw(){
-    if(!ctx) return;
-    const w=canvas.width, h=canvas.height, scale=Math.min(h/360,w/404);
-    ctx.setTransform(scale,0,0,scale,w/2,h/2);
-    const edge=w/(2*scale);
-    ctx.clearRect(-edge,-h/(2*scale),2*edge,h/scale);
-    ctx.fillStyle='#86ceff35';
-    for(let x=-260;x<=260;x+=20)
-      for(let y=-160;y<=160;y+=20) ctx.fillRect(x,y,1,1);
-    ctx.globalCompositeOperation='lighter';
-    for(let j=0;j<72;j++){
-      const v=j/71, side=j<36?-1:1;
-      const u=(j%36)/35;
-      ctx.beginPath();
-      for(let i=0;i<=256;i++){
-        const a=i*PI/128;
-        let x,y;
-        if(index===0){
-          x=(i/128-1)*edge;
-          y=side*(x*.30+44*sin(x*.028-side*time*1.65+u*1.9)+70*(u-.5));
-        }else{
-          let r;
-          if(index===1){
-            r=32+Math.floor(j/12)*25+(j%12)*.86+3*sin(time*1.6);
-          }else if(index===2){
-            r=44+v*100+(10+13*v)*sin(3*a-time+v*5)+9*cos(2*a+time);
-          }else{
-            r=80+36*cos(2*a+v*2*PI)+7*sin(4*a)*cos(time*2);
-          }
-          x=1.16*r*cos(a);
-          y=r*sin(a);
-        }
-        ctx.lineTo(x,y);
-      }
-      ctx.strokeStyle=side<0?'#33bcff':'#956dff';
-      ctx.globalAlpha=.17+.35*Math.pow(cos(v*PI*6-time*.75),8);
-      ctx.lineWidth=j%12===0?1.5:.7;
-      ctx.stroke();
-    }
-    ctx.globalAlpha=1;
-    ctx.globalCompositeOperation='source-over';
-    if(index===3){
-      ctx.fillStyle='#ebfaff';
-      ctx.font='italic 44px Georgia';
-      ctx.textAlign='center';
-      ctx.fillText('ψ',0,10);
-    }
-  }
+  const wrap=document.createElement('div');wrap.className='wct-wrap';field.before(wrap);wrap.appendChild(field);field.className='field-visual wct-field';field.dataset.active='overview';field.setAttribute('aria-label','Interactive finite-band wave field converging into a localized curvature-locked mode');
+  field.innerHTML=`<canvas class="wct-canvas" aria-hidden="true"></canvas><div class="wct-vignette" aria-hidden="true"></div><svg class="wct-svg" viewBox="0 0 480 480" aria-hidden="true"><path class="wct-flow" d="M-18 158C86 132 121 238 236 239"/><path class="wct-flow" d="M34 390C102 331 151 315 236 243"/><path class="wct-flow" d="M145-18C161 92 198 147 239 236"/><path class="wct-flow" d="M493 99C389 122 332 184 244 238"/><path class="wct-flow" d="M501 355C392 340 332 290 244 243"/><path class="wct-flow" d="M330 500C309 382 282 316 243 245"/><circle class="wct-band" cx="240" cy="240" r="145"/><circle class="wct-band" cx="240" cy="240" r="117"/><circle class="wct-band" cx="240" cy="240" r="92"/><path class="wct-shell outer" d="M240 160C286 158 323 195 322 239C321 286 286 321 240 321C194 322 158 286 159 240C160 195 194 161 240 160Z"/><path class="wct-shell" d="M240 187C270 184 296 208 295 239C296 270 271 296 240 294C209 297 184 270 186 240C184 208 210 186 240 187Z"/></svg><div class="wct-core" aria-hidden="true"><strong>ψ</strong><span>localized mode</span></div><button class="wct-hotspot" type="button" data-concept="transport" aria-label="Wave transport" aria-pressed="false">1</button><button class="wct-hotspot" type="button" data-concept="band" aria-label="Finite-k selection" aria-pressed="false">2</button><button class="wct-hotspot" type="button" data-concept="curvature" aria-label="Curvature feedback" aria-pressed="false">3</button><button class="wct-hotspot" type="button" data-concept="lock" aria-label="Phase locking" aria-pressed="false">4</button>`;
+  const panel=document.createElement('div');panel.className='wct-panel';panel.innerHTML=`<div class="wct-tabs" aria-label="WCT field concepts"><button class="wct-tab" data-concept="transport" type="button" aria-pressed="false">Wave transport</button><button class="wct-tab" data-concept="band" type="button" aria-pressed="false">Finite-k selection</button><button class="wct-tab" data-concept="curvature" type="button" aria-pressed="false">Curvature feedback</button><button class="wct-tab" data-concept="lock" type="button" aria-pressed="false">Phase locking</button></div><div class="wct-copy" aria-live="polite"><p class="wct-kicker"></p><h2 class="wct-title"></h2><p class="wct-description"></p></div><p class="wct-note">Illustrative staged field dynamics, GPU-rendered in real time; not a numerical simulation or empirical result.</p>`;wrap.appendChild(panel);
 
-  function resize(){
-    const ratio=Math.min(devicePixelRatio,2);
-    canvas.width=Math.max(1,Math.round(field.clientWidth*ratio));
-    canvas.height=Math.max(1,Math.round(field.clientHeight*ratio));
-    draw();
-  }
-  function display(){
-    const [,name,title,description]=stages[index];
-    field.setAttribute('aria-label',name+', '+title);
-    toggle.textContent=playing?'Ⅱ  Pause':'▶  Play';
-    tabs.forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===index)));
-    copy.setAttribute('aria-live',playing?'off':'polite');
-    copy.firstElementChild.textContent=title;
-    copy.lastElementChild.textContent=description;
-    draw();
-  }
-  function tick(now){
-    const dt=last===undefined?0:now-last;
-    if(last===undefined || dt>=32){
-      last=now;
-      elapsed+=dt;
-      time+=dt/1000;
-      if(elapsed>=7500){
-        elapsed=0;
-        index=(index+1)%stages.length;
-        display();
-      }else draw();
-    }
-    frame=requestAnimationFrame(tick);
-  }
-  function schedule(){
-    cancelAnimationFrame(frame);
-    last=undefined;
-    if(playing && visible && !document.hidden) frame=requestAnimationFrame(tick);
-  }
-  function setPlaying(value){
-    playing=value;
-    display();
-    schedule();
-  }
-  toggle.onclick=()=>setPlaying(!playing);
-  tabs.forEach((tab,i)=>tab.onclick=()=>{
-    index=i;
-    elapsed=0;
-    setPlaying(false);
-  });
-  motion.addEventListener('change',()=>{if(motion.matches)setPlaying(false)});
-  document.addEventListener('visibilitychange',schedule);
-  if('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{
-    visible=entry.isIntersecting;
-    schedule();
-  }).observe(field);
-  if('ResizeObserver' in window) new ResizeObserver(resize).observe(field);
-  else addEventListener('resize',resize);
-  resize();
-  display();
-  schedule();
+  const controls=wrap.querySelectorAll('[data-concept]'),kicker=panel.querySelector('.wct-kicker'),title=panel.querySelector('.wct-title'),description=panel.querySelector('.wct-description'),copy=panel.querySelector('.wct-copy');let pinned='overview',requestFieldRender=()=>{},displayedAutoplayStep=null;
+  // The GPU stays in overview/autoplay mode; only the labels, buttons and SVG emphasis
+  // follow the currently dominant mix. Never set field.dataset.active from autoplay.
+  const syncAutoplayStep=name=>{
+    if(pinned!=='overview'||field.dataset.active!=='overview'||displayedAutoplayStep===name)return;
+    displayedAutoplayStep=name;
+    field.dataset.autoplayStep=name;
+    [kicker.textContent,title.textContent,description.textContent]=concepts[name];
+    controls.forEach(control=>control.setAttribute('aria-pressed',String(control.dataset.concept===name)));
+    copy.setAttribute('aria-live','off'); // Avoid automatic screen-reader announcements every 3.1 seconds.
+  };
+  const show=(name,select=false)=>{
+    const selected=concepts[name]?name:'overview';
+    if(select)pinned=pinned===selected?'overview':selected; // Click the same step again to resume autoplay.
+    const active=select?pinned:selected;
+    field.dataset.active=active;
+    if(active==='overview')displayedAutoplayStep=null;
+    [kicker.textContent,title.textContent,description.textContent]=concepts[active];
+    controls.forEach(control=>control.setAttribute('aria-pressed',String(control.dataset.concept===pinned)));
+    copy.setAttribute('aria-live',active==='overview'?'off':'polite');
+    requestFieldRender();
+  };
+  controls.forEach(control=>{const name=control.dataset.concept;control.addEventListener('mouseenter',()=>show(name));control.addEventListener('focus',()=>show(name));control.addEventListener('mouseleave',()=>show(pinned));control.addEventListener('blur',()=>show(pinned));control.addEventListener('click',()=>show(name,true));});show('overview');
+
+  const canvas=field.querySelector('.wct-canvas');if(!canvas)return;const compact=matchMedia('(max-width:700px)').matches||matchMedia('(pointer:coarse)').matches,reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches,keys=['transport','band','curvature','lock'],mix={transport:1,band:0,curvature:0,lock:0};let lastMixTime=0;
+  const updateMix=(time,snap=false)=>{const target={transport:0,band:0,curvature:0,lock:0},active=field.dataset.active||'overview';if(active==='overview'){const stage=3.1,transition=.36,cycle=time%(stage*4),index=Math.floor(cycle/stage)%4,phase=cycle-index*stage;if(phase<stage-transition)target[keys[index]]=1;else{const q=Math.min(1,(phase-(stage-transition))/transition),blend=q*q*(3-2*q);target[keys[index]]=1-blend;target[keys[(index+1)%4]]=blend;}syncAutoplayStep(keys[(index+(phase>=stage-transition/2?1:0))%4]);}else if(target[active]!==undefined)target[active]=1;else target.transport=1;if(snap){keys.forEach(key=>mix[key]=target[key]);lastMixTime=time;return;}const dt=lastMixTime?Math.min(.08,Math.max(.001,time-lastMixTime)):1/60;lastMixTime=time;const alpha=1-Math.exp(-(active==='overview'?22:38)*dt);keys.forEach(key=>mix[key]+=(target[key]-mix[key])*alpha);};
+  const resizeCanvas=gl=>{const rect=field.getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,compact?1.35:1.8),width=Math.max(1,Math.round(rect.width*ratio)),height=Math.max(1,Math.round(rect.height*ratio));if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;if(gl)gl.viewport(0,0,width,height);}};
+  const createShader=(gl,type,source)=>{const shader=gl.createShader(type);gl.shaderSource(shader,source);gl.compileShader(shader);if(gl.getShaderParameter(shader,gl.COMPILE_STATUS))return shader;console.warn('WCT WebGL shader compile failed:',gl.getShaderInfoLog(shader));gl.deleteShader(shader);return null;};
+  const createProgram=(gl,vs,fs)=>{const v=createShader(gl,gl.VERTEX_SHADER,vs),f=createShader(gl,gl.FRAGMENT_SHADER,fs);if(!v||!f)return null;const program=gl.createProgram();gl.attachShader(program,v);gl.attachShader(program,f);gl.linkProgram(program);gl.deleteShader(v);gl.deleteShader(f);if(gl.getProgramParameter(program,gl.LINK_STATUS))return program;console.warn('WCT WebGL program link failed:',gl.getProgramInfoLog(program));gl.deleteProgram(program);return null;};
+
+  const gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:false,powerPreference:'high-performance'})||canvas.getContext('experimental-webgl',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:false});
+  if(!gl){canvas.style.background='radial-gradient(circle at 50% 50%,rgba(70,160,205,.45),rgba(10,35,58,.72) 34%,#040a12 78%)';return;}
+
+  const vertexSource=`attribute vec2 a_position;varying vec2 v_uv;void main(){v_uv=a_position*.5+.5;gl_Position=vec4(a_position,0.,1.);}`;
+  const fragmentSource=`precision highp float;varying vec2 v_uv;uniform vec2 u_resolution;uniform float u_time;uniform vec4 u_mix;
+float sat(float x){return clamp(x,0.,1.);}float tanhA(float x){float e=exp(-2.*clamp(x,-8.,8.));return(1.-e)/(1.+e);}
+float tf(vec2 p,float t){float s=0.;float d=.22;vec2 q=vec2(cos(d),sin(d)),n=vec2(-q.y,q.x);s+=sin(13.4*dot(p,q)-t*2.65)*(.48+.52*exp(-1.85*pow(dot(p,n),2.)));d=2.3143951024;q=vec2(cos(d),sin(d));n=vec2(-q.y,q.x);s+=sin(13.4*dot(p,q)-t*2.96+1.72)*(.48+.52*exp(-1.85*pow(dot(p,n),2.)));d=4.4087902048;q=vec2(cos(d),sin(d));n=vec2(-q.y,q.x);s+=sin(13.4*dot(p,q)-t*3.27+3.44)*(.48+.52*exp(-1.85*pow(dot(p,n),2.)));s/=3.;float c=.48*sin(9.8*(p.x+.72*p.y)+t*1.82)+.42*cos(18.6*(.67*p.x-p.y)-t*2.28);return s+.38*c;}
+float bf(vec2 p,float r,float t){float k=15.4,s=0.,d=.12;s+=cos(k*dot(p,vec2(cos(d),sin(d)))+.58*sin(t*.52));d=.9053981634;s+=cos(k*dot(p,vec2(cos(d),sin(d)))+.58*sin(t*.52+1.17));d=1.6907963268;s+=cos(k*dot(p,vec2(cos(d),sin(d)))+.58*sin(t*.52+2.34));d=2.4761944902;s+=cos(k*dot(p,vec2(cos(d),sin(d)))+.58*sin(t*.52+3.51));return s*.25+.22*cos(k*r-t*.44);}
+float cf(float r,float a,float t){float w=r+.13*r*r+.035*r*r*r,aw=1.22*sin(2.*a-t*.42)*(1.-.34*r)+.36*sin(3.*a+t*.31)*r;return sin(15.8*w-t*1.28+aw)+.38*cos(21.6*w+3.*a+t*.72);}float lf(float r,float a,float t){float s=sin(16.8*r+1.08*sin(2.*a))+.34*cos(23.4*r+3.*a);return s*(.88+.12*sin(t*1.18));}
+void main(){vec2 p=v_uv*2.-1.;p.y=-p.y;p.x*=u_resolution.x/max(u_resolution.y,1.);float r=length(p),a=atan(p.y,p.x),fade=sat((1.42-r)*2.45),ce=exp(-1.45*r*r),le=exp(-3.05*r*r);float tr=u_mix.x>.001?tf(p,u_time):0.,ba=u_mix.y>.001?bf(p,r,u_time):0.,cu=u_mix.z>.001?cf(r,a,u_time):0.,lo=u_mix.w>.001?lf(r,a,u_time):0.;float f=u_mix.x*1.05*tr+u_mix.y*1.34*ba+u_mix.z*1.46*ce*cu+u_mix.w*1.72*le*lo;float st=u_mix.x*.05+u_mix.y*.12+u_mix.z*.55*ce+u_mix.w*.95*le,crest=.5+.5*tanhA(f*1.12),amp=min(1.,abs(f)*.72+st*.24)*fade,nw=u_mix.x*.035+u_mix.y*.07+u_mix.z*.12*ce+u_mix.w*.2*le,node=exp(-26.*abs(f))*nw,pulse=1.+u_mix.x*.025*sin(u_time*1.9-r*5.5)+u_mix.y*.018*sin(u_time*.78)+u_mix.z*.035*sin(u_time*1.04-r*3.1)+u_mix.w*.055*sin(u_time*1.18),g=amp*pulse;vec3 col=vec3(4.+(90.+44.*(1.-crest))*g+88.*node,10.+(168.+50.*crest)*g+148.*node,18.+(222.+30.*crest)*g+135.*node)/255.;gl_FragColor=vec4(col,1.);}`;
+  const program=createProgram(gl,vertexSource,fragmentSource);if(!program){canvas.style.background='#040a12';return;}const pos=gl.getAttribLocation(program,'a_position'),timeLoc=gl.getUniformLocation(program,'u_time'),mixLoc=gl.getUniformLocation(program,'u_mix'),resLoc=gl.getUniformLocation(program,'u_resolution'),buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.useProgram(program);gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,2,gl.FLOAT,false,0,0);gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);
+
+  const start=performance.now();let frame=0,visible=true,running=false,contextLost=false;
+  const render=(time,snap=false)=>{if(contextLost)return;updateMix(time,snap||reducedMotion);resizeCanvas(gl);gl.useProgram(program);gl.uniform1f(timeLoc,time);gl.uniform4f(mixLoc,mix.transport,mix.band,mix.curvature,mix.lock);gl.uniform2f(resLoc,canvas.width,canvas.height);gl.drawArrays(gl.TRIANGLES,0,3);};
+  requestFieldRender=()=>render((performance.now()-start)/1000,reducedMotion);
+  const animate=timestamp=>{if(!visible||contextLost){running=false;return;}render((timestamp-start)/1000);frame=requestAnimationFrame(animate);};const play=()=>{if(running||!visible||reducedMotion||contextLost)return;running=true;frame=requestAnimationFrame(animate);};
+  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();contextLost=true;cancelAnimationFrame(frame);running=false;});canvas.addEventListener('webglcontextrestored',()=>location.reload());
+  resizeCanvas(gl);render(0,true);if('ResizeObserver'in window)new ResizeObserver(()=>{resizeCanvas(gl);requestFieldRender();}).observe(field);else addEventListener('resize',()=>{resizeCanvas(gl);requestFieldRender();},{passive:true});if('IntersectionObserver'in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible){requestFieldRender();play();}else{cancelAnimationFrame(frame);running=false;}},{rootMargin:'120px'}).observe(field);play();
 })();
