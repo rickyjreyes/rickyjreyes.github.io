@@ -5,7 +5,7 @@
   const header=document.querySelector('.pub-index-head');
   const controls=document.querySelector('.pub-controls');
   const rows=[...document.querySelectorAll('.pub-index-item')];
-  if(!archive||!header||!controls||rows.length!==28||document.getElementById('pub-date-atlas'))return;
+  if(!archive||!header||!controls||!rows.length||document.getElementById('pub-date-atlas'))return;
 
   const tracks=[
     {id:'foundations',name:'Foundations',color:'#b6ffda',expected:11,cats:['Primary WCT foundation','Mass, geometry, and dimensionality','Spectral dynamics','Mass and geometry']},
@@ -18,7 +18,8 @@
   const groups=new Map();
   tracks.forEach(t=>t.cats.forEach(c=>groups.set(c,t)));
   const grouped=rows.map(row=>({row,track:groups.get(row.dataset.category)}));
-  if(grouped.some(x=>!x.track)||tracks.some(t=>grouped.filter(x=>x.track===t).length!==t.expected))return;
+  if(grouped.some(x=>!x.track))return;
+  tracks.forEach(t=>{t.expected=grouped.filter(x=>x.track===t).length;});
   grouped.forEach(x=>{x.row.dataset.track=x.track.id;x.row.style.setProperty('--pub-track-color',x.track.color);});
   const label=(node)=>node?.textContent?.trim()||'';
   const originalDate=row=>row.querySelector('.pub-rail-date time')?.getAttribute('aria-label')||label(row.querySelector('.pub-index-date'));
@@ -49,7 +50,7 @@
   atlas.id='pub-date-atlas';
   atlas.setAttribute('aria-labelledby','pub-atlas-title');
   atlas.innerHTML='<div class="pub-atlas-head"><div><p class="paper-kicker">Release chronology</p><h2 id="pub-atlas-title">The research calendar.</h2></div><p>Each colored calendar square marks a release date in its research track. Select a day to open that publication below.</p></div>'+
-    '<div class="pub-atlas-summary"><span><strong>28</strong> research releases</span><span><strong>06</strong> research tracks</span><span><strong>2025—26</strong> chronology range</span></div>';
+    '<div class="pub-atlas-summary"><span><strong>'+rows.length+'</strong> research releases</span><span><strong>06</strong> research tracks</span><span><strong>2025—26</strong> chronology range</span></div>';
   const grid=document.createElement('div');
   grid.className='pub-calendar-years';
   grid.setAttribute('aria-label','Release calendars for 2025 and 2026');
@@ -82,11 +83,11 @@
     const section=document.createElement('section');
     section.className='pub-calendar-year';
     section.dataset.pubYear=String(year);
-    section.innerHTML='<div class="pub-calendar-year-head"><h3>'+year+'</h3><span>'+yearEntries.length+' releases · '+(year===2025?'April—December':'January—September')+'</span></div>';
+    section.innerHTML='<div class="pub-calendar-year-head"><h3>'+year+'</h3><span>'+yearEntries.length+' releases · '+(year===2025?'April—December':'January—December')+'</span></div>';
     const monthsGrid=document.createElement('div');
     monthsGrid.className='pub-calendar-months';
     const first=year===2025?3:0;
-    for(let mo=first;mo<first+9;mo++){
+    for(let mo=first;mo<12;mo++){
       const inMonth=yearEntries.filter(e=>e.date.mo===mo);
       const month=document.createElement('article');
       month.className='pub-calendar-month';
@@ -138,7 +139,7 @@
   atlas.appendChild(mapNote);
   header.after(atlas);
 
-  // One lightweight floating preview for all 28 release cells. The content is
+  // One lightweight floating preview for all release cells. The content is
   // taken from their existing canonical publication rows, not invented copy.
   const hover=document.createElement('div');
   hover.id='pub-calendar-hover';
@@ -255,7 +256,7 @@
     b.innerHTML='<span class="pub-track-dot" aria-hidden="true"></span>'+esc(name)+' <span class="pub-track-number">'+count+'</span>';
     buttons.appendChild(b);
   };
-  addButton('','All',28,'#67d4ff');
+  addButton('','All',rows.length,'#67d4ff');
   tracks.forEach(t=>addButton(t.id,t.name,t.expected,t.color));
   controls.prepend(chooser);
   const q=document.querySelector('[data-search-input]');
