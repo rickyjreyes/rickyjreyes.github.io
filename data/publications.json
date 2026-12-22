@@ -829,6 +829,38 @@
           "relation": "Earlier prediction audit"
         }
       ]
+    },
+    {
+      "n": 29,
+      "slug": "gwtc-1-911-log-periodic-recurrence",
+      "title": "A 1.911-Fold Log-Periodic Recurrence in Gravitational-Wave Chirp Masses: Prospective Validation in GWTC-6 and a Frozen GWTC-7 Prediction",
+      "date": "2026-12-21",
+      "display_date": "December 21, 2026",
+      "doi": "10.5281/zenodo.25506439",
+      "category": "Gravitational-wave open-data analysis",
+      "status": "Open-data analysis",
+      "summary": "A frozen log-periodic chirp-mass model with k=9.7 and multiplicative recurrence exp(2π/k)≈1.911 was prospectively evaluated on 67 unseen eligible GWTC-6 events without refitting. The registered test returned p=0.00839916 (2.391σ), with refined numerical calibration p=0.00954833 (2.344σ). Combined holdouts (171 events) yield 3.955σ; conditional all-event calibration (344 events) yields 5.229σ, or 4.761σ with bandwidth reselection. A GWTC-7 prediction is frozen in commit cbbb26c.",
+      "question": "Does the frozen 1.911-fold relative-density recurrence persist in unseen gravitational-wave catalogs?",
+      "contributions": [
+        "Reports prospective GWTC-6 validation with no primary model refitting.",
+        "Compares frozen phase 1.098 rad with descriptive fitted phase 1.078 rad.",
+        "Documents cumulative evidence and its model-selection limitations.",
+        "Registers a single frozen GWTC-7 evaluation at α=0.05."
+      ],
+      "evidence": [
+        "Public-data analysis",
+        "Frozen holdout",
+        "Prospective prediction audit",
+        "Structured-null robustness"
+      ],
+      "limitations": "Author-run analysis. All-event significance includes training observations and is conditional on the selected frequency and KDE null; it is not an independent 5σ discovery. The phase estimate has substantial uncertainty. Physical attribution to WCT, independent replication, competing population models and full hierarchical selection analysis remain unresolved.",
+      "repo": "https://github.com/rickyjreyes/GWTC",
+      "related": [
+        {
+          "slug": "gwtc-log-periodic-chirp-mass",
+          "relation": "Original frozen prediction"
+        }
+      ]
     }
   ]
 }
