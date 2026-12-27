@@ -261,7 +261,6 @@ Use the internal website pages first because they preserve navigation and backli
 - SymPy executable baseline registry: https://github.com/rickyjreyes/wct-sympy/blob/main/equations/full_registry.yaml
 - SymPy derived overrides: https://github.com/rickyjreyes/wct-sympy/blob/main/equations/derived_overrides.yaml
 - Lean theorem inventory: https://github.com/rickyjreyes/wct-lean/blob/main/THEOREMS.md
-- Semantic research graph: https://github.com/rickyjreyes/obsidian/blob/main/Research/00%20Maps/WCT%20Research%20Command%20Center.md
 
 ## Resolution order
 1. Resolve a publication through its exact DOI, claim IDs, equation IDs, assumptions, code, data, and evidence links when present.
