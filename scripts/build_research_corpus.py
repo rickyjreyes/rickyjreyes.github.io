@@ -71,14 +71,11 @@ def build_corpus() -> dict[str, Any]:
                     ],
                 },
             ),
-            "semantic_graph": old.get(
-                "semantic_graph",
-                {
-                    "repository": "https://github.com/rickyjreyes/obsidian",
-                    "lookup_keys": [object_id],
-                    "status": "lookup_by_stable_id",
-                },
-            ),
+            "semantic_graph": {
+                "repository": None,
+                "lookup_keys": old.get("semantic_graph", {}).get("lookup_keys", [object_id]),
+                "status": "not_public",
+            },
         }
         objects.append(merged)
 
@@ -126,9 +123,9 @@ def build_corpus() -> dict[str, Any]:
                 "compiled_root": "https://github.com/rickyjreyes/wct-lean/blob/main/WCTLean/Main.lean",
             },
             "semantic_graph": {
-                "name": "obsidian",
-                "url": "https://github.com/rickyjreyes/obsidian",
-                "entry_point": "https://github.com/rickyjreyes/obsidian/blob/main/Research/00%20Maps/WCT%20Research%20Command%20Center.md",
+                "name": "unpublished research notes",
+                "url": None,
+                "entry_point": None,
             },
         },
         "audit_summary": {

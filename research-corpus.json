@@ -42,9 +42,9 @@
       "compiled_root": "https://github.com/rickyjreyes/wct-lean/blob/main/WCTLean/Main.lean"
     },
     "semantic_graph": {
-      "name": "obsidian",
-      "url": "https://github.com/rickyjreyes/obsidian",
-      "entry_point": "https://github.com/rickyjreyes/obsidian/blob/main/Research/00%20Maps/WCT%20Research%20Command%20Center.md"
+      "name": "unpublished research notes",
+      "url": null,
+      "entry_point": null
     }
   },
   "audit_summary": {
@@ -583,11 +583,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -653,11 +653,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -720,11 +720,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -793,11 +793,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -863,11 +863,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -931,11 +931,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M6A"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -998,11 +998,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M6B"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1064,11 +1064,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1125,11 +1125,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "M8"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1189,11 +1189,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E1A"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1253,11 +1253,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E1B"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1318,11 +1318,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1386,11 +1386,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1454,11 +1454,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1531,11 +1531,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1610,13 +1610,13 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E6",
           "M1",
           "E7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1680,11 +1680,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1746,11 +1746,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E8"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1813,11 +1813,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E9"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1880,11 +1880,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E10"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -1947,11 +1947,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E11"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2009,12 +2009,12 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E12",
           "M3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2075,11 +2075,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E13"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2142,11 +2142,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E14"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2208,11 +2208,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E15"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2275,11 +2275,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E16"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2340,12 +2340,12 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E17",
           "M2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2407,11 +2407,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E18"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2477,11 +2477,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E19"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2543,11 +2543,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E20"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2604,11 +2604,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E21"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2674,11 +2674,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E22"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2735,11 +2735,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E23"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2808,11 +2808,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E24"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2873,11 +2873,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E25"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -2938,11 +2938,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E26"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3003,11 +3003,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E27"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3069,11 +3069,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E28"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3137,11 +3137,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E29"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3198,11 +3198,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E30"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3259,11 +3259,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E31"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3328,11 +3328,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E32"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3393,11 +3393,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E33"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3454,11 +3454,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E34"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3515,11 +3515,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E35"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3582,11 +3582,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E36"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3648,11 +3648,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E37"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3714,11 +3714,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E38"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3775,11 +3775,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E39"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3836,11 +3836,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E40"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3908,11 +3908,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E41"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -3969,11 +3969,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E42"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4030,11 +4030,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E43"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4096,11 +4096,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E44"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4160,11 +4160,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E45"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4221,11 +4221,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E46"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4285,11 +4285,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E47"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4346,11 +4346,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E48"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4412,11 +4412,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E49"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4480,11 +4480,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E50"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4546,11 +4546,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E51"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4607,11 +4607,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E52"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4671,11 +4671,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E53"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4732,11 +4732,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E54"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4793,11 +4793,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E55"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4854,11 +4854,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E56"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4919,11 +4919,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E57"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -4990,11 +4990,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E58"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5056,11 +5056,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E59"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5122,11 +5122,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E60"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5188,11 +5188,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E61"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5252,11 +5252,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E62"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5313,11 +5313,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E63"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5380,11 +5380,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E64"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5445,11 +5445,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E65"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5510,11 +5510,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E66"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5582,11 +5582,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E67"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5649,11 +5649,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E68"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5714,11 +5714,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E69"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5798,14 +5798,14 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E70",
           "M4",
           "E24",
           "E67"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5862,11 +5862,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E71"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5932,11 +5932,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E72"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -5993,11 +5993,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E73"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6054,11 +6054,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E74"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6115,11 +6115,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E75"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6176,11 +6176,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E76"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6237,11 +6237,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E77"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6302,11 +6302,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E78"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6363,11 +6363,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E79"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6424,11 +6424,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E80"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6490,11 +6490,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E81"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6557,11 +6557,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "E82"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6618,11 +6618,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6679,11 +6679,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6740,11 +6740,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6806,11 +6806,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6872,11 +6872,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -6937,11 +6937,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE6"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7003,11 +7003,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7069,11 +7069,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE8"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7137,11 +7137,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE9"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7203,11 +7203,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CLE10"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7269,11 +7269,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "G1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7335,11 +7335,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "EX"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7402,11 +7402,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "EY"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7469,11 +7469,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "EZ"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7536,11 +7536,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "FA"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7597,11 +7597,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7658,11 +7658,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7723,11 +7723,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7788,11 +7788,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7849,11 +7849,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7910,11 +7910,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM6"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -7971,11 +7971,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8032,11 +8032,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM8"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8096,11 +8096,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM9"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8161,11 +8161,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM10"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8228,11 +8228,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM11"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8294,11 +8294,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM12"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8363,11 +8363,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM13"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8424,11 +8424,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM14"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8491,11 +8491,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM15"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8557,11 +8557,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM16"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8618,11 +8618,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM17"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8679,11 +8679,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM18"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8740,11 +8740,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM19"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8806,11 +8806,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CM20"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8867,11 +8867,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8928,11 +8928,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -8994,11 +8994,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9055,11 +9055,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9116,11 +9116,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9183,11 +9183,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP6"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9252,11 +9252,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP7"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9313,11 +9313,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP8"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9374,11 +9374,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "TOP9"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9435,11 +9435,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR1"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9502,11 +9502,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR2"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9563,11 +9563,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR3"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9624,11 +9624,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR4"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9685,11 +9685,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR5"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     },
     {
@@ -9746,11 +9746,11 @@
         ]
       },
       "semantic_graph": {
-        "repository": "https://github.com/rickyjreyes/obsidian",
+        "repository": null,
         "lookup_keys": [
           "CORR6"
         ],
-        "status": "lookup_by_stable_id"
+        "status": "not_public"
       }
     }
   ],
