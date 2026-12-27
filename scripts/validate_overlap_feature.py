@@ -9,8 +9,17 @@ css = (root / "overlap/overlap.css").read_text(encoding="utf-8")
 ledger = (root / "overlap/overlap-nov2026.js").read_text(encoding="utf-8")
 
 assert page.count('id="featured-2611-03459"') == 1
-card = page.split('<section class="feature-direct-adoption"', 1)[1].split('<div class="reference-records"', 1)[0]
-assert card.count('<section ') == 1 and card.count('</section>') == 2
+
+# The page has several featured cards. Take only this one, up to its own end tag.
+start = page.index('<section class="feature-direct-adoption" id="featured-2611-03459"')
+depth = 0
+for tag in re.finditer(r'<section\b|</section>', page[start:]):
+    depth += 1 if tag.group().startswith('<section') else -1
+    if depth == 0:
+        break
+assert depth == 0, "Featured card is not closed"
+card = page[start:start + tag.end()]
+assert card.count('<section ') == 2 and card.count('</section>') == 2
 assert 'id="light-bullet-lean-crossmatch"' in card
 assert 'class="pill rel-direct">DIRECT ADOPTION</span>' in card
 assert "8.7" in card
