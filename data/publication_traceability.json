@@ -700,6 +700,26 @@
       "open_obligations": [
         "Run preregistered multi-case benchmarks with frozen scoring, uncertainty, conventional baselines, and independent evaluation."
       ]
+    },
+    "gwtc-1-911-log-periodic-recurrence": {
+      "claim_ids": [],
+      "equation_ids": [],
+      "assumption_ids": [],
+      "repositories": [
+        "https://github.com/rickyjreyes/GWTC"
+      ],
+      "datasets": [
+        "https://github.com/rickyjreyes/GWTC"
+      ],
+      "formalization_status": "NOT_APPLICABLE",
+      "empirical_status": "FROZEN_HOLDOUT_PUBLIC_DATA_ANALYSIS",
+      "independent_replication": "NONE_RECORDED",
+      "falsifiers": [
+        "The single frozen GWTC-7 evaluation registered at α=0.05 fails."
+      ],
+      "open_obligations": [
+        "Run the frozen GWTC-7 evaluation once, without refitting, and obtain independent replication."
+      ]
     }
   }
 }
