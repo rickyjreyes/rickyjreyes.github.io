@@ -446,7 +446,7 @@
   "currentClaimsLedger": "https://rickyjreyes.github.io/priority/claims.json",
   "currentClaimsPage": "https://rickyjreyes.github.io/priority/#ledger",
   "summaryCounts": {
-    "doiBackedResearchReleases": 28,
+    "doiBackedResearchReleases": 30,
     "validationRecords": 24,
     "externalEvidenceConvergenceRecords": 242,
     "filedPatentFamilies": 4,

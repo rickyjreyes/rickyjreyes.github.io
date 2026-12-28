@@ -861,6 +861,23 @@
           "relation": "Original frozen prediction"
         }
       ]
+    },
+    {
+      "n": 30,
+      "slug": "wct-spectral-scale-invariance",
+      "title": "Wave Confinement Theory: Spectral Scale Invariance from Elementary Particles to the Cosmos",
+      "date": "2026-12-27",
+      "display_date": "December 27, 2026",
+      "doi": "10.5281/zenodo.25682647",
+      "category": "Spectral dynamics",
+      "status": "Preprint",
+      "summary": "Preprint addressing spectral scale invariance across the elementary-particle and cosmological regimes within Wave Confinement Theory.",
+      "question": "How does spectral scale invariance relate to physical spectra across scales within Wave Confinement Theory?",
+      "contributions": [],
+      "evidence": [],
+      "limitations": "Bibliographic metadata only; consult the DOI-linked preprint for its abstract, derivations, evidence, and limitations.",
+      "repo": "",
+      "related": []
     }
   ]
 }

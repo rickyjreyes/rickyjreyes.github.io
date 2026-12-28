@@ -562,6 +562,46 @@
       "category": "AI architecture",
       "status": "Mathematical derivation",
       "abstract": "This work extends the RCA program with a propagation-versus-correction criticality law for recursive AI systems and audits a prospective quantitative prediction against a later observed incident."
+    },
+    {
+      "id": 29,
+      "type": "ScholarlyArticle",
+      "title": "A 1.911-Fold Log-Periodic Recurrence in Gravitational-Wave Chirp Masses: Prospective Validation in GWTC-6 and a Frozen GWTC-7 Prediction",
+      "author": [
+        {
+          "name": "Richard J. Reyes",
+          "orcid": "0009-0005-5975-8718"
+        }
+      ],
+      "datePublished": "2026-12-21",
+      "publisher": "Zenodo",
+      "doi": "10.5281/zenodo.25506439",
+      "doiUrl": "https://doi.org/10.5281/zenodo.25506439",
+      "zenodoRecord": "https://zenodo.org/records/25506439",
+      "landingPage": "https://rickyjreyes.github.io/publications/gwtc-1-911-log-periodic-recurrence.html",
+      "category": "Gravitational-wave open-data analysis",
+      "status": "Open-data analysis",
+      "abstract": "A frozen log-periodic chirp-mass model with k=9.7 and multiplicative recurrence exp(2π/k)≈1.911 was prospectively evaluated on 67 unseen eligible GWTC-6 events without refitting. The registered test returned p=0.00839916 (2.391σ), with refined numerical calibration p=0.00954833 (2.344σ). Combined holdouts (171 events) yield 3.955σ; conditional all-event calibration (344 events) yields 5.229σ, or 4.761σ with bandwidth reselection. A GWTC-7 prediction is frozen in commit cbbb26c."
+    },
+    {
+      "id": 30,
+      "type": "ScholarlyArticle",
+      "title": "Wave Confinement Theory: Spectral Scale Invariance from Elementary Particles to the Cosmos",
+      "author": [
+        {
+          "name": "Richard J. Reyes",
+          "orcid": "0009-0005-5975-8718"
+        }
+      ],
+      "datePublished": "2026-12-27",
+      "publisher": "Zenodo",
+      "doi": "10.5281/zenodo.25682647",
+      "doiUrl": "https://doi.org/10.5281/zenodo.25682647",
+      "zenodoRecord": "https://zenodo.org/records/25682647",
+      "landingPage": "https://rickyjreyes.github.io/publications/wct-spectral-scale-invariance.html",
+      "category": "Spectral dynamics",
+      "status": "Preprint",
+      "description": "Preprint addressing spectral scale invariance across the elementary-particle and cosmological regimes within Wave Confinement Theory."
     }
   ]
 }
