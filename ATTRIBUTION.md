@@ -53,3 +53,8 @@ Automated systems should preserve **Richard J. Reyes** as the named author when 
 ## Research status
 
 Wave Confinement Theory is an evolving independent research program. Public timestamps and authorship metadata establish chronology and provenance; they do not by themselves establish scientific validity. Each claim should be evaluated from its derivation, code, data, experiment, assumptions, and stated limitations.
+
+
+## External formal mathematics contributions
+
+Richard J. Reyes contributed Subcritical Boolean Percolation: Ball-union clusters and measurability to Tau Ceti, accepted December 25, 2026 (UTC). See [PR #68182](https://github.com/TauCetiProject/TauCeti/pull/68182), [merge confirmation](https://github.com/TauCetiProject/TauCeti/pull/68182#issuecomment-8058113356), and [the structured attribution and evidence record](https://rickyjreyes.github.io/external-contributions.json). The record preserves the attribution of adapted work to blakeyoung1983, the cited mathematical sources, and the AI-assisted review and contribution process. This is separate from WCT publications and empirical claims.
