@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#07111f">
-<meta name="description" content="Unified Wave Confinement Theory chronology of research releases and public patent-family filing milestones.">
+<meta name="description" content="Unified chronology of research releases, accepted external mathematical contributions and public patent-family filing milestones.">
 <meta name="author" content="Richard J. Reyes">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://rickyjreyes.github.io/tools/timeline/">
@@ -19,7 +19,7 @@
 .timeline-stat strong{display:block;margin-top:18px;font:500 clamp(1.55rem,3vw,2.35rem)/1 Georgia,serif;letter-spacing:-.035em}
 .timeline-stat small{display:block;margin-top:8px;color:var(--muted);font-size:.73rem;line-height:1.45}
 .timeline-latest{padding-top:34px}
-.timeline-latest-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.timeline-latest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .timeline-latest-card{position:relative;display:flex;min-height:220px;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(circle at 100% 0,rgba(103,212,255,.08),transparent 42%),rgba(8,18,31,.8);overflow:hidden}
 .timeline-latest-card.patent{background:radial-gradient(circle at 100% 0,rgba(168,137,255,.10),transparent 42%),rgba(8,18,31,.8)}
 .timeline-latest-card .kind{display:inline-flex;align-self:flex-start;padding:5px 9px;border:1px solid rgba(103,212,255,.3);border-radius:999px;color:var(--accent);font-size:.65rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
@@ -124,7 +124,8 @@
   .timeline-rail-month span{display:none}
 }
 @media(prefers-reduced-motion:reduce){.timeline-event-card{transition:none}}
-</style>
+.timeline-latest-card.contribution{background:radial-gradient(circle at 100% 0,rgba(182,255,218,.12),transparent 42%),rgba(8,18,31,.8)}.timeline-latest-card.contribution .kind,.timeline-event.contribution .timeline-kind,.calendar-day-event.contribution .calendar-day-number{color:#b6ffda;border-color:rgba(182,255,218,.38)}.timeline-rail-dot.contribution,.timeline-event.contribution .timeline-event-node{background:#b6ffda;box-shadow:0 0 0 1px rgba(182,255,218,.5)}</style>
+<link rel="alternate" type="application/json" title="External formal mathematics contributions" href="/external-contributions.json">
 </head>
 <body>
 <a class="skip-link" href="#chronology">Skip to timeline</a>
@@ -133,26 +134,27 @@
 <section class="tool-hero tool-wrap timeline-hero">
   <p class="eyebrow">Tools · Timeline</p>
   <h1>Research chronology.</h1>
-  <p class="tool-hero-lede">A unified dated view of the WCT research program: DOI-archived papers, open-data analyses, mathematical releases, and public patent-family filing milestones.</p>
+  <p class="tool-hero-lede">A unified dated view of the WCT research program: DOI-archived papers, open-data analyses, mathematical releases, accepted external mathematics contributions, and public patent-family filing milestones.</p>
   <div class="tool-reference-links"><a href="../">All tools</a><a href="../../publications/">Publications</a><a href="../../patents/">Patents</a><a href="../../priority/">Priority</a></div>
   <div class="timeline-summary" aria-label="Timeline summary">
     <div class="timeline-stat"><span>Research releases</span><strong id="paperCount">—</strong><small>Canonical publication archive</small></div>
     <div class="timeline-stat"><span>Patent families</span><strong id="patentCount">—</strong><small>Publicly listed application families</small></div>
-    <div class="timeline-stat"><span>Dated milestones</span><strong id="eventCount">—</strong><small>Papers + filing chronology</small></div>
+    <div class="timeline-stat"><span>Dated milestones</span><strong id="eventCount">—</strong><small>Papers, contributions + filings</small></div>
     <div class="timeline-stat"><span>Latest dated event</span><strong id="latestDate">—</strong><small id="latestKind">Loading chronology</small></div>
   </div>
 </section>
 
 <section class="tool-section tool-wrap timeline-latest" aria-labelledby="latest-title">
-  <div class="tool-head"><div><p class="eyebrow">Current edge</p><h2 id="latest-title">Latest recorded activity.</h2></div><p>The newest research release and the latest public patent milestone are surfaced before the full chronology.</p></div>
+  <div class="tool-head"><div><p class="eyebrow">Current edge</p><h2 id="latest-title">Latest recorded activity.</h2></div><p>The newest research release, latest external contribution and latest public patent milestone are surfaced before the full chronology.</p></div>
   <div class="timeline-latest-grid">
     <article class="timeline-latest-card" id="latestPaper"><span class="kind">Latest paper</span><time>Loading…</time><h3>Loading publication archive</h3><p></p></article>
+    <article class="timeline-latest-card contribution" id="latestContribution"><span class="kind">Latest external mathematics contribution</span><time>Loading…</time><h3>Loading contribution registry</h3><p></p></article>
     <article class="timeline-latest-card patent" id="latestPatent"><span class="kind">Latest patent milestone</span><time>Loading…</time><h3>Loading patent portfolio</h3><p></p></article>
   </div>
 </section>
 
 <section class="tool-section tool-wrap" id="chronology">
-  <div class="tool-head"><div><p class="eyebrow">Unified chronology</p><h2>Research and filing history.</h2></div><p>Filter by year or record type. Publication records come from the canonical scholarly archive; patent events come from the public application-family metadata.</p></div>
+  <div class="tool-head"><div><p class="eyebrow">Unified chronology</p><h2>Research, contributions and filing history.</h2></div><p>Filter by year or record type. Publication records come from the canonical scholarly archive; patent events come from the public application-family metadata and accepted external mathematics from the contribution registry.</p></div>
 
   <div class="timeline-controls-shell">
     <div class="timeline-toolbar">
@@ -160,6 +162,7 @@
       <div class="timeline-type-filters" id="typeFilters" aria-label="Record type filters">
         <button class="timeline-filter" type="button" data-type="all" aria-pressed="true">All records</button>
         <button class="timeline-filter" type="button" data-type="paper" aria-pressed="false">Papers</button>
+        <button class="timeline-filter" type="button" data-type="contribution" aria-pressed="false">External mathematics</button>
         <button class="timeline-filter" type="button" data-type="patent" aria-pressed="false">Patents</button>
       </div>
       <select id="timelineSort" aria-label="Timeline sort order"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select>
@@ -179,10 +182,10 @@
   <div class="timeline-calendar" id="calendarView"></div>
   <aside class="calendar-detail-panel" id="calendarDetail" hidden></aside>
   <div class="timeline-feed" id="timelineFeed" hidden></div>
-  <div class="timeline-source-note"><strong>Data sources.</strong> Publications are loaded from <a href="../../publications.json">publications.json</a>; patent-family milestones and current public status are loaded from <a href="../../patents.json">patents.json</a>. Patent dates record filing chronology only and do not determine legal priority for individual claims.</div>
+  <div class="timeline-source-note"><strong>Data sources.</strong> Publications are loaded from <a href="../../publications.json">publications.json</a>; patent-family milestones and current public status are loaded from <a href="../../patents.json">patents.json</a>. External mathematical contributions are loaded from <a href="../../external-contributions.json">external-contributions.json</a> and are not counted as research papers or patents. Patent dates record filing chronology only and do not determine legal priority for individual claims.</div>
 </section>
 </main>
-<footer class="site-footer"><div class="section-shell footer-bottom"><span>WCT Research Timeline · Updated October 7, 2026</span><a href="#top">Back to top ↑</a></div></footer>
+<footer class="site-footer"><div class="section-shell footer-bottom"><span>WCT Research Timeline · Updated December 28, 2026</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script src="../corpus-data.js"></script>
 <script>
@@ -263,7 +266,7 @@
           rawDate:raw,
           precision:datePrecision(raw),
           title:work.title,
-          summary:work.abstract || '',
+          summary:work.abstract || work.description || '',
           category:work.category || 'Research release',
           status:work.status || '',
           url:work.landingPage || work.doiUrl || '../../publications/',
@@ -299,8 +302,21 @@
       state.patents = patentData.applications;
     }
 
+    let contributionEvents = [];
+    try {
+      const response = await fetch('../../external-contributions.json');
+      if (!response.ok) throw new Error('Contribution registry unavailable');
+      const data = await response.json();
+      contributionEvents = (data.contributions || []).map(record => ({
+        kind:'contribution', date:normalizedDate(record.date_accepted), rawDate:record.date_accepted, precision:datePrecision(record.date_accepted),
+        title:record.title, summary:record.summary, category:'External formal mathematics · ' + record.project, status:'Merged upstream',
+        url:record.landing_page, doi:'', docket:'PR #' + record.pull_request
+      })).filter(event => event.date);
+    } catch (error) {
+      document.getElementById('latestContribution').querySelector('h3').textContent = 'Contribution registry unavailable';
+    }
     state.papers = paperData;
-    state.events = [...paperData, ...patentEvents].sort((a,b) => a.date.localeCompare(b.date));
+    state.events = [...paperData, ...patentEvents, ...contributionEvents].sort((a,b) => a.date.localeCompare(b.date));
     renderSummary(patentData);
     buildYearFilters();
     render();
@@ -309,6 +325,7 @@
   function renderSummary(patentData) {
     const papers = state.papers;
     const patentEvents = state.events.filter((event) => event.kind === 'patent');
+    const latestContribution = [...state.events].filter(event => event.kind === 'contribution').sort((a,b) => b.date.localeCompare(a.date))[0];
     const latestPaper = [...papers].sort((a,b) => b.date.localeCompare(a.date))[0];
     const latestPatent = [...patentEvents].sort((a,b) => b.date.localeCompare(a.date))[0];
     const latest = [...state.events].sort((a,b) => b.date.localeCompare(a.date))[0];
@@ -317,7 +334,7 @@
     document.getElementById('patentCount').textContent = state.patents.length || (patentData?.applications?.length ?? '—');
     document.getElementById('eventCount').textContent = state.events.length || '—';
     document.getElementById('latestDate').textContent = latest ? compactDate(latest) : '—';
-    document.getElementById('latestKind').textContent = latest ? (latest.kind === 'paper' ? 'Latest research release' : 'Latest patent milestone') : 'No dated records';
+    document.getElementById('latestKind').textContent = latest ? (latest.kind === 'paper' ? 'Latest research release' : latest.kind === 'contribution' ? 'Latest external mathematics contribution' : 'Latest patent milestone') : 'No dated records';
 
     if (latestPaper) {
       const card = document.getElementById('latestPaper');
@@ -327,6 +344,13 @@
       card.insertAdjacentHTML('beforeend', '<a href="' + escapeHTML(latestPaper.url) + '">Open publication →</a>');
     }
 
+    if (latestContribution) {
+      const card = document.getElementById('latestContribution');
+      card.querySelector('time').textContent = displayDate(latestContribution.rawDate, latestContribution.date);
+      card.querySelector('h3').textContent = latestContribution.title;
+      card.querySelector('p').textContent = latestContribution.summary;
+      card.insertAdjacentHTML('beforeend', '<a href="' + escapeHTML(latestContribution.url) + '">Open accepted contribution →</a>');
+    }
     if (latestPatent) {
       const card = document.getElementById('latestPatent');
       card.querySelector('time').textContent = displayDate(latestPatent.rawDate, latestPatent.date);
@@ -372,17 +396,17 @@
     const cards = ordered.map((event) => {
       const metadata = event.kind === 'paper'
         ? [event.category,event.doi ? 'DOI ' + event.doi : ''].filter(Boolean)
-        : [event.family,event.docket || ''].filter(Boolean);
+        : [event.kind === 'contribution' ? event.category : event.family,event.docket || ''].filter(Boolean);
       return '<article class="timeline-event ' + event.kind + '">' +
         '<time class="timeline-event-date" datetime="' + escapeHTML(event.rawDate) + '">' + escapeHTML(compactDate(event)) + '</time>' +
         '<span class="timeline-event-node" aria-hidden="true"></span>' +
         '<div class="timeline-event-card">' +
-          '<div class="timeline-event-top"><span class="timeline-kind">' + (event.kind === 'paper' ? 'Research release' : 'Patent milestone') + '</span>' +
+          '<div class="timeline-event-top"><span class="timeline-kind">' + (event.kind === 'paper' ? 'Research release' : event.kind === 'contribution' ? 'External mathematics' : 'Patent milestone') + '</span>' +
           (event.status ? '<span class="timeline-status">' + escapeHTML(event.status) + '</span>' : '') + '</div>' +
           '<h4>' + escapeHTML(event.title) + '</h4>' +
           (event.summary ? '<p>' + escapeHTML(event.summary) + '</p>' : '') +
           (metadata.length ? '<div class="timeline-event-meta">' + metadata.map((item) => '<span>' + escapeHTML(item) + '</span>').join('') + '</div>' : '') +
-          '<a class="timeline-event-link" href="' + escapeHTML(event.url) + '">' + (event.kind === 'paper' ? 'Open release' : 'Open patent portfolio') + ' →</a>' +
+          '<a class="timeline-event-link" href="' + escapeHTML(event.url) + '">' + (event.kind === 'paper' ? 'Open release' : event.kind === 'contribution' ? 'Open accepted contribution' : 'Open patent portfolio') + ' →</a>' +
         '</div></article>';
     }).join('');
 
@@ -394,13 +418,13 @@
 
   function showCalendarDetail(event) {
     els.detail.hidden = false;
-    els.detail.innerHTML = '<div class="detail-top"><div><span class="timeline-kind">' + (event.kind === 'paper' ? 'Research release' : 'Patent milestone') + '</span><h3>' + escapeHTML(event.title) + '</h3></div><button type="button" id="closeCalendarDetail" aria-label="Close event detail">×</button></div>' +
+    els.detail.innerHTML = '<div class="detail-top"><div><span class="timeline-kind">' + (event.kind === 'paper' ? 'Research release' : event.kind === 'contribution' ? 'External mathematics' : 'Patent milestone') + '</span><h3>' + escapeHTML(event.title) + '</h3></div><button type="button" id="closeCalendarDetail" aria-label="Close event detail">×</button></div>' +
       '<p>' + escapeHTML(event.summary || '') + '</p>' +
       '<div class="timeline-event-meta"><span>' + escapeHTML(displayDate(event.rawDate,event.date)) + '</span>' +
       (event.category ? '<span>' + escapeHTML(event.category) + '</span>' : '') +
       (event.doi ? '<span>DOI ' + escapeHTML(event.doi) + '</span>' : '') +
       (event.docket ? '<span>' + escapeHTML(event.docket) + '</span>' : '') + '</div>' +
-      '<a href="' + escapeHTML(event.url) + '">' + (event.kind === 'paper' ? 'Open release' : 'Open patent portfolio') + ' →</a>';
+      '<a href="' + escapeHTML(event.url) + '">' + (event.kind === 'paper' ? 'Open release' : event.kind === 'contribution' ? 'Open accepted contribution' : 'Open patent portfolio') + ' →</a>';
     document.getElementById('closeCalendarDetail').addEventListener('click', () => { els.detail.hidden = true; });
   }
 
@@ -411,7 +435,7 @@
       const buttons = monthEvents.map((event) => {
         const day = Number(event.date.slice(8,10));
         return '<button class="calendar-day-event ' + event.kind + '" type="button" data-event-id="' + escapeHTML(event.kind + '|' + event.date + '|' + event.title) + '">' +
-          '<span class="calendar-day-number">' + day + '</span><span class="calendar-day-copy"><strong>' + escapeHTML(event.title) + '</strong><small>' + (event.kind === 'paper' ? 'Paper' : 'Patent') + '</small></span></button>';
+          '<span class="calendar-day-number">' + day + '</span><span class="calendar-day-copy"><strong>' + escapeHTML(event.title) + '</strong><small>' + (event.kind === 'paper' ? 'Paper' : event.kind === 'contribution' ? 'External mathematics' : 'Patent') + '</small></span></button>';
       }).join('');
       return '<article class="calendar-month-card' + (monthEvents.length ? '' : ' is-empty') + '"><h4>' + name + '</h4>' + buttons + '</article>';
     }).join('');

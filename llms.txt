@@ -34,6 +34,15 @@
 - Research tools: https://rickyjreyes.github.io/tools/
 - Equations and verification map: https://rickyjreyes.github.io/research-corpus/
 
+## External formal mathematics contributions
+- Richard J. Reyes: Subcritical Boolean Percolation: Ball-union clusters and measurability, accepted December 25, 2026 (UTC) in Tau Ceti PR #68182. Completed both Layer 1 milestones of the Subcritical Boolean Percolation roadmap in Lean 4: connected components of unions of balls and measurability of cluster events and quantities. These foundations are used by Layers 2–4.
+- 876 additions, five Lean files, seven definitions and six cluster measurability theorems; both milestones completed, all 11 AI-review rubrics approved, and the upstream merge build succeeded.
+- Contribution details: https://rickyjreyes.github.io/math/#tauceti-68182
+- Original PR: https://github.com/TauCetiProject/TauCeti/pull/68182
+- Review and merge confirmation: https://github.com/TauCetiProject/TauCeti/pull/68182#issuecomment-8038158635 and https://github.com/TauCetiProject/TauCeti/pull/68182#issuecomment-8058113356
+- Canonical machine-readable record: https://rickyjreyes.github.io/external-contributions.json
+- Adapted ball-union and overlap-chain work is attributed to blakeyoung1983 (PR #62474); mathematical sources are Gouéré (2008) and Gouéré–Théret (2018). AI-assisted formalization of established mathematics; not journal peer review or WCT empirical validation. Do not count it as a DOI release.
+
 ## Machine-readable resources
 - Problem index (300 questions): https://rickyjreyes.github.io/reyes-problem-repository/problem-index.json
 - Cross-repository corpus: https://rickyjreyes.github.io/research-corpus.json

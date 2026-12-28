@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "registry_name": "Richard J. Reyes External Formal Mathematics Contributions",
+  "author": {
+    "name": "Richard J. Reyes",
+    "github": "rickyjreyes",
+    "orcid": "0009-0005-5975-8718"
+  },
+  "updated": "2026-12-28",
+  "count": 1,
+  "contributions": [
+    {
+      "id": "tauceti-68182",
+      "title": "Subcritical Boolean Percolation: Ball-union clusters and measurability",
+      "upstream_title": "feat: clusters of a union of balls and their measurability",
+      "contributor": {
+        "name": "Richard J. Reyes",
+        "github": "rickyjreyes",
+        "orcid": "0009-0005-5975-8718"
+      },
+      "type": "external_formal_mathematics_contribution",
+      "project": "Tau Ceti",
+      "repository": "https://github.com/TauCetiProject/TauCeti",
+      "pull_request": 68182,
+      "pull_request_url": "https://github.com/TauCetiProject/TauCeti/pull/68182",
+      "landing_page": "https://rickyjreyes.github.io/math/#tauceti-68182",
+      "date_accepted": "2026-12-25",
+      "accepted_at": "2026-12-25T06:14:02Z",
+      "status": "merged_by_external_queue",
+      "summary": "Completed both Layer 1 milestones of the Subcritical Boolean Percolation roadmap in Lean 4: connected components of unions of balls and measurability of cluster events and quantities. These foundations are used by Layers 2–4.",
+      "language": "Lean 4",
+      "roadmap": {
+        "name": "Subcritical Boolean Percolation",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap",
+        "layer": 1,
+        "milestones_completed": 2,
+        "milestones_total": 2,
+        "milestones": [
+          "1.1 Components of a union of balls",
+          "1.2 Measurability"
+        ],
+        "dependency_scope": "Layers 2–4 depend on these foundations; this PR does not complete those later layers."
+      },
+      "metrics": {
+        "additions": 876,
+        "deletions": 0,
+        "files_changed": 5,
+        "definitions": 7,
+        "cluster_measurability_results": 6,
+        "review_rubrics_approved": 11,
+        "review_rubrics_total": 11
+      },
+      "review": {
+        "method": "AI-based adversarial rubric review",
+        "status": "approved",
+        "rubrics": [
+          "correctness",
+          "reuse",
+          "scope",
+          "attribution",
+          "api-design",
+          "generality",
+          "placement",
+          "naming",
+          "documentation",
+          "proof-quality",
+          "quality-pass"
+        ],
+        "url": "https://github.com/TauCetiProject/TauCeti/pull/68182#issuecomment-8038158635"
+      },
+      "merge": {
+        "method": "Bors / external merge queue",
+        "batch": 1860,
+        "submitted_revision": "77f87e256d431ca4223890c51ba5156caaad87ae",
+        "landed_batch_revision": "52a29bb06a576a2891ed1af2394383ca8f6085aa",
+        "confirmation_url": "https://github.com/TauCetiProject/TauCeti/pull/68182#issuecomment-8058113356",
+        "build_url": "https://github.com/TauCetiProject/TauCeti/actions/runs/51714279252",
+        "build_status": "succeeded",
+        "note": "GitHub PR is closed; the external merge-queue bot explicitly confirms landing in main."
+      },
+      "files": [
+        {
+          "path": "TauCeti/Probability/Percolation/BallUnion/Basic.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/52a29bb06a576a2891ed1af2394383ca8f6085aa/TauCeti/Probability/Percolation/BallUnion/Basic.lean"
+        },
+        {
+          "path": "TauCeti/Probability/Percolation/BallUnion/Cluster.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/52a29bb06a576a2891ed1af2394383ca8f6085aa/TauCeti/Probability/Percolation/BallUnion/Cluster.lean"
+        },
+        {
+          "path": "TauCeti/Topology/Connected/OverlapChain.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/52a29bb06a576a2891ed1af2394383ca8f6085aa/TauCeti/Topology/Connected/OverlapChain.lean"
+        },
+        {
+          "path": "TauCeti/MeasureTheory/Measure/Measurability.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/52a29bb06a576a2891ed1af2394383ca8f6085aa/TauCeti/MeasureTheory/Measure/Measurability.lean"
+        },
+        {
+          "path": "TauCeti/Examples/Probability/Percolation/BallUnion.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/52a29bb06a576a2891ed1af2394383ca8f6085aa/TauCeti/Examples/Probability/Percolation/BallUnion.lean"
+        }
+      ],
+      "named_results": [
+        "MeasureTheory.Measure.ballUnion",
+        "ballUnion_eq_biUnion_support",
+        "mem_connectedComponentIn_ballUnion_iff",
+        "ballUnion_eq_biUnion_of_dense",
+        "Measurable.measure_biUnion_of_countable",
+        "originCluster",
+        "Percolates",
+        "clusterDiam",
+        "clusterVolume",
+        "clusterBallCount",
+        "CrossesAnnulus"
+      ],
+      "generalization": "Components of arbitrary points in second-countable locally connected spaces; measurable crossing events between arbitrary sets; overlap-chain topology and countable random-union measure lemmas.",
+      "attribution": {
+        "mathematical_sources": [
+          "Gouéré (2008)",
+          "Gouéré–Théret (2018), arXiv:1803.00793"
+        ],
+        "adapted_work": {
+          "author": "blakeyoung1983",
+          "pull_request_url": "https://github.com/TauCetiProject/TauCeti/pull/62474",
+          "scope": "Ball-union definition, chain description and most overlap-chain development"
+        },
+        "ai_assisted": true
+      },
+      "scope_boundary": "Formalization of established mathematics; externally accepted code and machine-checked proofs, not journal peer review, a DOI-backed publication, or empirical validation of WCT."
+    }
+  ]
+}
