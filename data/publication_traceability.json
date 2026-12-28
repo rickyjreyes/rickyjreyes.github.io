@@ -720,6 +720,20 @@
       "open_obligations": [
         "Run the frozen GWTC-7 evaluation once, without refitting, and obtain independent replication."
       ]
+    },
+    "wct-spectral-scale-invariance": {
+      "claim_ids": [],
+      "equation_ids": [],
+      "assumption_ids": [],
+      "repositories": [],
+      "datasets": [],
+      "formalization_status": "UNMAPPED",
+      "empirical_status": "UNMAPPED",
+      "independent_replication": "NONE_RECORDED",
+      "falsifiers": [],
+      "open_obligations": [
+        "Map the preprint's claims, equations, assumptions, and evidence directly from its DOI-linked text."
+      ]
     }
   }
 }
