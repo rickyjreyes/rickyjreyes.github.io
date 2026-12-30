@@ -245,6 +245,8 @@ def patch_llms() -> None:
 - External convergence audit: {SITE}priority/external-convergence.json
 
 ## Current empirical evidence reading order
+- GWTC-6.0 prospective validation: the WCT-motivated mode frozen on August 26, 2026 (k=9.7, amplitude=0.385348, phase=1.098235 rad), with protocol frozen October 14, passed on 67 genuinely unseen events without retuning: 2 log LR=5.5019, p=0.0084, fitted phase=1.078 rad, scale recurrence ≈1.911. All original robustness tests reapplied unchanged passed. The primary result is approximately 2.4σ one-sided; removing the five largest contributors gives p=0.058. Posterior uncertainty attenuates the statistic; the supplementary post-lock calibrated check gives p=0.0079 under its assumptions. Independent researcher replication and full hierarchical population inference with injection-calibrated selection remain outstanding; the physical mechanism is not uniquely identified.
+- GWTC-6.0 validation: https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md
 - GWTC V1: training N=173, frozen holdout N=104, fixed-mode p=0.00129987 under the declared null. V3 KDE p=0.00089991 reuses the inspected holdout; it is not an independent replication.
 - GWTC V4: frozen k=9.7, amplitude and phase; structured non-periodic population/selection nulls at gamma 0, 1.5, and 2.5 returned p=0.00559944, 0.00019998, and 0.00029997. V4 is a supporting robustness test on already-inspected GWTC-5 data, not a new future-catalog replication. Full posterior-aware hierarchical population inference and injection-calibrated selection are pending.
 - GWTC V4 primary record: https://github.com/rickyjreyes/GWTC/blob/main/GWTC_V4_STRUCTURED_NULL_RESULT.md

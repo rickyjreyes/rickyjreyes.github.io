@@ -31,7 +31,8 @@
         "https://github.com/rickyjreyes/GWTC/blob/main/tables/gwtc_frozen_holdout_result.csv",
         "https://github.com/rickyjreyes/GWTC/blob/main/GWTC_V4_STRUCTURED_NULL_RESULT.md",
         "https://github.com/rickyjreyes/GWTC/blob/main/V4_REPRODUCE.md",
-        "https://doi.org/10.5281/zenodo.22256802"
+        "https://doi.org/10.5281/zenodo.22256802",
+        "https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md"
       ],
       "robustnessV4": {
         "classification": "PASS_ALL_STRUCTURED_NULLS",
@@ -66,7 +67,25 @@
           }
         ],
         "worstCaseP": 0.005599440055994401,
-        "remainingObligation": "Full posterior-aware LVK hierarchical population inference with injection-calibrated selection; genuinely unseen future-catalog evaluation against a prior frozen prediction."
+        "remainingObligation": "Full posterior-aware LVK hierarchical population inference with injection-calibrated selection; further prospective releases and independent researcher replication."
+      },
+      "prospectiveGWTC6": {
+        "classification": "PASS_FUTURE_FROZEN_MODE",
+        "freezeDate": "2026-08-26",
+        "protocolDate": "2026-10-14",
+        "validationDate": "2026-12-18",
+        "evaluatedN": 67,
+        "k": 9.7,
+        "amplitude": 0.38534801946867075,
+        "phaseRadians": 1.0982350914698238,
+        "fittedPhaseRadians": 1.078,
+        "delta2LogL": 5.5019,
+        "p": 0.0084,
+        "nullSimulations": 10000,
+        "exceedances": 83,
+        "interpretation": "GWTC-6.0 prospective validation: the WCT-motivated mode frozen on August 26, 2026 (k=9.7, amplitude=0.385348, phase=1.098235 rad), with protocol frozen October 14, passed on 67 genuinely unseen events without retuning: 2 log LR=5.5019, p=0.0084, fitted phase=1.078 rad, scale recurrence ≈1.911. All original robustness tests reapplied unchanged passed.",
+        "limitation": "The primary result is approximately 2.4σ one-sided; removing the five largest contributors gives p=0.058. Posterior uncertainty attenuates the statistic; the supplementary post-lock calibrated check gives p=0.0079 under its assumptions. Independent researcher replication and full hierarchical population inference with injection-calibrated selection remain outstanding; the physical mechanism is not uniquely identified.",
+        "source": "https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md"
       }
     },
     {
